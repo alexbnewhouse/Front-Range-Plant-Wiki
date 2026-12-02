@@ -46,6 +46,11 @@ def extract_genus(botanical: str) -> str:
     return re.split(r"[\s,/]+", botanical)[0]
 
 
+def slugify(text: str) -> str:
+    """Create a deterministic lowercase alphanumeric + hyphen slug."""
+    return re.sub(r"[^a-z0-9]+", "-", text.lower()).strip("-")
+
+
 def is_genus_only(botanical: str) -> bool:
     """Return True if the botanical name is a genus-only entry (including slash pairs like Gilia/Ipomopsis)."""
     return " " not in botanical and "," not in botanical
@@ -124,7 +129,8 @@ def parse_plant_sheet(ws: openpyxl.worksheet.worksheet.Worksheet) -> list[dict[s
 
         plants.append(
             {
-                "id": len(plants) + 1,
+                "id": "",
+                "legacyId": len(plants) + 1,
                 "row": row_idx,
                 "botanical": botanical,
                 "genus": extract_genus(botanical),
@@ -143,6 +149,19 @@ def parse_plant_sheet(ws: openpyxl.worksheet.worksheet.Worksheet) -> list[dict[s
                 "bookPage": book_page,
             }
         )
+
+    bot_counts = Counter(p["botanical"] for p in plants)
+    seen_ids: set[str] = set()
+    for plant in plants:
+        base_slug = slugify(plant["botanical"])
+        if bot_counts[plant["botanical"]] > 1:
+            slug_id = f"{base_slug}-{slugify(plant['category'])}"
+        else:
+            slug_id = base_slug
+        if not slug_id or slug_id in seen_ids:
+            raise ValueError(f"Slug ID collision or empty slug for {plant['botanical']!r}: {slug_id!r}")
+        seen_ids.add(slug_id)
+        plant["id"] = slug_id
 
     return plants
 
@@ -174,8 +193,12 @@ def enrich_plants(plants: list[dict[str, Any]]) -> None:
 
     for plant in plants:
         bot = plant["botanical"]
-        # "#<id>" keys override botanical-name keys for names listed twice (e.g. shrub vs vine Lonicera)
-        sz = sizes.get(f"#{plant['id']}") or sizes.get(bot, {})
+        # "#<id>" or "#<legacyId>" keys override botanical-name keys for names listed twice
+        sz = (
+            sizes.get(f"#{plant['id']}")
+            or sizes.get(f"#{plant['legacyId']}")
+            or sizes.get(bot, {})
+        )
         plant["matureHeight"] = sz.get("matureHeight")
         plant["matureWidth"] = sz.get("matureWidth")
         plant["heightMinIn"] = sz.get("heightMinIn")
@@ -184,7 +207,7 @@ def enrich_plants(plants: list[dict[str, Any]]) -> None:
         plant["widthMaxIn"] = sz.get("widthMaxIn")
         plant["sizeNote"] = sz.get("sizeNote")
 
-        spp = some_spp.get(str(plant["id"]), {})
+        spp = some_spp.get(str(plant["id"])) or some_spp.get(str(plant["legacyId"]), {})
         plant["nativeSpp"] = spp.get("nativeSpp")
         plant["nonNativeSpp"] = spp.get("nonNativeSpp")
 

@@ -72,6 +72,7 @@ const INVASIVE_ORDER = [
 
 let allPlants = [];
 let plantById = new Map();
+let plantByLegacyId = new Map();
 let metaData = { source: '', total: 0, key: [] };
 let state = createDefaultState();
 let savedIds = new Set();
@@ -149,7 +150,20 @@ function collectOptions(preferred, getter, numeric = false) {
 }
 
 /**
- * Loads saved plant IDs from localStorage safely.
+ * Resolves a plant by current slug ID or backwards-compatible numeric `legacyId`.
+ * @param {string|number|null|undefined} rawId
+ * @returns {object|null}
+ */
+function resolvePlant(rawId) {
+  if (rawId === null || rawId === undefined) {
+    return null;
+  }
+  const key = String(rawId);
+  return plantById.get(key) || plantByLegacyId.get(key) || null;
+}
+
+/**
+ * Loads saved plant IDs from localStorage safely, migrating any legacy numeric IDs to slug IDs.
  * @returns {Set<string|number>}
  */
 function loadSavedIds() {
@@ -163,10 +177,21 @@ function loadSavedIds() {
       return new Set();
     }
     const valid = new Set();
+    let migrated = false;
     for (const id of parsed) {
-      const plant = plantById.get(String(id));
+      const plant = resolvePlant(id);
       if (plant) {
         valid.add(plant.id);
+        if (String(id) !== String(plant.id)) {
+          migrated = true;
+        }
+      }
+    }
+    if (migrated) {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify([...valid]));
+      } catch {
+        // Ignore storage errors
       }
     }
     return valid;
@@ -228,7 +253,7 @@ function updateSaveButtonsInPlace(plantId) {
  * @param {string|number} rawId
  */
 function toggleSaved(rawId) {
-  const plant = plantById.get(String(rawId));
+  const plant = resolvePlant(rawId);
   if (!plant) {
     return;
   }
@@ -1450,7 +1475,7 @@ function renderExternalReferencesSection(plant) {
  * @param {boolean} [updateHash=true]
  */
 function openSpeciesPage(rawId, updateHash = true) {
-  const plant = plantById.get(String(rawId));
+  const plant = resolvePlant(rawId);
   if (!plant) {
     return;
   }
@@ -1535,8 +1560,13 @@ function handleHashChange() {
     } catch {
       id = null;
     }
-    if (plantById.has(id)) {
-      openSpeciesPage(id, false);
+    const plant = resolvePlant(id);
+    if (plant) {
+      const canonicalHash = `#/plant/${encodeURIComponent(String(plant.id))}`;
+      if (id !== String(plant.id) && window.location.hash !== canonicalHash) {
+        history.replaceState(null, '', `${window.location.pathname}${window.location.search}${canonicalHash}`);
+      }
+      openSpeciesPage(plant.id, false);
       return;
     }
   }
@@ -2085,6 +2115,9 @@ async function init() {
         .toLowerCase();
     }
     plantById = new Map(allPlants.map((p) => [String(p.id), p]));
+    plantByLegacyId = new Map(
+      allPlants.filter((p) => p.legacyId != null).map((p) => [String(p.legacyId), p])
+    );
     savedIds = loadSavedIds();
     state = queryStringToState(window.location.search);
     isHydrated = true;

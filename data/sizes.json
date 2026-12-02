@@ -3630,7 +3630,7 @@
     "widthMinIn": 12,
     "widthMaxIn": 20
   },
-  "#73": {
+  "#lonicera-vine": {
     "matureHeight": "10–20 ft",
     "matureWidth": "3–6 ft",
     "heightMinIn": 120,
@@ -3639,7 +3639,7 @@
     "widthMaxIn": 72,
     "sizeNote": "Genus range; twining climbers"
   },
-  "#406": {
+  "#papaver-annual-biennial": {
     "matureHeight": "1–4 ft",
     "matureWidth": "6–12 in",
     "heightMinIn": 12,
@@ -3648,7 +3648,7 @@
     "widthMaxIn": 12,
     "sizeNote": "Annual poppies (P. rhoeas, P. somniferum)"
   },
-  "#425": {
+  "#verbena-annual-biennial": {
     "matureHeight": "0.5–4 ft",
     "matureWidth": "1–3 ft",
     "heightMinIn": 6,
