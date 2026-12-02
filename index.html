@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="media-base-url" content="">
+  <title>Front Range Plant Wiki</title>
+  <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="site-header-inner">
+      <div class="site-title-group">
+        <h1>Front Range Plant Wiki</h1>
+        <p class="site-subtitle">Sunny, Dry-Garden Plants for Colorado's Front Range · Core dataset: Lauren Springer, <em>The Undaunted Garden</em> (pp. 39, 42–43)</p>
+      </div>
+      <div class="header-actions">
+        <button id="saved-only-toggle" class="btn btn-secondary" type="button" aria-pressed="false">
+          Saved (<span id="saved-count">0</span>)
+        </button>
+        <button id="export-csv-btn" class="btn btn-secondary" type="button">Export CSV</button>
+        <button id="open-key-btn" class="btn btn-secondary" type="button">Key &amp; Notes</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="app-layout">
+    <aside id="filter-sidebar" class="filter-sidebar" aria-label="Plant filters">
+      <div class="filter-sidebar-header">
+        <h2>Filters</h2>
+        <button id="reset-filters" class="btn-link" type="button">Reset all</button>
+      </div>
+
+      <form id="filter-form">
+        <div class="filter-safety">
+          <label class="filter-option filter-option-safety">
+            <input type="checkbox" id="hide-noxious-toggle">
+            <span>Hide CO List A/B/C &amp; Federal noxious</span>
+          </label>
+        </div>
+
+        <fieldset class="filter-group">
+          <legend>Category</legend>
+          <div id="category-filters" class="filter-options"></div>
+        </fieldset>
+
+        <fieldset class="filter-group">
+          <legend>Mature Height</legend>
+          <div id="size-filters" class="filter-options"></div>
+        </fieldset>
+
+        <fieldset class="filter-group">
+          <legend>CO Native</legend>
+          <div id="native-filters" class="filter-options"></div>
+        </fieldset>
+
+        <fieldset class="filter-group">
+          <legend>Traits &amp; Book Codes</legend>
+          <div id="trait-filters" class="filter-options"></div>
+        </fieldset>
+
+        <fieldset class="filter-group">
+          <legend>Evergreen / Winter Interest</legend>
+          <div id="winter-filters" class="filter-options"></div>
+        </fieldset>
+
+        <fieldset class="filter-group">
+          <legend>Invasive / Aggressive</legend>
+          <div id="invasive-filters" class="filter-options"></div>
+        </fieldset>
+
+        <fieldset class="filter-group">
+          <legend>Book Page</legend>
+          <div id="page-filters" class="filter-options"></div>
+        </fieldset>
+      </form>
+    </aside>
+
+    <main class="main-content">
+      <div class="toolbar">
+        <div class="search-wrap">
+          <input
+            id="search-input"
+            type="search"
+            placeholder="Search botanical, common name, or notes… (press /)"
+            autocomplete="off"
+            aria-label="Search plants"
+          >
+          <button id="clear-search" type="button" hidden aria-label="Clear search">×</button>
+        </div>
+
+        <div class="toolbar-controls">
+          <button id="toggle-filters-btn" class="btn btn-secondary mobile-only" type="button" aria-expanded="false" aria-controls="filter-sidebar">
+            Filters
+          </button>
+          <span id="result-count" class="result-count" aria-live="polite"></span>
+          <select id="sort-select" aria-label="Sort by">
+            <option value="botanical-asc">Botanical name (A–Z)</option>
+            <option value="botanical-desc">Botanical name (Z–A)</option>
+            <option value="category">Category</option>
+            <option value="height-asc">Height (Low → High)</option>
+            <option value="height-desc">Height (High → Low)</option>
+            <option value="co-native">CO native first</option>
+            <option value="invasive">Invasive / status</option>
+            <option value="page">Book page</option>
+            <option value="spreadsheet">Spreadsheet order</option>
+          </select>
+          <div class="view-toggle" role="group" aria-label="View mode">
+            <button id="view-table-btn" class="btn btn-secondary" type="button" aria-pressed="true">Table</button>
+            <button id="view-cards-btn" class="btn btn-secondary" type="button" aria-pressed="false">Cards</button>
+          </div>
+        </div>
+      </div>
+
+      <div id="active-chips" class="active-chips" hidden></div>
+
+      <div id="table-view" class="table-wrap">
+        <table id="plant-table">
+          <thead>
+            <tr>
+              <th>Botanical name</th>
+              <th>Common name</th>
+              <th>Category</th>
+              <th>Size (H × W)</th>
+              <th>CO native</th>
+              <th>Traits</th>
+              <th>Winter</th>
+              <th>Status</th>
+              <th>Pg</th>
+              <th class="col-save">Save</th>
+            </tr>
+          </thead>
+          <tbody id="plant-tbody"></tbody>
+        </table>
+      </div>
+
+      <div id="plant-cards" class="cards-grid" hidden></div>
+
+      <div id="empty-state" class="empty-state" hidden>
+        <p>No plants match the current filters.</p>
+        <button id="empty-reset-btn" class="btn btn-secondary" type="button">Reset filters</button>
+      </div>
+    </main>
+  </div>
+
+  <section id="species-page" class="species-page" hidden aria-labelledby="species-page-title">
+    <div id="species-page-content" class="species-page-content"></div>
+  </section>
+
+  <div id="drawer-backdrop" class="backdrop" hidden></div>
+  <aside id="detail-drawer" class="detail-drawer" hidden aria-hidden="true" aria-labelledby="detail-title">
+    <div class="detail-drawer-header">
+      <span class="detail-drawer-kicker">Plant Record</span>
+      <button id="close-detail" class="btn-icon" type="button" aria-label="Close details">×</button>
+    </div>
+    <div id="detail-content" class="detail-content"></div>
+  </aside>
+
+  <div id="key-modal" class="modal" hidden role="dialog" aria-modal="true" aria-labelledby="key-modal-title">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h2 id="key-modal-title">Key &amp; Database Notes</h2>
+        <button id="close-key" class="btn-icon" type="button" aria-label="Close">×</button>
+      </div>
+      <div id="key-content" class="key-content"></div>
+    </div>
+  </div>
+
+  <div id="gallery-lightbox" class="gallery-lightbox" hidden role="dialog" aria-modal="true" aria-labelledby="lightbox-title">
+    <button id="lightbox-close" class="lightbox-close" type="button" aria-label="Close fullscreen gallery">×</button>
+    <button id="lightbox-prev" class="lightbox-nav lightbox-prev" type="button" aria-label="Previous photo">←</button>
+    <figure class="lightbox-figure">
+      <img id="lightbox-img" class="lightbox-img" src="" alt="">
+      <figcaption class="lightbox-caption">
+        <span id="lightbox-title" class="lightbox-title"></span>
+        <span id="lightbox-meta" class="lightbox-meta"></span>
+      </figcaption>
+    </figure>
+    <button id="lightbox-next" class="lightbox-nav lightbox-next" type="button" aria-label="Next photo">→</button>
+  </div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

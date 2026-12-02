@@ -1,0 +1,3660 @@
+{
+  "Centranthus ruber": {
+    "matureHeight": "2–3 ft",
+    "matureWidth": "1.5–3 ft",
+    "heightMinIn": 24,
+    "heightMaxIn": 36,
+    "widthMinIn": 18,
+    "widthMaxIn": 36
+  },
+  "Erianthus ravennae": {
+    "matureHeight": "8–12 ft",
+    "matureWidth": "4–6 ft",
+    "heightMinIn": 96,
+    "heightMaxIn": 144,
+    "widthMinIn": 48,
+    "widthMaxIn": 72,
+    "sizeNote": "Large ornamental grass; plumes to 12 ft"
+  },
+  "Helianthus maximiliani": {
+    "matureHeight": "3–10 ft",
+    "matureWidth": "2–4 ft",
+    "heightMinIn": 36,
+    "heightMaxIn": 120,
+    "widthMinIn": 24,
+    "widthMaxIn": 48,
+    "sizeNote": "Rhizomatous perennial; shorter in dry soils"
+  },
+  "Miscanthus": {
+    "matureHeight": "3–8 ft",
+    "matureWidth": "2–5 ft",
+    "heightMinIn": 36,
+    "heightMaxIn": 96,
+    "widthMinIn": 24,
+    "widthMaxIn": 60,
+    "sizeNote": "Genus range; ornamental clump grass"
+  },
+  "Thermopsis rhombifolia": {
+    "matureHeight": "6–24 in",
+    "matureWidth": "12–24 in",
+    "heightMinIn": 6,
+    "heightMaxIn": 24,
+    "widthMinIn": 12,
+    "widthMaxIn": 24,
+    "sizeNote": "Rhizomatous colony-forming perennial"
+  },
+  "Ornithogalum umbellatum": {
+    "matureHeight": "6–12 in",
+    "matureWidth": "4–12 in",
+    "heightMinIn": 6,
+    "heightMaxIn": 12,
+    "widthMinIn": 4,
+    "widthMaxIn": 12,
+    "sizeNote": "Spring-blooming bulb; forms clumps"
+  },
+  "Euonymus europaeus": {
+    "matureHeight": "12–20 ft",
+    "matureWidth": "10–16 ft",
+    "heightMinIn": 144,
+    "heightMaxIn": 240,
+    "widthMinIn": 120,
+    "widthMaxIn": 192,
+    "sizeNote": "Deciduous small tree or large shrub"
+  },
+  "Juniperus virginiana": {
+    "matureHeight": "30–50 ft",
+    "matureWidth": "10–20 ft",
+    "heightMinIn": 360,
+    "heightMaxIn": 600,
+    "widthMinIn": 120,
+    "widthMaxIn": 240,
+    "sizeNote": "Pyramidal evergreen tree"
+  },
+  "Morus alba, M. rubra": {
+    "matureHeight": "30–50 ft",
+    "matureWidth": "30–45 ft",
+    "heightMinIn": 360,
+    "heightMaxIn": 600,
+    "widthMinIn": 360,
+    "widthMaxIn": 540,
+    "sizeNote": "Medium to large deciduous tree"
+  },
+  "Phellodendron amurense": {
+    "matureHeight": "30–45 ft",
+    "matureWidth": "35–50 ft",
+    "heightMinIn": 360,
+    "heightMaxIn": 540,
+    "widthMinIn": 420,
+    "widthMaxIn": 600,
+    "sizeNote": "Broad-crowned deciduous tree"
+  },
+  "Robinia neomexicana": {
+    "matureHeight": "10–20 ft",
+    "matureWidth": "10–15 ft",
+    "heightMinIn": 120,
+    "heightMaxIn": 240,
+    "widthMinIn": 120,
+    "widthMaxIn": 180,
+    "sizeNote": "Suckering small tree or large shrub"
+  },
+  "Robinia pseudoacacia, R. x 'Idaho'": {
+    "matureHeight": "30–50 ft",
+    "matureWidth": "20–30 ft",
+    "heightMinIn": 360,
+    "heightMaxIn": 600,
+    "widthMinIn": 240,
+    "widthMaxIn": 360,
+    "sizeNote": "Medium-large deciduous tree"
+  },
+  "Berberis thunbergii, 'Atropurpurea', 'Aurea'": {
+    "matureHeight": "3–6 ft",
+    "matureWidth": "4–7 ft",
+    "heightMinIn": 36,
+    "heightMaxIn": 72,
+    "widthMinIn": 48,
+    "widthMaxIn": 84,
+    "sizeNote": "Deciduous spiny shrub; dwarf cultivars smaller"
+  },
+  "Buddleia": {
+    "matureHeight": "4–10 ft",
+    "matureWidth": "4–8 ft",
+    "heightMinIn": 48,
+    "heightMaxIn": 120,
+    "widthMinIn": 48,
+    "widthMaxIn": 96,
+    "sizeNote": "Genus range; arching deciduous shrub"
+  },
+  "Caragana": {
+    "matureHeight": "3–15 ft",
+    "matureWidth": "3–12 ft",
+    "heightMinIn": 36,
+    "heightMaxIn": 180,
+    "widthMinIn": 36,
+    "widthMaxIn": 144,
+    "sizeNote": "Genus range; deciduous shrub to small tree"
+  },
+  "Hippophae rhamnoides": {
+    "matureHeight": "8–20 ft",
+    "matureWidth": "8–20 ft",
+    "heightMinIn": 96,
+    "heightMaxIn": 240,
+    "widthMinIn": 96,
+    "widthMaxIn": 240,
+    "sizeNote": "Suckering deciduous shrub or small tree"
+  },
+  "Rosa eglanteria": {
+    "matureHeight": "6–10 ft",
+    "matureWidth": "6–10 ft",
+    "heightMinIn": 72,
+    "heightMaxIn": 120,
+    "widthMinIn": 72,
+    "widthMaxIn": 120,
+    "sizeNote": "Arching thorny shrub"
+  },
+  "Rosa rugosa": {
+    "matureHeight": "4–6 ft",
+    "matureWidth": "4–6 ft",
+    "heightMinIn": 48,
+    "heightMaxIn": 72,
+    "widthMinIn": 48,
+    "widthMaxIn": 72,
+    "sizeNote": "Suckering mounded shrub"
+  },
+  "Rosa spinosissima": {
+    "matureHeight": "3–6 ft",
+    "matureWidth": "3–6 ft",
+    "heightMinIn": 36,
+    "heightMaxIn": 72,
+    "widthMinIn": 36,
+    "widthMaxIn": 72,
+    "sizeNote": "Suckering dense shrub"
+  },
+  "Campsis radicans": {
+    "matureHeight": "20–40 ft",
+    "matureWidth": "5–10 ft",
+    "heightMinIn": 240,
+    "heightMaxIn": 480,
+    "widthMinIn": 60,
+    "widthMaxIn": 120,
+    "sizeNote": "Vigorous woody climbing vine"
+  },
+  "Humulus lupulus": {
+    "matureHeight": "15–25 ft",
+    "matureWidth": "3–6 ft",
+    "heightMinIn": 180,
+    "heightMaxIn": 300,
+    "widthMinIn": 36,
+    "widthMaxIn": 72,
+    "sizeNote": "Herbaceous twining vine"
+  },
+  "Polygonum aubertii": {
+    "matureHeight": "20–35 ft",
+    "matureWidth": "10–20 ft",
+    "heightMinIn": 240,
+    "heightMaxIn": 420,
+    "widthMinIn": 120,
+    "widthMaxIn": 240,
+    "sizeNote": "Vigorous woody twining vine"
+  },
+  "Wisteria floribunda, W. sinensis": {
+    "matureHeight": "20–35 ft",
+    "matureWidth": "10–20 ft",
+    "heightMinIn": 240,
+    "heightMaxIn": 420,
+    "widthMinIn": 120,
+    "widthMaxIn": 240,
+    "sizeNote": "Heavy woody twining vine"
+  },
+  "Centaurea cyanus": {
+    "matureHeight": "1–3 ft",
+    "matureWidth": "6–24 in",
+    "heightMinIn": 12,
+    "heightMaxIn": 36,
+    "widthMinIn": 6,
+    "widthMaxIn": 24
+  },
+  "Daucus carota": {
+    "matureHeight": "1–4 ft",
+    "matureWidth": "12–24 in",
+    "heightMinIn": 12,
+    "heightMaxIn": 48,
+    "widthMinIn": 12,
+    "widthMaxIn": 24,
+    "sizeNote": "Biennial taprooted wildflower"
+  },
+  "Echium": {
+    "matureHeight": "1–4 ft",
+    "matureWidth": "1–3 ft",
+    "heightMinIn": 12,
+    "heightMaxIn": 48,
+    "widthMinIn": 12,
+    "widthMaxIn": 36,
+    "sizeNote": "Genus range; biennial/annual spikes"
+  },
+  "Euphorbia marginata": {
+    "matureHeight": "1–3 ft",
+    "matureWidth": "12–24 in",
+    "heightMinIn": 12,
+    "heightMaxIn": 36,
+    "widthMinIn": 12,
+    "widthMaxIn": 24
+  },
+  "Foeniculum vulgare 'Purpureum'": {
+    "matureHeight": "3–6 ft",
+    "matureWidth": "1.5–3 ft",
+    "heightMinIn": 36,
+    "heightMaxIn": 72,
+    "widthMinIn": 18,
+    "widthMaxIn": 36
+  },
+  "Ipomoea purpurea": {
+    "matureHeight": "6–10 ft",
+    "matureWidth": "2–6 ft",
+    "heightMinIn": 72,
+    "heightMaxIn": 120,
+    "widthMinIn": 24,
+    "widthMaxIn": 72,
+    "sizeNote": "Annual twining vine"
+  },
+  "Kochia scoparia": {
+    "matureHeight": "1.5–5 ft",
+    "matureWidth": "2–3 ft",
+    "heightMinIn": 18,
+    "heightMaxIn": 60,
+    "widthMinIn": 24,
+    "widthMaxIn": 36,
+    "sizeNote": "Bushy rounded annual"
+  },
+  "Perilla frutescens": {
+    "matureHeight": "1–3 ft",
+    "matureWidth": "12–24 in",
+    "heightMinIn": 12,
+    "heightMaxIn": 36,
+    "widthMinIn": 12,
+    "widthMaxIn": 24
+  },
+  "Salvia sclarea": {
+    "matureHeight": "3–5 ft",
+    "matureWidth": "2–3 ft",
+    "heightMinIn": 36,
+    "heightMaxIn": 60,
+    "widthMinIn": 24,
+    "widthMaxIn": 36,
+    "sizeNote": "Biennial rosette with tall flower spikes"
+  },
+  "Silybum marianum": {
+    "matureHeight": "3–6 ft",
+    "matureWidth": "1.5–4 ft",
+    "heightMinIn": 36,
+    "heightMaxIn": 72,
+    "widthMinIn": 18,
+    "widthMaxIn": 48,
+    "sizeNote": "Large biennial thistle"
+  },
+  "Euphorbia myrsinites": {
+    "matureHeight": "4–8 in",
+    "matureWidth": "18–24 in",
+    "heightMinIn": 4,
+    "heightMaxIn": 8,
+    "widthMinIn": 18,
+    "widthMaxIn": 24,
+    "sizeNote": "Sprawling evergreen perennial"
+  },
+  "Salvia aethiopis": {
+    "matureHeight": "1.5–3 ft",
+    "matureWidth": "12–24 in",
+    "heightMinIn": 18,
+    "heightMaxIn": 36,
+    "widthMinIn": 12,
+    "widthMaxIn": 24,
+    "sizeNote": "Biennial candelabra-branched sage"
+  },
+  "Elaeagnus angustifolia": {
+    "matureHeight": "15–30 ft",
+    "matureWidth": "15–25 ft",
+    "heightMinIn": 180,
+    "heightMaxIn": 360,
+    "widthMinIn": 180,
+    "widthMaxIn": 300,
+    "sizeNote": "Small spreading deciduous tree"
+  },
+  "Tamarix ramosissima": {
+    "matureHeight": "10–15 ft",
+    "matureWidth": "8–13 ft",
+    "heightMinIn": 120,
+    "heightMaxIn": 180,
+    "widthMinIn": 96,
+    "widthMaxIn": 156,
+    "sizeNote": "Multi-stemmed shrub or small tree"
+  },
+  "Clematis ligusticifolia, C. orientalis, C. tangutica": {
+    "matureHeight": "10–25 ft",
+    "matureWidth": "6–12 ft",
+    "heightMinIn": 120,
+    "heightMaxIn": 300,
+    "widthMinIn": 72,
+    "widthMaxIn": 144,
+    "sizeNote": "Vigorous woody climbing vines"
+  },
+  "Onopordum": {
+    "matureHeight": "3–8 ft",
+    "matureWidth": "2–4 ft",
+    "heightMinIn": 36,
+    "heightMaxIn": 96,
+    "widthMinIn": 24,
+    "widthMaxIn": 48,
+    "sizeNote": "Genus range; large architectural biennial"
+  },
+  "Ailanthus altissima": {
+    "matureHeight": "40–70 ft",
+    "matureWidth": "30–50 ft",
+    "heightMinIn": 480,
+    "heightMaxIn": 840,
+    "widthMinIn": 360,
+    "widthMaxIn": 600,
+    "sizeNote": "Fast-growing deciduous tree"
+  },
+  "Gypsophila": {
+    "matureHeight": "0.5–4 ft",
+    "matureWidth": "1–3 ft",
+    "heightMinIn": 6,
+    "heightMaxIn": 48,
+    "widthMinIn": 12,
+    "widthMaxIn": 36,
+    "sizeNote": "Genus range; low mat-formers to airy mounds"
+  },
+  "Lathyrus latifolius": {
+    "matureHeight": "6–9 ft",
+    "matureWidth": "3–6 ft",
+    "heightMinIn": 72,
+    "heightMaxIn": 108,
+    "widthMinIn": 36,
+    "widthMaxIn": 72,
+    "sizeNote": "Climbing or sprawling perennial vine"
+  },
+  "Galega": {
+    "matureHeight": "2–4 ft",
+    "matureWidth": "2–3 ft",
+    "heightMinIn": 24,
+    "heightMaxIn": 48,
+    "widthMinIn": 24,
+    "widthMaxIn": 36,
+    "sizeNote": "Genus range"
+  },
+  "Anthemis": {
+    "matureHeight": "1–3 ft",
+    "matureWidth": "1–3 ft",
+    "heightMinIn": 12,
+    "heightMaxIn": 36,
+    "widthMinIn": 12,
+    "widthMaxIn": 36,
+    "sizeNote": "Genus range"
+  },
+  "Centaurea": {
+    "matureHeight": "1–4 ft",
+    "matureWidth": "1–3 ft",
+    "heightMinIn": 12,
+    "heightMaxIn": 48,
+    "widthMinIn": 12,
+    "widthMaxIn": 36,
+    "sizeNote": "Genus range"
+  },
+  "Cirsium": {
+    "matureHeight": "1.5–6 ft",
+    "matureWidth": "1–3 ft",
+    "heightMinIn": 18,
+    "heightMaxIn": 72,
+    "widthMinIn": 12,
+    "widthMaxIn": 36,
+    "sizeNote": "Genus range"
+  },
+  "Convolvulus": {
+    "matureHeight": "6–18 in",
+    "matureWidth": "1–3 ft",
+    "heightMinIn": 6,
+    "heightMaxIn": 18,
+    "widthMinIn": 12,
+    "widthMaxIn": 36,
+    "sizeNote": "Genus range; non-invasive mounding/trailing species"
+  },
+  "Erodium": {
+    "matureHeight": "3–12 in",
+    "matureWidth": "6–18 in",
+    "heightMinIn": 3,
+    "heightMaxIn": 12,
+    "widthMinIn": 6,
+    "widthMaxIn": 18,
+    "sizeNote": "Genus range; low rock-garden mat"
+  },
+  "Hieracium lanatum, H. waldsteinii": {
+    "matureHeight": "8–20 in",
+    "matureWidth": "10–12 in",
+    "heightMinIn": 8,
+    "heightMaxIn": 20,
+    "widthMinIn": 10,
+    "widthMaxIn": 12
+  },
+  "Hypericum": {
+    "matureHeight": "1–4 ft",
+    "matureWidth": "1–4 ft",
+    "heightMinIn": 12,
+    "heightMaxIn": 48,
+    "widthMinIn": 12,
+    "widthMaxIn": 48,
+    "sizeNote": "Genus range; herbaceous perennials to low shrubs"
+  },
+  "Linaria": {
+    "matureHeight": "1–3 ft",
+    "matureWidth": "12–24 in",
+    "heightMinIn": 12,
+    "heightMaxIn": 36,
+    "widthMinIn": 12,
+    "widthMaxIn": 24,
+    "sizeNote": "Genus range"
+  },
+  "Potentilla nevadensis": {
+    "matureHeight": "4–8 in",
+    "matureWidth": "4–8 in",
+    "heightMinIn": 4,
+    "heightMaxIn": 8,
+    "widthMinIn": 4,
+    "widthMaxIn": 8
+  },
+  "Salvia": {
+    "matureHeight": "1–4 ft",
+    "matureWidth": "1–3 ft",
+    "heightMinIn": 12,
+    "heightMaxIn": 48,
+    "widthMinIn": 12,
+    "widthMaxIn": 36,
+    "sizeNote": "Genus range"
+  },
+  "Saponaria": {
+    "matureHeight": "0.33–3 ft",
+    "matureWidth": "1–3 ft",
+    "heightMinIn": 4,
+    "heightMaxIn": 36,
+    "widthMinIn": 12,
+    "widthMaxIn": 36,
+    "sizeNote": "Genus range; trailing mats to upright clumps"
+  },
+  "Verbascum": {
+    "matureHeight": "2–6 ft",
+    "matureWidth": "1–2.5 ft",
+    "heightMinIn": 24,
+    "heightMaxIn": 72,
+    "widthMinIn": 12,
+    "widthMaxIn": 30,
+    "sizeNote": "Genus range; basal rosettes with tall spikes"
+  },
+  "Artemisia": {
+    "matureHeight": "1–5 ft",
+    "matureWidth": "1–5 ft",
+    "heightMinIn": 12,
+    "heightMaxIn": 60,
+    "widthMinIn": 12,
+    "widthMaxIn": 60,
+    "sizeNote": "Genus range; dwarf subshrubs to sagebrush"
+  },
+  "Cytisus": {
+    "matureHeight": "2–8 ft",
+    "matureWidth": "2–8 ft",
+    "heightMinIn": 24,
+    "heightMaxIn": 96,
+    "widthMinIn": 24,
+    "widthMaxIn": 96,
+    "sizeNote": "Genus range; deciduous/evergreen broom shrubs"
+  },
+  "Achillea": {
+    "matureHeight": "1–4 ft",
+    "matureWidth": "1–3 ft",
+    "heightMinIn": 12,
+    "heightMaxIn": 48,
+    "widthMinIn": 12,
+    "widthMaxIn": 36,
+    "sizeNote": "Genus range"
+  },
+  "Alyssum": {
+    "matureHeight": "4–12 in",
+    "matureWidth": "8–24 in",
+    "heightMinIn": 4,
+    "heightMaxIn": 12,
+    "widthMinIn": 8,
+    "widthMaxIn": 24,
+    "sizeNote": "Genus range; low spreading mats"
+  },
+  "Cerastium": {
+    "matureHeight": "4–10 in",
+    "matureWidth": "1–3 ft",
+    "heightMinIn": 4,
+    "heightMaxIn": 10,
+    "widthMinIn": 12,
+    "widthMaxIn": 36,
+    "sizeNote": "Genus range; creeping groundcover mat"
+  },
+  "Hemerocallis": {
+    "matureHeight": "1.5–4 ft",
+    "matureWidth": "1.5–3 ft",
+    "heightMinIn": 18,
+    "heightMaxIn": 48,
+    "widthMinIn": 18,
+    "widthMaxIn": 36,
+    "sizeNote": "Genus range"
+  },
+  "Malva": {
+    "matureHeight": "1.5–4 ft",
+    "matureWidth": "1.5–3 ft",
+    "heightMinIn": 18,
+    "heightMaxIn": 48,
+    "widthMinIn": 18,
+    "widthMaxIn": 36,
+    "sizeNote": "Genus range"
+  },
+  "Marrubium": {
+    "matureHeight": "4–24 in",
+    "matureWidth": "1–3 ft",
+    "heightMinIn": 4,
+    "heightMaxIn": 24,
+    "widthMinIn": 12,
+    "widthMaxIn": 36,
+    "sizeNote": "Genus range; mat-forming to bushy subshrubs"
+  },
+  "Oenothera": {
+    "matureHeight": "0.5–4 ft",
+    "matureWidth": "1–3 ft",
+    "heightMinIn": 6,
+    "heightMaxIn": 48,
+    "widthMinIn": 12,
+    "widthMaxIn": 36,
+    "sizeNote": "Genus range; prostrate groundcovers to tall spikes"
+  },
+  "Origanum": {
+    "matureHeight": "6–24 in",
+    "matureWidth": "12–24 in",
+    "heightMinIn": 6,
+    "heightMaxIn": 24,
+    "widthMinIn": 12,
+    "widthMaxIn": 24,
+    "sizeNote": "Genus range"
+  },
+  "Sedum": {
+    "matureHeight": "2–24 in",
+    "matureWidth": "6–24 in",
+    "heightMinIn": 2,
+    "heightMaxIn": 24,
+    "widthMinIn": 6,
+    "widthMaxIn": 24,
+    "sizeNote": "Genus range; creeping mats to upright stonecrops"
+  },
+  "Stachys": {
+    "matureHeight": "1–3 ft",
+    "matureWidth": "1–3 ft",
+    "heightMinIn": 12,
+    "heightMaxIn": 36,
+    "widthMinIn": 12,
+    "widthMaxIn": 36,
+    "sizeNote": "Genus range"
+  },
+  "Muscari": {
+    "matureHeight": "4–10 in",
+    "matureWidth": "4–8 in",
+    "heightMinIn": 4,
+    "heightMaxIn": 10,
+    "widthMinIn": 4,
+    "widthMaxIn": 8,
+    "sizeNote": "Genus range; spring-blooming bulbs"
+  },
+  "Scilla": {
+    "matureHeight": "4–12 in",
+    "matureWidth": "4–8 in",
+    "heightMinIn": 4,
+    "heightMaxIn": 12,
+    "widthMinIn": 4,
+    "widthMaxIn": 8,
+    "sizeNote": "Genus range; spring-blooming bulbs"
+  },
+  "Lonicera": {
+    "matureHeight": "3–12 ft",
+    "matureWidth": "3–12 ft",
+    "heightMinIn": 36,
+    "heightMaxIn": 144,
+    "widthMinIn": 36,
+    "widthMaxIn": 144,
+    "sizeNote": "Genus range; upright to arching shrubs"
+  },
+  "Rhus aromatica, R. glabra, R. trilobata, R. typhina": {
+    "matureHeight": "3–20 ft",
+    "matureWidth": "4–25 ft",
+    "heightMinIn": 36,
+    "heightMaxIn": 240,
+    "widthMinIn": 48,
+    "widthMaxIn": 300,
+    "sizeNote": "Suckering shrubs to small thicket-forming trees"
+  },
+  "Aethionema": {
+    "matureHeight": "3–12 in",
+    "matureWidth": "6–18 in",
+    "heightMinIn": 3,
+    "heightMaxIn": 12,
+    "widthMinIn": 6,
+    "widthMaxIn": 18,
+    "sizeNote": "Genus range; compact alpine subshrubs"
+  },
+  "Agastache": {
+    "matureHeight": "1.5–4 ft",
+    "matureWidth": "1–2.5 ft",
+    "heightMinIn": 18,
+    "heightMaxIn": 48,
+    "widthMinIn": 12,
+    "widthMaxIn": 30,
+    "sizeNote": "Genus range"
+  },
+  "Agave parryi": {
+    "matureHeight": "1.5–3 ft",
+    "matureWidth": "2–4 ft",
+    "heightMinIn": 18,
+    "heightMaxIn": 36,
+    "widthMinIn": 24,
+    "widthMaxIn": 48,
+    "sizeNote": "Rosette size; flower stalk reaches 10–20 ft"
+  },
+  "Agave utahensis": {
+    "matureHeight": "12–24 in",
+    "matureWidth": "1–3 ft",
+    "heightMinIn": 12,
+    "heightMaxIn": 24,
+    "widthMinIn": 12,
+    "widthMaxIn": 36,
+    "sizeNote": "Rosette size; flower stalk reaches 6–12 ft"
+  },
+  "Alcea": {
+    "matureHeight": "4–8 ft",
+    "matureWidth": "1.5–3 ft",
+    "heightMinIn": 48,
+    "heightMaxIn": 96,
+    "widthMinIn": 18,
+    "widthMaxIn": 36,
+    "sizeNote": "Genus range; tall spires"
+  },
+  "Alyssoides utriculata": {
+    "matureHeight": "8–15 in",
+    "matureWidth": "10–12 in",
+    "heightMinIn": 8,
+    "heightMaxIn": 15,
+    "widthMinIn": 10,
+    "widthMaxIn": 12
+  },
+  "Amsonia jonesii": {
+    "matureHeight": "8–20 in",
+    "matureWidth": "10–15 in",
+    "heightMinIn": 8,
+    "heightMaxIn": 20,
+    "widthMinIn": 10,
+    "widthMaxIn": 15
+  },
+  "Anacyclus depressus": {
+    "matureHeight": "3–4 in",
+    "matureWidth": "12–16 in",
+    "heightMinIn": 3,
+    "heightMaxIn": 4,
+    "widthMinIn": 12,
+    "widthMaxIn": 16
+  },
+  "Anchusa azurea": {
+    "matureHeight": "3–5 ft",
+    "matureWidth": "18–24 in",
+    "heightMinIn": 36,
+    "heightMaxIn": 60,
+    "widthMinIn": 18,
+    "widthMaxIn": 24
+  },
+  "Andryala agardhii": {
+    "matureHeight": "4–6 in",
+    "matureWidth": "6–9 in",
+    "heightMinIn": 4,
+    "heightMaxIn": 6,
+    "widthMinIn": 6,
+    "widthMaxIn": 9
+  },
+  "Antennaria": {
+    "matureHeight": "3–12 in",
+    "matureWidth": "6–24 in",
+    "heightMinIn": 3,
+    "heightMaxIn": 12,
+    "widthMinIn": 6,
+    "widthMaxIn": 24,
+    "sizeNote": "Genus range; mat-forming groundcover"
+  },
+  "Aquilegia bertolonii, A. laramiensis, A. saximontana": {
+    "matureHeight": "2–14 in",
+    "matureWidth": "4–12 in",
+    "heightMinIn": 2,
+    "heightMaxIn": 14,
+    "widthMinIn": 4,
+    "widthMaxIn": 12,
+    "sizeNote": "Dwarf alpine columbines"
+  },
+  "Arabis": {
+    "matureHeight": "4–12 in",
+    "matureWidth": "8–18 in",
+    "heightMinIn": 4,
+    "heightMaxIn": 12,
+    "widthMinIn": 8,
+    "widthMaxIn": 18,
+    "sizeNote": "Genus range; low rock-garden mat"
+  },
+  "Argemone": {
+    "matureHeight": "1.5–4 ft",
+    "matureWidth": "12–24 in",
+    "heightMinIn": 18,
+    "heightMaxIn": 48,
+    "widthMinIn": 12,
+    "widthMaxIn": 24,
+    "sizeNote": "Genus range"
+  },
+  "Armeria": {
+    "matureHeight": "6–18 in",
+    "matureWidth": "6–15 in",
+    "heightMinIn": 6,
+    "heightMaxIn": 18,
+    "widthMinIn": 6,
+    "widthMaxIn": 15,
+    "sizeNote": "Genus range; grassy evergreen tufts"
+  },
+  "Asclepias tuberosa": {
+    "matureHeight": "1.5–3 ft",
+    "matureWidth": "12–24 in",
+    "heightMinIn": 18,
+    "heightMaxIn": 36,
+    "widthMinIn": 12,
+    "widthMaxIn": 24
+  },
+  "Aster ericoides": {
+    "matureHeight": "1–3 ft",
+    "matureWidth": "12–24 in",
+    "heightMinIn": 12,
+    "heightMaxIn": 36,
+    "widthMinIn": 12,
+    "widthMaxIn": 24
+  },
+  "Aster kumleinii": {
+    "matureHeight": "12–24 in",
+    "matureWidth": "12–24 in",
+    "heightMinIn": 12,
+    "heightMaxIn": 24,
+    "widthMinIn": 12,
+    "widthMaxIn": 24
+  },
+  "Aster linariifolius": {
+    "matureHeight": "12–18 in",
+    "matureWidth": "6–12 in",
+    "heightMinIn": 12,
+    "heightMaxIn": 18,
+    "widthMinIn": 6,
+    "widthMaxIn": 12
+  },
+  "Aster porteri": {
+    "matureHeight": "10–24 in",
+    "matureWidth": "12–18 in",
+    "heightMinIn": 10,
+    "heightMaxIn": 24,
+    "widthMinIn": 12,
+    "widthMaxIn": 18
+  },
+  "Aster sericeus": {
+    "matureHeight": "12–24 in",
+    "matureWidth": "10–12 in",
+    "heightMinIn": 12,
+    "heightMaxIn": 24,
+    "widthMinIn": 10,
+    "widthMaxIn": 12
+  },
+  "Astragalus": {
+    "matureHeight": "2 in–3 ft",
+    "matureWidth": "6–18 in",
+    "heightMinIn": 2,
+    "heightMaxIn": 36,
+    "widthMinIn": 6,
+    "widthMaxIn": 18,
+    "sizeNote": "Genus range; low mat-forming natives (A. missouriensis, A. crassicarpus) to upright A. canadensis"
+  },
+  "Aubrieta": {
+    "matureHeight": "3–6 in",
+    "matureWidth": "12–24 in",
+    "heightMinIn": 3,
+    "heightMaxIn": 6,
+    "widthMinIn": 12,
+    "widthMaxIn": 24,
+    "sizeNote": "Genus range; trailing rock-garden mat"
+  },
+  "Aurinia saxatilis": {
+    "matureHeight": "8–12 in",
+    "matureWidth": "12–18 in",
+    "heightMinIn": 8,
+    "heightMaxIn": 12,
+    "widthMinIn": 12,
+    "widthMaxIn": 18
+  },
+  "Ballota": {
+    "matureHeight": "12–24 in",
+    "matureWidth": "1.5–3 ft",
+    "heightMinIn": 12,
+    "heightMaxIn": 24,
+    "widthMinIn": 18,
+    "widthMaxIn": 36,
+    "sizeNote": "Genus range; mounded subshrubs"
+  },
+  "Baptisia australis": {
+    "matureHeight": "3–4 ft",
+    "matureWidth": "3–4 ft",
+    "heightMinIn": 36,
+    "heightMaxIn": 48,
+    "widthMinIn": 36,
+    "widthMaxIn": 48
+  },
+  "Baptisia leucantha": {
+    "matureHeight": "3–5 ft",
+    "matureWidth": "2–3 ft",
+    "heightMinIn": 36,
+    "heightMaxIn": 60,
+    "widthMinIn": 24,
+    "widthMaxIn": 36
+  },
+  "Berlandiera lyrata": {
+    "matureHeight": "12–24 in",
+    "matureWidth": "12–24 in",
+    "heightMinIn": 12,
+    "heightMaxIn": 24,
+    "widthMinIn": 12,
+    "widthMaxIn": 24
+  },
+  "Bouteloua gracilis": {
+    "matureHeight": "12–24 in",
+    "matureWidth": "12–24 in",
+    "heightMinIn": 12,
+    "heightMaxIn": 24,
+    "widthMinIn": 12,
+    "widthMaxIn": 24,
+    "sizeNote": "Warm-season bunchgrass; foliage 6–12 in"
+  },
+  "Buchloe dactyloides": {
+    "matureHeight": "3–8 in",
+    "matureWidth": "12–24 in",
+    "heightMinIn": 3,
+    "heightMaxIn": 8,
+    "widthMinIn": 12,
+    "widthMaxIn": 24,
+    "sizeNote": "Stoloniferous turfgrass; spreads to form sod"
+  },
+  "Calamagrostis x acutiflora 'Stricta'": {
+    "matureHeight": "3–5 ft",
+    "matureWidth": "18–24 in",
+    "heightMinIn": 36,
+    "heightMaxIn": 60,
+    "widthMinIn": 18,
+    "widthMaxIn": 24,
+    "sizeNote": "Upright cool-season clump grass"
+  },
+  "Calamintha": {
+    "matureHeight": "12–24 in",
+    "matureWidth": "12–24 in",
+    "heightMinIn": 12,
+    "heightMaxIn": 24,
+    "widthMinIn": 12,
+    "widthMaxIn": 24,
+    "sizeNote": "Genus range"
+  },
+  "Callirhoe": {
+    "matureHeight": "6–12 in",
+    "matureWidth": "1–3 ft",
+    "heightMinIn": 6,
+    "heightMaxIn": 12,
+    "widthMinIn": 12,
+    "widthMaxIn": 36,
+    "sizeNote": "Genus range; trailing mat-former"
+  },
+  "Campanula aucheri, C. bellidifolia, C. sarmatica, C. thessala, C. tridentata": {
+    "matureHeight": "4–20 in",
+    "matureWidth": "6–12 in",
+    "heightMinIn": 4,
+    "heightMaxIn": 20,
+    "widthMinIn": 6,
+    "widthMaxIn": 12,
+    "sizeNote": "Dwarf to compact alpine bellflowers"
+  },
+  "Carlina": {
+    "matureHeight": "2–10 in",
+    "matureWidth": "10–12 in",
+    "heightMinIn": 2,
+    "heightMaxIn": 10,
+    "widthMinIn": 10,
+    "widthMaxIn": 12,
+    "sizeNote": "Genus range; stemless alpine thistle rosettes"
+  },
+  "Castilleja": {
+    "matureHeight": "6–24 in",
+    "matureWidth": "6–18 in",
+    "heightMinIn": 6,
+    "heightMaxIn": 24,
+    "widthMinIn": 6,
+    "widthMaxIn": 18,
+    "sizeNote": "Genus range across drought-tolerant western species (e.g., C. integra, C. chromosa, C. linariifolia)"
+  },
+  "Catananche": {
+    "matureHeight": "18–24 in",
+    "matureWidth": "12–18 in",
+    "heightMinIn": 18,
+    "heightMaxIn": 24,
+    "widthMinIn": 12,
+    "widthMaxIn": 18,
+    "sizeNote": "Genus range (primarily C. caerulea)"
+  },
+  "Cephalaria alpina": {
+    "matureHeight": "4–6 ft",
+    "matureWidth": "2–3 ft",
+    "heightMinIn": 48,
+    "heightMaxIn": 72,
+    "widthMinIn": 24,
+    "widthMaxIn": 36
+  },
+  "Ceratostigma plumbaginoides": {
+    "matureHeight": "8–12 in",
+    "matureWidth": "12–18 in",
+    "heightMinIn": 8,
+    "heightMaxIn": 12,
+    "widthMinIn": 12,
+    "widthMaxIn": 18,
+    "sizeNote": "Spreading mat-forming groundcover"
+  },
+  "Chrysopsis": {
+    "matureHeight": "6–24 in",
+    "matureWidth": "12–24 in",
+    "heightMinIn": 6,
+    "heightMaxIn": 24,
+    "widthMinIn": 12,
+    "widthMaxIn": 24,
+    "sizeNote": "Genus range across golden asters (syn. Heterotheca)"
+  },
+  "Coreopsis grandiflora": {
+    "matureHeight": "18–24 in",
+    "matureWidth": "12–18 in",
+    "heightMinIn": 18,
+    "heightMaxIn": 24,
+    "widthMinIn": 12,
+    "widthMaxIn": 18
+  },
+  "Coreopsis verticillata": {
+    "matureHeight": "1.5–2.5 ft",
+    "matureWidth": "18–24 in",
+    "heightMinIn": 18,
+    "heightMaxIn": 30,
+    "widthMinIn": 18,
+    "widthMaxIn": 24
+  },
+  "Coryphantha vivipara": {
+    "matureHeight": "2–6 in",
+    "matureWidth": "4–12 in",
+    "heightMinIn": 2,
+    "heightMaxIn": 6,
+    "widthMinIn": 4,
+    "widthMaxIn": 12,
+    "sizeNote": "Small clumping globular cactus (syn. Escobaria vivipara)"
+  },
+  "Crambe": {
+    "matureHeight": "2–6 ft",
+    "matureWidth": "2–5 ft",
+    "heightMinIn": 24,
+    "heightMaxIn": 72,
+    "widthMinIn": 24,
+    "widthMaxIn": 60,
+    "sizeNote": "Genus range (C. maritima 2–3 ft; C. cordifolia 5–6 ft)"
+  },
+  "Dalea purpurea": {
+    "matureHeight": "1.5–2.5 ft",
+    "matureWidth": "12–18 in",
+    "heightMinIn": 18,
+    "heightMaxIn": 30,
+    "widthMinIn": 12,
+    "widthMaxIn": 18
+  },
+  "Delosperma": {
+    "matureHeight": "2–6 in",
+    "matureWidth": "12–24 in",
+    "heightMinIn": 2,
+    "heightMaxIn": 6,
+    "widthMinIn": 12,
+    "widthMaxIn": 24,
+    "sizeNote": "Genus range; low mat-forming succulent groundcovers"
+  },
+  "Dianthus": {
+    "matureHeight": "4–18 in",
+    "matureWidth": "6–18 in",
+    "heightMinIn": 4,
+    "heightMaxIn": 18,
+    "widthMinIn": 6,
+    "widthMaxIn": 18,
+    "sizeNote": "Genus range across alpine and border pinks"
+  },
+  "Dictamnus": {
+    "matureHeight": "2–3 ft",
+    "matureWidth": "2–3 ft",
+    "heightMinIn": 24,
+    "heightMaxIn": 36,
+    "widthMinIn": 24,
+    "widthMaxIn": 36,
+    "sizeNote": "Genus range (primarily D. albus)"
+  },
+  "Digitalis lanata": {
+    "matureHeight": "2–3 ft",
+    "matureWidth": "12–18 in",
+    "heightMinIn": 24,
+    "heightMaxIn": 36,
+    "widthMinIn": 12,
+    "widthMaxIn": 18
+  },
+  "Digitalis obscura": {
+    "matureHeight": "18–24 in",
+    "matureWidth": "12–18 in",
+    "heightMinIn": 18,
+    "heightMaxIn": 24,
+    "widthMinIn": 12,
+    "widthMaxIn": 18
+  },
+  "Dracocephalum": {
+    "matureHeight": "12–24 in",
+    "matureWidth": "12–18 in",
+    "heightMinIn": 12,
+    "heightMaxIn": 24,
+    "widthMinIn": 12,
+    "widthMaxIn": 18,
+    "sizeNote": "Genus range across perennial garden species"
+  },
+  "Echinacea": {
+    "matureHeight": "2–4 ft",
+    "matureWidth": "18–24 in",
+    "heightMinIn": 24,
+    "heightMaxIn": 48,
+    "widthMinIn": 18,
+    "widthMaxIn": 24,
+    "sizeNote": "Genus range across coneflower species and hybrids"
+  },
+  "Echinocereus": {
+    "matureHeight": "4–12 in",
+    "matureWidth": "6–18 in",
+    "heightMinIn": 4,
+    "heightMaxIn": 12,
+    "widthMinIn": 6,
+    "widthMaxIn": 18,
+    "sizeNote": "Genus range; clumping cold-hardy hedgehog cacti"
+  },
+  "Echinops": {
+    "matureHeight": "2.5–4 ft",
+    "matureWidth": "1.5–2.5 ft",
+    "heightMinIn": 30,
+    "heightMaxIn": 48,
+    "widthMinIn": 18,
+    "widthMaxIn": 30,
+    "sizeNote": "Genus range across globe thistles"
+  },
+  "Enceliopsis": {
+    "matureHeight": "1–2.5 ft",
+    "matureWidth": "12–24 in",
+    "heightMinIn": 12,
+    "heightMaxIn": 30,
+    "widthMinIn": 12,
+    "widthMaxIn": 24,
+    "sizeNote": "Genus range; basal foliage 6–16 in, flower stalks 1–2.5 ft"
+  },
+  "Erigeron": {
+    "matureHeight": "4–24 in",
+    "matureWidth": "6–18 in",
+    "heightMinIn": 4,
+    "heightMaxIn": 24,
+    "widthMinIn": 6,
+    "widthMaxIn": 18,
+    "sizeNote": "Genus range from alpine cushions to taller prairie fleabanes"
+  },
+  "Eriogonum": {
+    "matureHeight": "0.5–3 ft",
+    "matureWidth": "1–3 ft",
+    "heightMinIn": 6,
+    "heightMaxIn": 36,
+    "widthMinIn": 12,
+    "widthMaxIn": 36,
+    "sizeNote": "Genus range from mat-forming species to shrubby buckwheats"
+  },
+  "Eriophyllum lanatum": {
+    "matureHeight": "12–18 in",
+    "matureWidth": "12–24 in",
+    "heightMinIn": 12,
+    "heightMaxIn": 18,
+    "widthMinIn": 12,
+    "widthMaxIn": 24
+  },
+  "Eryngium": {
+    "matureHeight": "1.5–3.5 ft",
+    "matureWidth": "12–24 in",
+    "heightMinIn": 18,
+    "heightMaxIn": 42,
+    "widthMinIn": 12,
+    "widthMaxIn": 24,
+    "sizeNote": "Genus range across xeric sea hollies"
+  },
+  "Erysimum": {
+    "matureHeight": "6–24 in",
+    "matureWidth": "12–18 in",
+    "heightMinIn": 6,
+    "heightMaxIn": 24,
+    "widthMinIn": 12,
+    "widthMaxIn": 18,
+    "sizeNote": "Genus range across perennial wallflowers"
+  },
+  "Euphorbia epithymoides (aka E. polychroma)": {
+    "matureHeight": "12–18 in",
+    "matureWidth": "12–18 in",
+    "heightMinIn": 12,
+    "heightMaxIn": 18,
+    "widthMinIn": 12,
+    "widthMaxIn": 18
+  },
+  "Euphorbia nicaeensis": {
+    "matureHeight": "1.5–2.5 ft",
+    "matureWidth": "16–24 in",
+    "heightMinIn": 18,
+    "heightMaxIn": 30,
+    "widthMinIn": 16,
+    "widthMaxIn": 24
+  },
+  "Euphorbia rigida": {
+    "matureHeight": "18–24 in",
+    "matureWidth": "2–3 ft",
+    "heightMinIn": 18,
+    "heightMaxIn": 24,
+    "widthMinIn": 24,
+    "widthMaxIn": 36
+  },
+  "Ferula": {
+    "matureHeight": "4–8 ft",
+    "matureWidth": "3–5 ft",
+    "heightMinIn": 48,
+    "heightMaxIn": 96,
+    "widthMinIn": 36,
+    "widthMaxIn": 60,
+    "sizeNote": "Genus range; foliage mound 3–4 ft, flower stalks 6–8+ ft"
+  },
+  "Festuca": {
+    "matureHeight": "6–18 in",
+    "matureWidth": "8–18 in",
+    "heightMinIn": 6,
+    "heightMaxIn": 18,
+    "widthMinIn": 8,
+    "widthMaxIn": 18,
+    "sizeNote": "Genus range across ornamental dryland fescues"
+  },
+  "Gaillardia": {
+    "matureHeight": "1–2.5 ft",
+    "matureWidth": "12–24 in",
+    "heightMinIn": 12,
+    "heightMaxIn": 30,
+    "widthMinIn": 12,
+    "widthMaxIn": 24,
+    "sizeNote": "Genus range across blanket flowers"
+  },
+  "Gaura": {
+    "matureHeight": "2–4 ft",
+    "matureWidth": "2–3 ft",
+    "heightMinIn": 24,
+    "heightMaxIn": 48,
+    "widthMinIn": 24,
+    "widthMaxIn": 36,
+    "sizeNote": "Genus range (syn. Oenothera lindheimeri)"
+  },
+  "Geranium cinereum, G. sanguineum, G. sessiliflorum 'Nigricans', G. subcaulescens": {
+    "matureHeight": "4–15 in",
+    "matureWidth": "12–24 in",
+    "heightMinIn": 4,
+    "heightMaxIn": 15,
+    "widthMinIn": 12,
+    "widthMaxIn": 24,
+    "sizeNote": "Combined range for listed low-growing hardy geraniums"
+  },
+  "Goniolimon tataricum": {
+    "matureHeight": "12–18 in",
+    "matureWidth": "12–18 in",
+    "heightMinIn": 12,
+    "heightMaxIn": 18,
+    "widthMinIn": 12,
+    "widthMaxIn": 18
+  },
+  "Gutierrezia sarothrae": {
+    "matureHeight": "12–24 in",
+    "matureWidth": "12–24 in",
+    "heightMinIn": 12,
+    "heightMaxIn": 24,
+    "widthMinIn": 12,
+    "widthMaxIn": 24,
+    "sizeNote": "Woody-based subshrub"
+  },
+  "Haplopappus": {
+    "matureHeight": "6–18 in",
+    "matureWidth": "12–18 in",
+    "heightMinIn": 6,
+    "heightMaxIn": 18,
+    "widthMinIn": 12,
+    "widthMaxIn": 18,
+    "sizeNote": "Genus range across rock-garden perennial species"
+  },
+  "Hedysarum alpinum": {
+    "matureHeight": "1–3 ft",
+    "matureWidth": "12–24 in",
+    "heightMinIn": 12,
+    "heightMaxIn": 36,
+    "widthMinIn": 12,
+    "widthMaxIn": 24
+  },
+  "Helichrysum": {
+    "matureHeight": "6–24 in",
+    "matureWidth": "12–24 in",
+    "heightMinIn": 6,
+    "heightMaxIn": 24,
+    "widthMinIn": 12,
+    "widthMaxIn": 24,
+    "sizeNote": "Genus range across hardy dryland everlasting species"
+  },
+  "Helictotrichon sempervirens": {
+    "matureHeight": "2–3 ft",
+    "matureWidth": "2–3 ft",
+    "heightMinIn": 24,
+    "heightMaxIn": 36,
+    "widthMinIn": 24,
+    "widthMaxIn": 36
+  },
+  "Heliopsis": {
+    "matureHeight": "2–4 ft",
+    "matureWidth": "18–24 in",
+    "heightMinIn": 24,
+    "heightMaxIn": 48,
+    "widthMinIn": 18,
+    "widthMaxIn": 24,
+    "sizeNote": "Genus range across false sunflowers"
+  },
+  "Hymenoxys": {
+    "matureHeight": "6–15 in",
+    "matureWidth": "8–15 in",
+    "heightMinIn": 6,
+    "heightMaxIn": 15,
+    "widthMinIn": 8,
+    "widthMaxIn": 15,
+    "sizeNote": "Genus range (syn. Tetraneuris)"
+  },
+  "Iberis": {
+    "matureHeight": "6–12 in",
+    "matureWidth": "12–18 in",
+    "heightMinIn": 6,
+    "heightMaxIn": 12,
+    "widthMinIn": 12,
+    "widthMaxIn": 18,
+    "sizeNote": "Genus range; evergreen subshrub/perennial candytufts"
+  },
+  "Incarvillea olgae": {
+    "matureHeight": "3–4 ft",
+    "matureWidth": "12–24 in",
+    "heightMinIn": 36,
+    "heightMaxIn": 48,
+    "widthMinIn": 12,
+    "widthMaxIn": 24
+  },
+  "Ipomoea leptophylla": {
+    "matureHeight": "2–4 ft",
+    "matureWidth": "3–6 ft",
+    "heightMinIn": 24,
+    "heightMaxIn": 48,
+    "widthMinIn": 36,
+    "widthMaxIn": 72,
+    "sizeNote": "Sprawling bush habit from massive taproot"
+  },
+  "Iris": {
+    "matureHeight": "1.5–3 ft",
+    "matureWidth": "12–18 in",
+    "heightMinIn": 18,
+    "heightMaxIn": 36,
+    "widthMinIn": 12,
+    "widthMaxIn": 18,
+    "sizeNote": "Genus range for arilbred iris hybrids"
+  },
+  "Iris germanica": {
+    "matureHeight": "2–3 ft",
+    "matureWidth": "12–24 in",
+    "heightMinIn": 24,
+    "heightMaxIn": 36,
+    "widthMinIn": 12,
+    "widthMaxIn": 24
+  },
+  "Iris orientalis": {
+    "matureHeight": "2–3 ft",
+    "matureWidth": "18–24 in",
+    "heightMinIn": 24,
+    "heightMaxIn": 36,
+    "widthMinIn": 18,
+    "widthMaxIn": 24
+  },
+  "Iris pallida": {
+    "matureHeight": "2–3 ft",
+    "matureWidth": "12–24 in",
+    "heightMinIn": 24,
+    "heightMaxIn": 36,
+    "widthMinIn": 12,
+    "widthMaxIn": 24
+  },
+  "Iris pumila": {
+    "matureHeight": "4–8 in",
+    "matureWidth": "6–12 in",
+    "heightMinIn": 4,
+    "heightMaxIn": 8,
+    "widthMinIn": 6,
+    "widthMaxIn": 12
+  },
+  "Iris spuria": {
+    "matureHeight": "2–4 ft",
+    "matureWidth": "18–24 in",
+    "heightMinIn": 24,
+    "heightMaxIn": 48,
+    "widthMinIn": 18,
+    "widthMaxIn": 24
+  },
+  "Jurinea": {
+    "matureHeight": "8–24 in",
+    "matureWidth": "12–24 in",
+    "heightMinIn": 8,
+    "heightMaxIn": 24,
+    "widthMinIn": 12,
+    "widthMaxIn": 24,
+    "sizeNote": "Genus range across alpine and steppe species"
+  },
+  "Jurinella": {
+    "matureHeight": "6–24 in",
+    "matureWidth": "12–20 in",
+    "heightMinIn": 6,
+    "heightMaxIn": 24,
+    "widthMinIn": 12,
+    "widthMaxIn": 20,
+    "sizeNote": "Genus range across alpine cushion/rosette species"
+  },
+  "Knautia macedonica": {
+    "matureHeight": "2–3 ft",
+    "matureWidth": "18–24 in",
+    "heightMinIn": 24,
+    "heightMaxIn": 36,
+    "widthMinIn": 18,
+    "widthMaxIn": 24
+  },
+  "Kniphofia": {
+    "matureHeight": "2–4 ft",
+    "matureWidth": "1.5–2.5 ft",
+    "heightMinIn": 24,
+    "heightMaxIn": 48,
+    "widthMinIn": 18,
+    "widthMaxIn": 30,
+    "sizeNote": "Genus range across red hot pokers"
+  },
+  "Koeleria cristata": {
+    "matureHeight": "12–24 in",
+    "matureWidth": "12–18 in",
+    "heightMinIn": 12,
+    "heightMaxIn": 24,
+    "widthMinIn": 12,
+    "widthMaxIn": 18
+  },
+  "Lamium eriocephalum": {
+    "matureHeight": "2–6 in",
+    "matureWidth": "6–12 in",
+    "heightMinIn": 2,
+    "heightMaxIn": 6,
+    "widthMinIn": 6,
+    "widthMaxIn": 12,
+    "sizeNote": "Alpine scree cushion perennial"
+  },
+  "Lathyrus polymorphos": {
+    "matureHeight": "8–24 in",
+    "matureWidth": "1–3 ft",
+    "heightMinIn": 8,
+    "heightMaxIn": 24,
+    "widthMinIn": 12,
+    "widthMaxIn": 36
+  },
+  "Lavatera": {
+    "matureHeight": "3–6 ft",
+    "matureWidth": "3–5 ft",
+    "heightMinIn": 36,
+    "heightMaxIn": 72,
+    "widthMinIn": 36,
+    "widthMaxIn": 60,
+    "sizeNote": "Genus range; woody-based shrubby mallows"
+  },
+  "Lesquerella": {
+    "matureHeight": "4–12 in",
+    "matureWidth": "6–12 in",
+    "heightMinIn": 4,
+    "heightMaxIn": 12,
+    "widthMinIn": 6,
+    "widthMaxIn": 12,
+    "sizeNote": "Genus range across dryland bladderpods"
+  },
+  "Leuzea conifera": {
+    "matureHeight": "6–12 in",
+    "matureWidth": "6–12 in",
+    "heightMinIn": 6,
+    "heightMaxIn": 12,
+    "widthMinIn": 6,
+    "widthMaxIn": 12
+  },
+  "Limonium": {
+    "matureHeight": "12–24 in",
+    "matureWidth": "12–24 in",
+    "heightMinIn": 12,
+    "heightMaxIn": 24,
+    "widthMinIn": 12,
+    "widthMaxIn": 24,
+    "sizeNote": "Genus range across perennial sea lavenders"
+  },
+  "Linum": {
+    "matureHeight": "12–24 in",
+    "matureWidth": "12–18 in",
+    "heightMinIn": 12,
+    "heightMaxIn": 24,
+    "widthMinIn": 12,
+    "widthMaxIn": 18,
+    "sizeNote": "Genus range across perennial blue and yellow flaxes"
+  },
+  "Lithospermum canescens, L. caroliniense, L. incisum": {
+    "matureHeight": "6–18 in",
+    "matureWidth": "8–15 in",
+    "heightMinIn": 6,
+    "heightMaxIn": 18,
+    "widthMinIn": 8,
+    "widthMaxIn": 15,
+    "sizeNote": "Combined range for listed native puccoon species"
+  },
+  "Lupinus argenteus": {
+    "matureHeight": "1.5–2.5 ft",
+    "matureWidth": "18–24 in",
+    "heightMinIn": 18,
+    "heightMaxIn": 30,
+    "widthMinIn": 18,
+    "widthMaxIn": 24
+  },
+  "Manfreda virginica (aka Agave virginica)": {
+    "matureHeight": "3–5 ft",
+    "matureWidth": "1–2.5 ft",
+    "heightMinIn": 36,
+    "heightMaxIn": 60,
+    "widthMinIn": 12,
+    "widthMaxIn": 30,
+    "sizeNote": "Basal rosette 6–16 in tall; flower spike reaches 3–5 ft"
+  },
+  "Melampodium leucanthum": {
+    "matureHeight": "8–12 in",
+    "matureWidth": "12–18 in",
+    "heightMinIn": 8,
+    "heightMaxIn": 12,
+    "widthMinIn": 12,
+    "widthMaxIn": 18
+  },
+  "Mertensia lanceolata": {
+    "matureHeight": "6–15 in",
+    "matureWidth": "6–12 in",
+    "heightMinIn": 6,
+    "heightMaxIn": 15,
+    "widthMinIn": 6,
+    "widthMaxIn": 12
+  },
+  "Mirabilis multiflora": {
+    "matureHeight": "12–18 in",
+    "matureWidth": "3–5 ft",
+    "heightMinIn": 12,
+    "heightMaxIn": 18,
+    "widthMinIn": 36,
+    "widthMaxIn": 60,
+    "sizeNote": "Wide-spreading mounding perennial"
+  },
+  "Nepeta": {
+    "matureHeight": "1–2.5 ft",
+    "matureWidth": "1.5–3 ft",
+    "heightMinIn": 12,
+    "heightMaxIn": 30,
+    "widthMinIn": 18,
+    "widthMaxIn": 36,
+    "sizeNote": "Genus range across ornamental catmints"
+  },
+  "Neobesseya missouriensis": {
+    "matureHeight": "2–4 in",
+    "matureWidth": "3–8 in",
+    "heightMinIn": 2,
+    "heightMaxIn": 4,
+    "widthMinIn": 3,
+    "widthMaxIn": 8,
+    "sizeNote": "Low clumping globular cactus (syn. Escobaria missouriensis)"
+  },
+  "Nolina microcarpa": {
+    "matureHeight": "2–3 ft",
+    "matureWidth": "3–4 ft",
+    "heightMinIn": 24,
+    "heightMaxIn": 36,
+    "widthMinIn": 36,
+    "widthMaxIn": 48
+  },
+  "Ononis": {
+    "matureHeight": "6–24 in",
+    "matureWidth": "18–24 in",
+    "heightMinIn": 6,
+    "heightMaxIn": 24,
+    "widthMinIn": 18,
+    "widthMaxIn": 24,
+    "sizeNote": "Genus range; low woody-based subshrubs"
+  },
+  "Onosma": {
+    "matureHeight": "8–18 in",
+    "matureWidth": "12–18 in",
+    "heightMinIn": 8,
+    "heightMaxIn": 18,
+    "widthMinIn": 12,
+    "widthMaxIn": 18,
+    "sizeNote": "Genus range across rock-garden species"
+  },
+  "Opuntia": {
+    "matureHeight": "0.5–4 ft",
+    "matureWidth": "1.5–5 ft",
+    "heightMinIn": 6,
+    "heightMaxIn": 48,
+    "widthMinIn": 18,
+    "widthMaxIn": 60,
+    "sizeNote": "Genus range from prostrate prickly pears to upright chollas"
+  },
+  "Oryzopsis hymenoides": {
+    "matureHeight": "12–24 in",
+    "matureWidth": "12–24 in",
+    "heightMinIn": 12,
+    "heightMaxIn": 24,
+    "widthMinIn": 12,
+    "widthMaxIn": 24,
+    "sizeNote": "Bunchgrass (syn. Achnatherum hymenoides)"
+  },
+  "Oxytropis": {
+    "matureHeight": "4–15 in",
+    "matureWidth": "6–15 in",
+    "heightMinIn": 4,
+    "heightMaxIn": 15,
+    "widthMinIn": 6,
+    "widthMaxIn": 15,
+    "sizeNote": "Genus range across tufted dryland species"
+  },
+  "Paeonia": {
+    "matureHeight": "2–3 ft",
+    "matureWidth": "2–3 ft",
+    "heightMinIn": 24,
+    "heightMaxIn": 36,
+    "widthMinIn": 24,
+    "widthMaxIn": 36,
+    "sizeNote": "Genus range across herbaceous garden peonies"
+  },
+  "Papaver": {
+    "matureHeight": "1–3 ft",
+    "matureWidth": "12–24 in",
+    "heightMinIn": 12,
+    "heightMaxIn": 36,
+    "widthMinIn": 12,
+    "widthMaxIn": 24,
+    "sizeNote": "Genus range from alpine poppies to Oriental poppies"
+  },
+  "Pardanthopsis dichotoma": {
+    "matureHeight": "2–3 ft",
+    "matureWidth": "12–18 in",
+    "heightMinIn": 24,
+    "heightMaxIn": 36,
+    "widthMinIn": 12,
+    "widthMaxIn": 18
+  },
+  "Pediocactus simpsonii": {
+    "matureHeight": "2–6 in",
+    "matureWidth": "3–6 in",
+    "heightMinIn": 2,
+    "heightMaxIn": 6,
+    "widthMinIn": 3,
+    "widthMaxIn": 6,
+    "sizeNote": "Small solitary or sparingly clustering globular cactus"
+  },
+  "Penstemon": {
+    "matureHeight": "0.5–3 ft",
+    "matureWidth": "8–24 in",
+    "heightMinIn": 6,
+    "heightMaxIn": 36,
+    "widthMinIn": 8,
+    "widthMaxIn": 24,
+    "sizeNote": "Genus range from alpine mat-formers to tall border beardtongues"
+  },
+  "Petalostemon purpureum": {
+    "matureHeight": "1.5–2.5 ft",
+    "matureWidth": "12–18 in",
+    "heightMinIn": 18,
+    "heightMaxIn": 30,
+    "widthMinIn": 12,
+    "widthMaxIn": 18,
+    "sizeNote": "Syn. Dalea purpurea"
+  },
+  "Petrorhagia saxifraga (aka Tunica saxifraga)": {
+    "matureHeight": "6–10 in",
+    "matureWidth": "12–18 in",
+    "heightMinIn": 6,
+    "heightMaxIn": 10,
+    "widthMinIn": 12,
+    "widthMaxIn": 18
+  },
+  "Phlomis": {
+    "matureHeight": "2–4 ft",
+    "matureWidth": "2–4 ft",
+    "heightMinIn": 24,
+    "heightMaxIn": 48,
+    "widthMinIn": 24,
+    "widthMaxIn": 48,
+    "sizeNote": "Genus range; herbaceous perennials and subshrubs"
+  },
+  "Phlox andicola": {
+    "matureHeight": "2–6 in",
+    "matureWidth": "6–12 in",
+    "heightMinIn": 2,
+    "heightMaxIn": 6,
+    "widthMinIn": 6,
+    "widthMaxIn": 12,
+    "sizeNote": "Rhizomatous mat-forming plains phlox"
+  },
+  "Phlox bifida": {
+    "matureHeight": "4–8 in",
+    "matureWidth": "12–18 in",
+    "heightMinIn": 4,
+    "heightMaxIn": 8,
+    "widthMinIn": 12,
+    "widthMaxIn": 18
+  },
+  "Phlox bryoides": {
+    "matureHeight": "1–3 in",
+    "matureWidth": "6–12 in",
+    "heightMinIn": 1,
+    "heightMaxIn": 3,
+    "widthMinIn": 6,
+    "widthMaxIn": 12,
+    "sizeNote": "Dense alpine cushion"
+  },
+  "Phlox douglasii": {
+    "matureHeight": "2–4 in",
+    "matureWidth": "12–18 in",
+    "heightMinIn": 2,
+    "heightMaxIn": 4,
+    "widthMinIn": 12,
+    "widthMaxIn": 18,
+    "sizeNote": "Mat-forming cushion phlox"
+  },
+  "Phlox hoodii": {
+    "matureHeight": "2–4 in",
+    "matureWidth": "8–15 in",
+    "heightMinIn": 2,
+    "heightMaxIn": 4,
+    "widthMinIn": 8,
+    "widthMaxIn": 15,
+    "sizeNote": "Tight cushion-forming phlox"
+  },
+  "Phlox missoulensis": {
+    "matureHeight": "1–4 in",
+    "matureWidth": "6–12 in",
+    "heightMinIn": 1,
+    "heightMaxIn": 4,
+    "widthMinIn": 6,
+    "widthMaxIn": 12,
+    "sizeNote": "Mat- or cushion-forming phlox"
+  },
+  "Phlox multiflora": {
+    "matureHeight": "3–6 in",
+    "matureWidth": "8–15 in",
+    "heightMinIn": 3,
+    "heightMaxIn": 6,
+    "widthMinIn": 8,
+    "widthMaxIn": 15
+  },
+  "Phlox nana": {
+    "matureHeight": "6–12 in",
+    "matureWidth": "8–15 in",
+    "heightMinIn": 6,
+    "heightMaxIn": 12,
+    "widthMinIn": 8,
+    "widthMaxIn": 15
+  },
+  "Phlox subulata": {
+    "matureHeight": "4–6 in",
+    "matureWidth": "18–24 in",
+    "heightMinIn": 4,
+    "heightMaxIn": 6,
+    "widthMinIn": 18,
+    "widthMaxIn": 24,
+    "sizeNote": "Spreading evergreen mat"
+  },
+  "Phlox tumulosa": {
+    "matureHeight": "1–2 in",
+    "matureWidth": "4–8 in",
+    "heightMinIn": 1,
+    "heightMaxIn": 2,
+    "widthMinIn": 4,
+    "widthMaxIn": 8,
+    "sizeNote": "Tight dwarf desert cushion"
+  },
+  "Phlox woodhousei": {
+    "matureHeight": "5–8 in",
+    "matureWidth": "12–16 in",
+    "heightMinIn": 5,
+    "heightMaxIn": 8,
+    "widthMinIn": 12,
+    "widthMaxIn": 16
+  },
+  "Physaria": {
+    "matureHeight": "4–12 in",
+    "matureWidth": "6–12 in",
+    "heightMinIn": 4,
+    "heightMaxIn": 12,
+    "widthMinIn": 6,
+    "widthMaxIn": 12,
+    "sizeNote": "Genus range across tufted dryland bladderpods"
+  },
+  "Psilostrophe": {
+    "matureHeight": "12–18 in",
+    "matureWidth": "12–18 in",
+    "heightMinIn": 12,
+    "heightMaxIn": 18,
+    "widthMinIn": 12,
+    "widthMaxIn": 18,
+    "sizeNote": "Genus range (e.g., P. tagetina, P. bakeri)"
+  },
+  "Pterocephalus": {
+    "matureHeight": "2–6 in",
+    "matureWidth": "12–20 in",
+    "heightMinIn": 2,
+    "heightMaxIn": 6,
+    "widthMinIn": 12,
+    "widthMaxIn": 20,
+    "sizeNote": "Genus range; low mat-forming rock-garden perennials"
+  },
+  "Ptilotrichum spinosum": {
+    "matureHeight": "4–12 in",
+    "matureWidth": "12–16 in",
+    "heightMinIn": 4,
+    "heightMaxIn": 12,
+    "widthMinIn": 12,
+    "widthMaxIn": 16,
+    "sizeNote": "Compact woody subshrub (syn. Hormathophylla spinosa)"
+  },
+  "Pulsatilla": {
+    "matureHeight": "6–12 in",
+    "matureWidth": "8–12 in",
+    "heightMinIn": 6,
+    "heightMaxIn": 12,
+    "widthMinIn": 8,
+    "widthMaxIn": 12,
+    "sizeNote": "Genus range across pasqueflowers"
+  },
+  "Ratibida": {
+    "matureHeight": "1.5–3 ft",
+    "matureWidth": "12–24 in",
+    "heightMinIn": 18,
+    "heightMaxIn": 36,
+    "widthMinIn": 12,
+    "widthMaxIn": 24,
+    "sizeNote": "Genus range across prairie coneflowers"
+  },
+  "Rudbeckia": {
+    "matureHeight": "1.5–3 ft",
+    "matureWidth": "12–24 in",
+    "heightMinIn": 18,
+    "heightMaxIn": 36,
+    "widthMinIn": 12,
+    "widthMaxIn": 24,
+    "sizeNote": "Genus range across drought-tolerant black-eyed Susans"
+  },
+  "Ruellia": {
+    "matureHeight": "1–2.5 ft",
+    "matureWidth": "12–24 in",
+    "heightMinIn": 12,
+    "heightMaxIn": 30,
+    "widthMinIn": 12,
+    "widthMaxIn": 24,
+    "sizeNote": "Genus range across hardy wild petunias (e.g., R. humilis, R. brittoniana)"
+  },
+  "Rumex venosus": {
+    "matureHeight": "6–15 in",
+    "matureWidth": "12–24 in",
+    "heightMinIn": 6,
+    "heightMaxIn": 15,
+    "widthMinIn": 12,
+    "widthMaxIn": 24
+  },
+  "Ruta graveolens": {
+    "matureHeight": "2–3 ft",
+    "matureWidth": "18–24 in",
+    "heightMinIn": 24,
+    "heightMaxIn": 36,
+    "widthMinIn": 18,
+    "widthMaxIn": 24,
+    "sizeNote": "Woody-based subshrub"
+  },
+  "Scabiosa graminifolia": {
+    "matureHeight": "10–15 in",
+    "matureWidth": "12–18 in",
+    "heightMinIn": 10,
+    "heightMaxIn": 15,
+    "widthMinIn": 12,
+    "widthMaxIn": 18
+  },
+  "Scabiosa ochroleuca": {
+    "matureHeight": "1.5–3 ft",
+    "matureWidth": "12–24 in",
+    "heightMinIn": 18,
+    "heightMaxIn": 36,
+    "widthMinIn": 12,
+    "widthMaxIn": 24
+  },
+  "Schivereckia podolica": {
+    "matureHeight": "3–6 in",
+    "matureWidth": "6–12 in",
+    "heightMinIn": 3,
+    "heightMaxIn": 6,
+    "widthMinIn": 6,
+    "widthMaxIn": 12
+  },
+  "Schizachyrium scoparium": {
+    "matureHeight": "2–4 ft",
+    "matureWidth": "1.5–2.5 ft",
+    "heightMinIn": 24,
+    "heightMaxIn": 48,
+    "widthMinIn": 18,
+    "widthMaxIn": 30
+  },
+  "Sclerocactus whipplei": {
+    "matureHeight": "2–6 in",
+    "matureWidth": "2–4 in",
+    "heightMinIn": 2,
+    "heightMaxIn": 6,
+    "widthMinIn": 2,
+    "widthMaxIn": 4
+  },
+  "Schrankia": {
+    "matureHeight": "6–24 in",
+    "matureWidth": "3–4 ft",
+    "heightMinIn": 6,
+    "heightMaxIn": 24,
+    "widthMinIn": 36,
+    "widthMaxIn": 48,
+    "sizeNote": "Genus range; trailing prickly perennial"
+  },
+  "Scutellaria": {
+    "matureHeight": "6–24 in",
+    "matureWidth": "12–24 in",
+    "heightMinIn": 6,
+    "heightMaxIn": 24,
+    "widthMinIn": 12,
+    "widthMaxIn": 24,
+    "sizeNote": "Genus range; compact mounding perennials and subshrubs"
+  },
+  "Sempervivum": {
+    "matureHeight": "2–8 in",
+    "matureWidth": "6–18 in",
+    "heightMinIn": 2,
+    "heightMaxIn": 8,
+    "widthMinIn": 6,
+    "widthMaxIn": 18,
+    "sizeNote": "Genus range; mat-forming succulent rosettes"
+  },
+  "Sidalcea": {
+    "matureHeight": "1.5–3 ft",
+    "matureWidth": "1.5–2.5 ft",
+    "heightMinIn": 18,
+    "heightMaxIn": 36,
+    "widthMinIn": 18,
+    "widthMaxIn": 30,
+    "sizeNote": "Genus range; upright clumping perennials"
+  },
+  "Sideritis": {
+    "matureHeight": "9–18 in",
+    "matureWidth": "12–18 in",
+    "heightMinIn": 9,
+    "heightMaxIn": 18,
+    "widthMinIn": 12,
+    "widthMaxIn": 18,
+    "sizeNote": "Genus range; woolly silver-foliaged subshrubs"
+  },
+  "Silene laciniata": {
+    "matureHeight": "1–2.5 ft",
+    "matureWidth": "12–24 in",
+    "heightMinIn": 12,
+    "heightMaxIn": 30,
+    "widthMinIn": 12,
+    "widthMaxIn": 24
+  },
+  "Solidago puberula, S. rugosa, S. sempervirens, S. spathulata": {
+    "matureHeight": "1.5–5 ft",
+    "matureWidth": "1.5–3 ft",
+    "heightMinIn": 18,
+    "heightMaxIn": 60,
+    "widthMinIn": 18,
+    "widthMaxIn": 36,
+    "sizeNote": "Range across listed goldenrod species; shorter in dry soils"
+  },
+  "Sorghastrum avenaceum": {
+    "matureHeight": "3–6 ft",
+    "matureWidth": "1.5–3 ft",
+    "heightMinIn": 36,
+    "heightMaxIn": 72,
+    "widthMinIn": 18,
+    "widthMaxIn": 36
+  },
+  "Sphaeralcea": {
+    "matureHeight": "0.5–4 ft",
+    "matureWidth": "1–4 ft",
+    "heightMinIn": 6,
+    "heightMaxIn": 48,
+    "widthMinIn": 12,
+    "widthMaxIn": 48,
+    "sizeNote": "Genus range; from low creeping S. coccinea to shrubby S. ambigua"
+  },
+  "Sphaeromeria capitata": {
+    "matureHeight": "4–8 in",
+    "matureWidth": "6–12 in",
+    "heightMinIn": 4,
+    "heightMaxIn": 8,
+    "widthMinIn": 6,
+    "widthMaxIn": 12
+  },
+  "Spraguea umbellata": {
+    "matureHeight": "1–4 in",
+    "matureWidth": "4–6 in",
+    "heightMinIn": 1,
+    "heightMaxIn": 4,
+    "widthMinIn": 4,
+    "widthMaxIn": 6
+  },
+  "Stanleya": {
+    "matureHeight": "2–5 ft",
+    "matureWidth": "2–3 ft",
+    "heightMinIn": 24,
+    "heightMaxIn": 60,
+    "widthMinIn": 24,
+    "widthMaxIn": 36,
+    "sizeNote": "Genus range; woody-based native perennial"
+  },
+  "Stipa comata": {
+    "matureHeight": "1.5–3 ft",
+    "matureWidth": "12–24 in",
+    "heightMinIn": 18,
+    "heightMaxIn": 36,
+    "widthMinIn": 12,
+    "widthMaxIn": 24
+  },
+  "Tanacetum densum var. amani": {
+    "matureHeight": "6–12 in",
+    "matureWidth": "18–24 in",
+    "heightMinIn": 6,
+    "heightMaxIn": 12,
+    "widthMinIn": 18,
+    "widthMaxIn": 24
+  },
+  "Tanacetum niveum": {
+    "matureHeight": "1.5–2.5 ft",
+    "matureWidth": "1.5–2.5 ft",
+    "heightMinIn": 18,
+    "heightMaxIn": 30,
+    "widthMinIn": 18,
+    "widthMaxIn": 30
+  },
+  "Teucrium": {
+    "matureHeight": "6–24 in",
+    "matureWidth": "12–24 in",
+    "heightMinIn": 6,
+    "heightMaxIn": 24,
+    "widthMinIn": 12,
+    "widthMaxIn": 24,
+    "sizeNote": "Genus range; hardy creeping to mounding subshrubs"
+  },
+  "Thermopsis fabacea": {
+    "matureHeight": "2–4 ft",
+    "matureWidth": "1.5–3 ft",
+    "heightMinIn": 24,
+    "heightMaxIn": 48,
+    "widthMinIn": 18,
+    "widthMaxIn": 36
+  },
+  "Thymus": {
+    "matureHeight": "1–12 in",
+    "matureWidth": "12–24 in",
+    "heightMinIn": 1,
+    "heightMaxIn": 12,
+    "widthMinIn": 12,
+    "widthMaxIn": 24,
+    "sizeNote": "Genus range; creeping mats to low subshrubs"
+  },
+  "Townsendia": {
+    "matureHeight": "2–6 in",
+    "matureWidth": "4–10 in",
+    "heightMinIn": 2,
+    "heightMaxIn": 6,
+    "widthMinIn": 4,
+    "widthMaxIn": 10,
+    "sizeNote": "Genus range; cushion-forming alpine and plains perennials"
+  },
+  "Tradescantia occidentalis": {
+    "matureHeight": "1–2.5 ft",
+    "matureWidth": "12–24 in",
+    "heightMinIn": 12,
+    "heightMaxIn": 30,
+    "widthMinIn": 12,
+    "widthMaxIn": 24
+  },
+  "Vella spinosa": {
+    "matureHeight": "8–12 in",
+    "matureWidth": "12–18 in",
+    "heightMinIn": 8,
+    "heightMaxIn": 12,
+    "widthMinIn": 12,
+    "widthMaxIn": 18,
+    "sizeNote": "Compact spiny subshrub"
+  },
+  "Verbena": {
+    "matureHeight": "0.5–4 ft",
+    "matureWidth": "1–3 ft",
+    "heightMinIn": 6,
+    "heightMaxIn": 48,
+    "widthMinIn": 12,
+    "widthMaxIn": 36,
+    "sizeNote": "Genus range; from trailing groundcovers to upright V. stricta"
+  },
+  "Veronica": {
+    "matureHeight": "0.25–2.5 ft",
+    "matureWidth": "1–2.5 ft",
+    "heightMinIn": 3,
+    "heightMaxIn": 30,
+    "widthMinIn": 12,
+    "widthMaxIn": 30,
+    "sizeNote": "Genus range; from creeping mat-formers to upright spikes"
+  },
+  "Viguiera multiflora": {
+    "matureHeight": "1.5–3.5 ft",
+    "matureWidth": "2–3 ft",
+    "heightMinIn": 18,
+    "heightMaxIn": 42,
+    "widthMinIn": 24,
+    "widthMaxIn": 36
+  },
+  "Zauschneria": {
+    "matureHeight": "1–3 ft",
+    "matureWidth": "1.5–3 ft",
+    "heightMinIn": 12,
+    "heightMaxIn": 36,
+    "widthMinIn": 18,
+    "widthMaxIn": 36,
+    "sizeNote": "Genus range; spreading woody-based perennial"
+  },
+  "Zinnia grandiflora": {
+    "matureHeight": "4–8 in",
+    "matureWidth": "12–18 in",
+    "heightMinIn": 4,
+    "heightMaxIn": 8,
+    "widthMinIn": 12,
+    "widthMaxIn": 18
+  },
+  "Allium": {
+    "matureHeight": "0.5–4 ft",
+    "matureWidth": "6–24 in",
+    "heightMinIn": 6,
+    "heightMaxIn": 48,
+    "widthMinIn": 6,
+    "widthMaxIn": 24,
+    "sizeNote": "Genus range; dwarf rock-garden onions to tall globe alliums"
+  },
+  "Anemone blanda": {
+    "matureHeight": "4–6 in",
+    "matureWidth": "4–6 in",
+    "heightMinIn": 4,
+    "heightMaxIn": 6,
+    "widthMinIn": 4,
+    "widthMaxIn": 6
+  },
+  "Asphodeline": {
+    "matureHeight": "2–4 ft",
+    "matureWidth": "12–24 in",
+    "heightMinIn": 24,
+    "heightMaxIn": 48,
+    "widthMinIn": 12,
+    "widthMaxIn": 24,
+    "sizeNote": "Genus range; upright clumping perennials/bulbs"
+  },
+  "Calochortus": {
+    "matureHeight": "6–24 in",
+    "matureWidth": "3–6 in",
+    "heightMinIn": 6,
+    "heightMaxIn": 24,
+    "widthMinIn": 3,
+    "widthMaxIn": 6,
+    "sizeNote": "Genus range; slender native bulbs"
+  },
+  "Colchicum": {
+    "matureHeight": "4–10 in",
+    "matureWidth": "4–8 in",
+    "heightMinIn": 4,
+    "heightMaxIn": 10,
+    "widthMinIn": 4,
+    "widthMaxIn": 8,
+    "sizeNote": "Genus range; autumn-blooming corms"
+  },
+  "Crocus": {
+    "matureHeight": "3–6 in",
+    "matureWidth": "3–6 in",
+    "heightMinIn": 3,
+    "heightMaxIn": 6,
+    "widthMinIn": 3,
+    "widthMaxIn": 6,
+    "sizeNote": "Genus range; small spring- and autumn-blooming corms"
+  },
+  "Eremurus": {
+    "matureHeight": "3–8 ft",
+    "matureWidth": "1.5–3 ft",
+    "heightMinIn": 36,
+    "heightMaxIn": 96,
+    "widthMinIn": 18,
+    "widthMaxIn": 36,
+    "sizeNote": "Genus range; tall dramatic flower spikes"
+  },
+  "Fritillaria persica": {
+    "matureHeight": "2–3 ft",
+    "matureWidth": "8–12 in",
+    "heightMinIn": 24,
+    "heightMaxIn": 36,
+    "widthMinIn": 8,
+    "widthMaxIn": 12
+  },
+  "Gladiolus byzantinus": {
+    "matureHeight": "1.5–3 ft",
+    "matureWidth": "4–12 in",
+    "heightMinIn": 18,
+    "heightMaxIn": 36,
+    "widthMinIn": 4,
+    "widthMaxIn": 12
+  },
+  "Iris aucheri": {
+    "matureHeight": "10–12 in",
+    "matureWidth": "6–8 in",
+    "heightMinIn": 10,
+    "heightMaxIn": 12,
+    "widthMinIn": 6,
+    "widthMaxIn": 8
+  },
+  "Iris bucharica": {
+    "matureHeight": "12–18 in",
+    "matureWidth": "8–12 in",
+    "heightMinIn": 12,
+    "heightMaxIn": 18,
+    "widthMinIn": 8,
+    "widthMaxIn": 12
+  },
+  "Iris danfordiae": {
+    "matureHeight": "4–6 in",
+    "matureWidth": "3–4 in",
+    "heightMinIn": 4,
+    "heightMaxIn": 6,
+    "widthMinIn": 3,
+    "widthMaxIn": 4
+  },
+  "Iris graeberiana": {
+    "matureHeight": "10–16 in",
+    "matureWidth": "6–12 in",
+    "heightMinIn": 10,
+    "heightMaxIn": 16,
+    "widthMinIn": 6,
+    "widthMaxIn": 12
+  },
+  "Iris histrioides": {
+    "matureHeight": "4–6 in",
+    "matureWidth": "3–6 in",
+    "heightMinIn": 4,
+    "heightMaxIn": 6,
+    "widthMinIn": 3,
+    "widthMaxIn": 6
+  },
+  "Iris oncocyclus group": {
+    "matureHeight": "6–18 in",
+    "matureWidth": "6–12 in",
+    "heightMinIn": 6,
+    "heightMaxIn": 18,
+    "widthMinIn": 6,
+    "widthMaxIn": 12,
+    "sizeNote": "Range across Oncocyclus cushion irises"
+  },
+  "Iris reticulata": {
+    "matureHeight": "4–6 in",
+    "matureWidth": "3–6 in",
+    "heightMinIn": 4,
+    "heightMaxIn": 6,
+    "widthMinIn": 3,
+    "widthMaxIn": 6
+  },
+  "Leucocrinum montanum": {
+    "matureHeight": "2–4 in",
+    "matureWidth": "4–8 in",
+    "heightMinIn": 2,
+    "heightMaxIn": 4,
+    "widthMinIn": 4,
+    "widthMaxIn": 8
+  },
+  "Lewisia rediviva": {
+    "matureHeight": "2–4 in",
+    "matureWidth": "4–6 in",
+    "heightMinIn": 2,
+    "heightMaxIn": 4,
+    "widthMinIn": 4,
+    "widthMaxIn": 6
+  },
+  "Liatris aspera, L. punctata, L. spicata": {
+    "matureHeight": "1–4 ft",
+    "matureWidth": "12–24 in",
+    "heightMinIn": 12,
+    "heightMaxIn": 48,
+    "widthMinIn": 12,
+    "widthMaxIn": 24,
+    "sizeNote": "Range across listed Liatris species; L. punctata shortest"
+  },
+  "Lycoris squamigera": {
+    "matureHeight": "2–2.5 ft",
+    "matureWidth": "12–18 in",
+    "heightMinIn": 24,
+    "heightMaxIn": 30,
+    "widthMinIn": 12,
+    "widthMaxIn": 18
+  },
+  "Nectaroscordum": {
+    "matureHeight": "2.5–4 ft",
+    "matureWidth": "6–12 in",
+    "heightMinIn": 30,
+    "heightMaxIn": 48,
+    "widthMinIn": 6,
+    "widthMaxIn": 12,
+    "sizeNote": "Genus range; tall nodding umbel bulbs"
+  },
+  "Nemastylis acuta": {
+    "matureHeight": "6–18 in",
+    "matureWidth": "3–6 in",
+    "heightMinIn": 6,
+    "heightMaxIn": 18,
+    "widthMinIn": 3,
+    "widthMaxIn": 6
+  },
+  "Sternbergia": {
+    "matureHeight": "4–8 in",
+    "matureWidth": "4–6 in",
+    "heightMinIn": 4,
+    "heightMaxIn": 8,
+    "widthMinIn": 4,
+    "widthMaxIn": 6,
+    "sizeNote": "Genus range; autumn-blooming bulbs"
+  },
+  "Tulipa": {
+    "matureHeight": "0.5–2.5 ft",
+    "matureWidth": "4–12 in",
+    "heightMinIn": 6,
+    "heightMaxIn": 30,
+    "widthMinIn": 4,
+    "widthMaxIn": 12,
+    "sizeNote": "Genus range; dwarf species tulips to tall hybrids"
+  },
+  "Acanthopanax sieboldianus": {
+    "matureHeight": "6–10 ft",
+    "matureWidth": "6–10 ft",
+    "heightMinIn": 72,
+    "heightMaxIn": 120,
+    "widthMinIn": 72,
+    "widthMaxIn": 120,
+    "sizeNote": "Multi-stemmed arching large shrub or small tree"
+  },
+  "Amelanchier alnifolia": {
+    "matureHeight": "6–15 ft",
+    "matureWidth": "6–12 ft",
+    "heightMinIn": 72,
+    "heightMaxIn": 180,
+    "widthMinIn": 72,
+    "widthMaxIn": 144,
+    "sizeNote": "Suckering large shrub or small multi-stemmed tree"
+  },
+  "Catalpa speciosa": {
+    "matureHeight": "40–60 ft",
+    "matureWidth": "20–40 ft",
+    "heightMinIn": 480,
+    "heightMaxIn": 720,
+    "widthMinIn": 240,
+    "widthMaxIn": 480
+  },
+  "Celtis occidentalis": {
+    "matureHeight": "40–60 ft",
+    "matureWidth": "35–50 ft",
+    "heightMinIn": 480,
+    "heightMaxIn": 720,
+    "widthMinIn": 420,
+    "widthMaxIn": 600
+  },
+  "Corylus colurna": {
+    "matureHeight": "40–50 ft",
+    "matureWidth": "20–30 ft",
+    "heightMinIn": 480,
+    "heightMaxIn": 600,
+    "widthMinIn": 240,
+    "widthMaxIn": 360
+  },
+  "Crataegus ambigua": {
+    "matureHeight": "15–25 ft",
+    "matureWidth": "12–25 ft",
+    "heightMinIn": 180,
+    "heightMaxIn": 300,
+    "widthMinIn": 144,
+    "widthMaxIn": 300
+  },
+  "Gleditsia triacanthos": {
+    "matureHeight": "35–60 ft",
+    "matureWidth": "30–50 ft",
+    "heightMinIn": 420,
+    "heightMaxIn": 720,
+    "widthMinIn": 360,
+    "widthMaxIn": 600
+  },
+  "Gymnocladus dioicus": {
+    "matureHeight": "45–65 ft",
+    "matureWidth": "35–50 ft",
+    "heightMinIn": 540,
+    "heightMaxIn": 780,
+    "widthMinIn": 420,
+    "widthMaxIn": 600
+  },
+  "Juniperus monosperma": {
+    "matureHeight": "10–25 ft",
+    "matureWidth": "10–20 ft",
+    "heightMinIn": 120,
+    "heightMaxIn": 300,
+    "widthMinIn": 120,
+    "widthMaxIn": 240,
+    "sizeNote": "Large evergreen shrub or small multi-trunk tree"
+  },
+  "Juniperus scopulorum": {
+    "matureHeight": "20–35 ft",
+    "matureWidth": "8–15 ft",
+    "heightMinIn": 240,
+    "heightMaxIn": 420,
+    "widthMinIn": 96,
+    "widthMaxIn": 180,
+    "sizeNote": "Narrow upright evergreen tree; cultivars vary"
+  },
+  "Koelreuteria paniculata": {
+    "matureHeight": "25–35 ft",
+    "matureWidth": "25–35 ft",
+    "heightMinIn": 300,
+    "heightMaxIn": 420,
+    "widthMinIn": 300,
+    "widthMaxIn": 420
+  },
+  "Maackia amurensis": {
+    "matureHeight": "20–30 ft",
+    "matureWidth": "20–30 ft",
+    "heightMinIn": 240,
+    "heightMaxIn": 360,
+    "widthMinIn": 240,
+    "widthMaxIn": 360
+  },
+  "Picea omorika": {
+    "matureHeight": "40–60 ft",
+    "matureWidth": "15–20 ft",
+    "heightMinIn": 480,
+    "heightMaxIn": 720,
+    "widthMinIn": 180,
+    "widthMaxIn": 240,
+    "sizeNote": "Narrow pyramidal evergreen tree"
+  },
+  "Pinus aristata": {
+    "matureHeight": "15–30 ft",
+    "matureWidth": "10–20 ft",
+    "heightMinIn": 180,
+    "heightMaxIn": 360,
+    "widthMinIn": 120,
+    "widthMaxIn": 240,
+    "sizeNote": "Slow-growing evergreen tree"
+  },
+  "Pinus edulis": {
+    "matureHeight": "15–30 ft",
+    "matureWidth": "15–25 ft",
+    "heightMinIn": 180,
+    "heightMaxIn": 360,
+    "widthMinIn": 180,
+    "widthMaxIn": 300,
+    "sizeNote": "Slow-growing rounded evergreen tree"
+  },
+  "Pinus flexilis": {
+    "matureHeight": "30–50 ft",
+    "matureWidth": "15–30 ft",
+    "heightMinIn": 360,
+    "heightMaxIn": 600,
+    "widthMinIn": 180,
+    "widthMaxIn": 360
+  },
+  "Pinus leucodermis": {
+    "matureHeight": "30–45 ft",
+    "matureWidth": "10–20 ft",
+    "heightMinIn": 360,
+    "heightMaxIn": 540,
+    "widthMinIn": 120,
+    "widthMaxIn": 240
+  },
+  "Pinus mugo": {
+    "matureHeight": "3–15 ft",
+    "matureWidth": "4–15 ft",
+    "heightMinIn": 36,
+    "heightMaxIn": 180,
+    "widthMinIn": 48,
+    "widthMaxIn": 180,
+    "sizeNote": "Variable evergreen shrub to small tree depending on cultivar"
+  },
+  "Pinus nigra": {
+    "matureHeight": "40–60 ft",
+    "matureWidth": "20–40 ft",
+    "heightMinIn": 480,
+    "heightMaxIn": 720,
+    "widthMinIn": 240,
+    "widthMaxIn": 480
+  },
+  "Pinus parviflora": {
+    "matureHeight": "25–40 ft",
+    "matureWidth": "20–35 ft",
+    "heightMinIn": 300,
+    "heightMaxIn": 480,
+    "widthMinIn": 240,
+    "widthMaxIn": 420
+  },
+  "Pinus ponderosa": {
+    "matureHeight": "50–80 ft",
+    "matureWidth": "25–35 ft",
+    "heightMinIn": 600,
+    "heightMaxIn": 960,
+    "widthMinIn": 300,
+    "widthMaxIn": 420
+  },
+  "Pinus sylvestris": {
+    "matureHeight": "30–60 ft",
+    "matureWidth": "25–35 ft",
+    "heightMinIn": 360,
+    "heightMaxIn": 720,
+    "widthMinIn": 300,
+    "widthMaxIn": 420
+  },
+  "Prunus americana": {
+    "matureHeight": "15–25 ft",
+    "matureWidth": "15–25 ft",
+    "heightMinIn": 180,
+    "heightMaxIn": 300,
+    "widthMinIn": 180,
+    "widthMaxIn": 300,
+    "sizeNote": "Thicket-forming small tree or large shrub"
+  },
+  "Ptelea trifoliata": {
+    "matureHeight": "15–20 ft",
+    "matureWidth": "15–20 ft",
+    "heightMinIn": 180,
+    "heightMaxIn": 240,
+    "widthMinIn": 180,
+    "widthMaxIn": 240
+  },
+  "Pyrus ussuriensis": {
+    "matureHeight": "20–35 ft",
+    "matureWidth": "15–25 ft",
+    "heightMinIn": 240,
+    "heightMaxIn": 420,
+    "widthMinIn": 180,
+    "widthMaxIn": 300
+  },
+  "Quercus gambelii": {
+    "matureHeight": "15–30 ft",
+    "matureWidth": "15–25 ft",
+    "heightMinIn": 180,
+    "heightMaxIn": 360,
+    "widthMinIn": 180,
+    "widthMaxIn": 300,
+    "sizeNote": "Suckering large shrub or small multi-stemmed tree"
+  },
+  "Quercus macrocarpa": {
+    "matureHeight": "50–70 ft",
+    "matureWidth": "50–70 ft",
+    "heightMinIn": 600,
+    "heightMaxIn": 840,
+    "widthMinIn": 600,
+    "widthMaxIn": 840
+  },
+  "Acantholimon": {
+    "matureHeight": "3–8 in",
+    "matureWidth": "8–16 in",
+    "heightMinIn": 3,
+    "heightMaxIn": 8,
+    "widthMinIn": 8,
+    "widthMaxIn": 16,
+    "sizeNote": "Genus range; tight spiny cushion subshrubs"
+  },
+  "Amorpha": {
+    "matureHeight": "1.5–10 ft",
+    "matureWidth": "2–10 ft",
+    "heightMinIn": 18,
+    "heightMaxIn": 120,
+    "widthMinIn": 24,
+    "widthMaxIn": 120,
+    "sizeNote": "Genus range; from compact A. nana/A. canescens to tall A. fruticosa"
+  },
+  "Arctostaphylos": {
+    "matureHeight": "0.5–6 ft",
+    "matureWidth": "2–8 ft",
+    "heightMinIn": 6,
+    "heightMaxIn": 72,
+    "widthMinIn": 24,
+    "widthMaxIn": 96,
+    "sizeNote": "Genus range; prostrate groundcovers to upright manzanitas"
+  },
+  "Atriplex": {
+    "matureHeight": "1–6 ft",
+    "matureWidth": "2–8 ft",
+    "heightMinIn": 12,
+    "heightMaxIn": 72,
+    "widthMinIn": 24,
+    "widthMaxIn": 96,
+    "sizeNote": "Genus range; mounding xeric shrubs"
+  },
+  "Berberis koreana": {
+    "matureHeight": "4–6 ft",
+    "matureWidth": "4–6 ft",
+    "heightMinIn": 48,
+    "heightMaxIn": 72,
+    "widthMinIn": 48,
+    "widthMaxIn": 72
+  },
+  "Caryopteris x clandonensis": {
+    "matureHeight": "2–3 ft",
+    "matureWidth": "2–3 ft",
+    "heightMinIn": 24,
+    "heightMaxIn": 36,
+    "widthMinIn": 24,
+    "widthMaxIn": 36
+  },
+  "Ceratoides lanata": {
+    "matureHeight": "1–3 ft",
+    "matureWidth": "1–3 ft",
+    "heightMinIn": 12,
+    "heightMaxIn": 36,
+    "widthMinIn": 12,
+    "widthMaxIn": 36
+  },
+  "Cercocarpus": {
+    "matureHeight": "3–15 ft",
+    "matureWidth": "3–12 ft",
+    "heightMinIn": 36,
+    "heightMaxIn": 180,
+    "widthMinIn": 36,
+    "widthMaxIn": 144,
+    "sizeNote": "Genus range; dwarf C. intricatus to tree-like C. ledifolius"
+  },
+  "Chamaebatiaria millefolium": {
+    "matureHeight": "3–6 ft",
+    "matureWidth": "3–6 ft",
+    "heightMinIn": 36,
+    "heightMaxIn": 72,
+    "widthMinIn": 36,
+    "widthMaxIn": 72
+  },
+  "Chamaecytisus": {
+    "matureHeight": "1–4 ft",
+    "matureWidth": "1.5–4 ft",
+    "heightMinIn": 12,
+    "heightMaxIn": 48,
+    "widthMinIn": 18,
+    "widthMaxIn": 48,
+    "sizeNote": "Genus range; low to medium mounding brooms"
+  },
+  "Chrysothamnus": {
+    "matureHeight": "1.5–6 ft",
+    "matureWidth": "2–6 ft",
+    "heightMinIn": 18,
+    "heightMaxIn": 72,
+    "widthMinIn": 24,
+    "widthMaxIn": 72,
+    "sizeNote": "Genus range; rounded xeric shrubs"
+  },
+  "Cotinus coggygria, C. obovatus": {
+    "matureHeight": "10–20 ft",
+    "matureWidth": "10–20 ft",
+    "heightMinIn": 120,
+    "heightMaxIn": 240,
+    "widthMinIn": 120,
+    "widthMaxIn": 240,
+    "sizeNote": "Range across both species; large shrub or small multi-stemmed tree"
+  },
+  "Cowania neomexicana": {
+    "matureHeight": "4–10 ft",
+    "matureWidth": "4–8 ft",
+    "heightMinIn": 48,
+    "heightMaxIn": 120,
+    "widthMinIn": 48,
+    "widthMaxIn": 96,
+    "sizeNote": "Irregular upright evergreen shrub or small tree"
+  },
+  "Ephedra": {
+    "matureHeight": "2–5 ft",
+    "matureWidth": "2–5 ft",
+    "heightMinIn": 24,
+    "heightMaxIn": 60,
+    "widthMinIn": 24,
+    "widthMaxIn": 60,
+    "sizeNote": "Genus range; stiff twiggy evergreen shrubs"
+  },
+  "Fallugia paradoxa": {
+    "matureHeight": "3–6 ft",
+    "matureWidth": "3–6 ft",
+    "heightMinIn": 36,
+    "heightMaxIn": 72,
+    "widthMinIn": 36,
+    "widthMaxIn": 72
+  },
+  "Fendlera rupicola": {
+    "matureHeight": "4–8 ft",
+    "matureWidth": "3–6 ft",
+    "heightMinIn": 48,
+    "heightMaxIn": 96,
+    "widthMinIn": 36,
+    "widthMaxIn": 72
+  },
+  "Forestiera neomexicana": {
+    "matureHeight": "8–15 ft",
+    "matureWidth": "8–12 ft",
+    "heightMinIn": 96,
+    "heightMaxIn": 180,
+    "widthMinIn": 96,
+    "widthMaxIn": 144,
+    "sizeNote": "Large multi-stemmed shrub or small tree"
+  },
+  "Genista": {
+    "matureHeight": "0.5–3 ft",
+    "matureWidth": "1.5–5 ft",
+    "heightMinIn": 6,
+    "heightMaxIn": 36,
+    "widthMinIn": 18,
+    "widthMaxIn": 60,
+    "sizeNote": "Genus range; prostrate mats to compact mounding brooms"
+  },
+  "Helianthemum": {
+    "matureHeight": "6–12 in",
+    "matureWidth": "1.5–3 ft",
+    "heightMinIn": 6,
+    "heightMaxIn": 12,
+    "widthMinIn": 18,
+    "widthMaxIn": 36,
+    "sizeNote": "Genus range; low spreading evergreen subshrubs"
+  },
+  "Hibiscus syriacus": {
+    "matureHeight": "8–12 ft",
+    "matureWidth": "6–10 ft",
+    "heightMinIn": 96,
+    "heightMaxIn": 144,
+    "widthMinIn": 72,
+    "widthMaxIn": 120
+  },
+  "Holodiscus dumosus": {
+    "matureHeight": "3–6 ft",
+    "matureWidth": "3–6 ft",
+    "heightMinIn": 36,
+    "heightMaxIn": 72,
+    "widthMinIn": 36,
+    "widthMaxIn": 72
+  },
+  "Hypericum kalmianum, H. kouytchense": {
+    "matureHeight": "2–4 ft",
+    "matureWidth": "2–5 ft",
+    "heightMinIn": 24,
+    "heightMaxIn": 48,
+    "widthMinIn": 24,
+    "widthMaxIn": 60,
+    "sizeNote": "Range across both listed St. John's wort species"
+  },
+  "Hyssopus": {
+    "matureHeight": "1.5–2.5 ft",
+    "matureWidth": "12–24 in",
+    "heightMinIn": 18,
+    "heightMaxIn": 30,
+    "widthMinIn": 12,
+    "widthMaxIn": 24,
+    "sizeNote": "Genus range; compact aromatic subshrub"
+  },
+  "Juniperus": {
+    "matureHeight": "0.5–8 ft",
+    "matureWidth": "3–12 ft",
+    "heightMinIn": 6,
+    "heightMaxIn": 96,
+    "widthMinIn": 36,
+    "widthMaxIn": 144,
+    "sizeNote": "Genus range; prostrate groundcovers to spreading evergreen shrubs"
+  },
+  "Kolkwitzia amabilis": {
+    "matureHeight": "6–10 ft",
+    "matureWidth": "6–10 ft",
+    "heightMinIn": 72,
+    "heightMaxIn": 120,
+    "widthMinIn": 72,
+    "widthMaxIn": 120
+  },
+  "Lavandula": {
+    "matureHeight": "1–3 ft",
+    "matureWidth": "1.5–3 ft",
+    "heightMinIn": 12,
+    "heightMaxIn": 36,
+    "widthMinIn": 18,
+    "widthMaxIn": 36,
+    "sizeNote": "Genus range; compact woody subshrub"
+  },
+  "Lespedeza thunbergii": {
+    "matureHeight": "3–5 ft",
+    "matureWidth": "4–6 ft",
+    "heightMinIn": 36,
+    "heightMaxIn": 60,
+    "widthMinIn": 48,
+    "widthMaxIn": 72,
+    "sizeNote": "Dieback subshrub with arching stems"
+  },
+  "Mahonia fremontii": {
+    "matureHeight": "4–10 ft",
+    "matureWidth": "4–8 ft",
+    "heightMinIn": 48,
+    "heightMaxIn": 120,
+    "widthMinIn": 48,
+    "widthMaxIn": 96,
+    "sizeNote": "Evergreen desert shrub"
+  },
+  "Mahonia haematocarpa": {
+    "matureHeight": "4–8 ft",
+    "matureWidth": "4–6 ft",
+    "heightMinIn": 48,
+    "heightMaxIn": 96,
+    "widthMinIn": 48,
+    "widthMaxIn": 72,
+    "sizeNote": "Evergreen multi-stemmed shrub"
+  },
+  "Onobrychis": {
+    "matureHeight": "1.5–3 ft",
+    "matureWidth": "12–24 in",
+    "heightMinIn": 18,
+    "heightMaxIn": 36,
+    "widthMinIn": 12,
+    "widthMaxIn": 24,
+    "sizeNote": "Genus range; herbaceous perennial to subshrub"
+  },
+  "Peraphyllum ramosissimum": {
+    "matureHeight": "3–6 ft",
+    "matureWidth": "3–6 ft",
+    "heightMinIn": 36,
+    "heightMaxIn": 72,
+    "widthMinIn": 36,
+    "widthMaxIn": 72,
+    "sizeNote": "Deciduous rounded native shrub"
+  },
+  "Perovskia": {
+    "matureHeight": "2–5 ft",
+    "matureWidth": "2–4 ft",
+    "heightMinIn": 24,
+    "heightMaxIn": 60,
+    "widthMinIn": 24,
+    "widthMaxIn": 48,
+    "sizeNote": "Genus range; upright subshrub"
+  },
+  "Philadelphus": {
+    "matureHeight": "3–10 ft",
+    "matureWidth": "3–8 ft",
+    "heightMinIn": 36,
+    "heightMaxIn": 120,
+    "widthMinIn": 36,
+    "widthMaxIn": 96,
+    "sizeNote": "Genus range; deciduous multi-stemmed shrub"
+  },
+  "Prunus besseyi": {
+    "matureHeight": "3–6 ft",
+    "matureWidth": "4–6 ft",
+    "heightMinIn": 36,
+    "heightMaxIn": 72,
+    "widthMinIn": 48,
+    "widthMaxIn": 72,
+    "sizeNote": "Spreading deciduous shrub"
+  },
+  "Purshia tridentata": {
+    "matureHeight": "3–6 ft",
+    "matureWidth": "4–8 ft",
+    "heightMinIn": 36,
+    "heightMaxIn": 72,
+    "widthMinIn": 48,
+    "widthMaxIn": 96,
+    "sizeNote": "Spreading semi-evergreen native shrub"
+  },
+  "Rhamnus smithii": {
+    "matureHeight": "6–10 ft",
+    "matureWidth": "8–12 ft",
+    "heightMinIn": 72,
+    "heightMaxIn": 120,
+    "widthMinIn": 96,
+    "widthMaxIn": 144,
+    "sizeNote": "Large spreading deciduous shrub"
+  },
+  "Rosa foetida": {
+    "matureHeight": "4–8 ft",
+    "matureWidth": "4–6 ft",
+    "heightMinIn": 48,
+    "heightMaxIn": 96,
+    "widthMinIn": 48,
+    "widthMaxIn": 72,
+    "sizeNote": "Arching deciduous shrub rose"
+  },
+  "Rosa glauca": {
+    "matureHeight": "5–7 ft",
+    "matureWidth": "4–6 ft",
+    "heightMinIn": 60,
+    "heightMaxIn": 84,
+    "widthMinIn": 48,
+    "widthMaxIn": 72,
+    "sizeNote": "Upright arching shrub rose"
+  },
+  "Rosa hugonis": {
+    "matureHeight": "6–8 ft",
+    "matureWidth": "6–8 ft",
+    "heightMinIn": 72,
+    "heightMaxIn": 96,
+    "widthMinIn": 72,
+    "widthMaxIn": 96,
+    "sizeNote": "Fountain-shaped shrub rose"
+  },
+  "Rosa woodsii": {
+    "matureHeight": "3–6 ft",
+    "matureWidth": "3–6 ft",
+    "heightMinIn": 36,
+    "heightMaxIn": 72,
+    "widthMinIn": 36,
+    "widthMaxIn": 72,
+    "sizeNote": "Suckering native shrub rose"
+  },
+  "Rosa x alba": {
+    "matureHeight": "5–7 ft",
+    "matureWidth": "4–6 ft",
+    "heightMinIn": 60,
+    "heightMaxIn": 84,
+    "widthMinIn": 48,
+    "widthMaxIn": 72,
+    "sizeNote": "Upright deciduous shrub rose"
+  },
+  "Rosa x harisonii": {
+    "matureHeight": "5–8 ft",
+    "matureWidth": "5–8 ft",
+    "heightMinIn": 60,
+    "heightMaxIn": 96,
+    "widthMinIn": 60,
+    "widthMaxIn": 96,
+    "sizeNote": "Arching suckering shrub rose"
+  },
+  "Rubus deliciosus": {
+    "matureHeight": "4–6 ft",
+    "matureWidth": "4–6 ft",
+    "heightMinIn": 48,
+    "heightMaxIn": 72,
+    "widthMinIn": 48,
+    "widthMaxIn": 72,
+    "sizeNote": "Thornless arching native shrub"
+  },
+  "Salvia dorrii": {
+    "matureHeight": "1–3 ft",
+    "matureWidth": "1.5–3 ft",
+    "heightMinIn": 12,
+    "heightMaxIn": 36,
+    "widthMinIn": 18,
+    "widthMaxIn": 36,
+    "sizeNote": "Compact evergreen desert subshrub"
+  },
+  "Salvia lavandulifolia": {
+    "matureHeight": "12–18 in",
+    "matureWidth": "18–24 in",
+    "heightMinIn": 12,
+    "heightMaxIn": 18,
+    "widthMinIn": 18,
+    "widthMaxIn": 24,
+    "sizeNote": "Low mounding evergreen subshrub"
+  },
+  "Salvia officinalis": {
+    "matureHeight": "1.5–2.5 ft",
+    "matureWidth": "2–3 ft",
+    "heightMinIn": 18,
+    "heightMaxIn": 30,
+    "widthMinIn": 24,
+    "widthMaxIn": 36,
+    "sizeNote": "Mounding evergreen subshrub"
+  },
+  "Santolina": {
+    "matureHeight": "12–24 in",
+    "matureWidth": "1.5–3 ft",
+    "heightMinIn": 12,
+    "heightMaxIn": 24,
+    "widthMinIn": 18,
+    "widthMaxIn": 36,
+    "sizeNote": "Genus range; mounding evergreen subshrub"
+  },
+  "Senecio longilobus": {
+    "matureHeight": "2–4 ft",
+    "matureWidth": "2–4 ft",
+    "heightMinIn": 24,
+    "heightMaxIn": 48,
+    "widthMinIn": 24,
+    "widthMaxIn": 48,
+    "sizeNote": "Rounded semi-evergreen subshrub"
+  },
+  "Shepherdia argentea, S. canadensis": {
+    "matureHeight": "3–15 ft",
+    "matureWidth": "3–12 ft",
+    "heightMinIn": 36,
+    "heightMaxIn": 180,
+    "widthMinIn": 36,
+    "widthMaxIn": 144,
+    "sizeNote": "Covers S. canadensis (3–6 ft) and S. argentea (6–15 ft)"
+  },
+  "Syringa": {
+    "matureHeight": "4–15 ft",
+    "matureWidth": "4–12 ft",
+    "heightMinIn": 48,
+    "heightMaxIn": 180,
+    "widthMinIn": 48,
+    "widthMaxIn": 144,
+    "sizeNote": "Genus range; dwarf to large upright deciduous shrubs"
+  },
+  "Yucca": {
+    "matureHeight": "1.5–8 ft",
+    "matureWidth": "2–5 ft",
+    "heightMinIn": 18,
+    "heightMaxIn": 96,
+    "widthMinIn": 24,
+    "widthMaxIn": 60,
+    "sizeNote": "Genus range for drought-tolerant garden yuccas"
+  },
+  "Parthenocissus quinquefolia": {
+    "matureHeight": "30–50 ft",
+    "matureWidth": "5–10 ft",
+    "heightMinIn": 360,
+    "heightMaxIn": 600,
+    "widthMinIn": 60,
+    "widthMaxIn": 120,
+    "sizeNote": "Vigorous climbing deciduous vine"
+  },
+  "Abronia": {
+    "matureHeight": "6–12 in",
+    "matureWidth": "1.5–3 ft",
+    "heightMinIn": 6,
+    "heightMaxIn": 12,
+    "widthMinIn": 18,
+    "widthMaxIn": 36,
+    "sizeNote": "Genus range; low trailing habit"
+  },
+  "Aeoniopsis cabulica": {
+    "matureHeight": "10–14 in",
+    "matureWidth": "6–8 in",
+    "heightMinIn": 10,
+    "heightMaxIn": 14,
+    "widthMinIn": 6,
+    "widthMaxIn": 8,
+    "sizeNote": "Basal rosette 2–4 in; flower stalks to 14 in"
+  },
+  "Antirrhinum majus": {
+    "matureHeight": "1–3 ft",
+    "matureWidth": "12–18 in",
+    "heightMinIn": 12,
+    "heightMaxIn": 36,
+    "widthMinIn": 12,
+    "widthMaxIn": 18
+  },
+  "Arctotis": {
+    "matureHeight": "10–24 in",
+    "matureWidth": "12–18 in",
+    "heightMinIn": 10,
+    "heightMaxIn": 24,
+    "widthMinIn": 12,
+    "widthMaxIn": 18,
+    "sizeNote": "Genus range"
+  },
+  "Baileya multiradiata": {
+    "matureHeight": "12–18 in",
+    "matureWidth": "12–18 in",
+    "heightMinIn": 12,
+    "heightMaxIn": 18,
+    "widthMinIn": 12,
+    "widthMaxIn": 18
+  },
+  "Borago officinalis": {
+    "matureHeight": "1.5–3 ft",
+    "matureWidth": "12–24 in",
+    "heightMinIn": 18,
+    "heightMaxIn": 36,
+    "widthMinIn": 12,
+    "widthMaxIn": 24
+  },
+  "Brachycome iberidifolia": {
+    "matureHeight": "10–18 in",
+    "matureWidth": "10–15 in",
+    "heightMinIn": 10,
+    "heightMaxIn": 18,
+    "widthMinIn": 10,
+    "widthMaxIn": 15
+  },
+  "Calandrinia umbellata": {
+    "matureHeight": "4–8 in",
+    "matureWidth": "8–12 in",
+    "heightMinIn": 4,
+    "heightMaxIn": 8,
+    "widthMinIn": 8,
+    "widthMaxIn": 12
+  },
+  "Calendula officinalis": {
+    "matureHeight": "12–24 in",
+    "matureWidth": "12–18 in",
+    "heightMinIn": 12,
+    "heightMaxIn": 24,
+    "widthMinIn": 12,
+    "widthMaxIn": 18
+  },
+  "Catharanthus roseus": {
+    "matureHeight": "12–18 in",
+    "matureWidth": "12–18 in",
+    "heightMinIn": 12,
+    "heightMaxIn": 18,
+    "widthMinIn": 12,
+    "widthMaxIn": 18
+  },
+  "Cheiranthus allionii": {
+    "matureHeight": "12–18 in",
+    "matureWidth": "10–15 in",
+    "heightMinIn": 12,
+    "heightMaxIn": 18,
+    "widthMinIn": 10,
+    "widthMaxIn": 15
+  },
+  "Clarkia amoena": {
+    "matureHeight": "1–2.5 ft",
+    "matureWidth": "10–18 in",
+    "heightMinIn": 12,
+    "heightMaxIn": 30,
+    "widthMinIn": 10,
+    "widthMaxIn": 18
+  },
+  "Cleome": {
+    "matureHeight": "2–5 ft",
+    "matureWidth": "1.5–3 ft",
+    "heightMinIn": 24,
+    "heightMaxIn": 60,
+    "widthMinIn": 18,
+    "widthMaxIn": 36,
+    "sizeNote": "Genus range"
+  },
+  "Consolida ambigua": {
+    "matureHeight": "2–4 ft",
+    "matureWidth": "12–18 in",
+    "heightMinIn": 24,
+    "heightMaxIn": 48,
+    "widthMinIn": 12,
+    "widthMaxIn": 18
+  },
+  "Coreopsis tinctoria": {
+    "matureHeight": "1.5–3 ft",
+    "matureWidth": "12–18 in",
+    "heightMinIn": 18,
+    "heightMaxIn": 36,
+    "widthMinIn": 12,
+    "widthMaxIn": 18
+  },
+  "Cosmos": {
+    "matureHeight": "1.5–5 ft",
+    "matureWidth": "1–3 ft",
+    "heightMinIn": 18,
+    "heightMaxIn": 60,
+    "widthMinIn": 12,
+    "widthMaxIn": 36,
+    "sizeNote": "Genus range"
+  },
+  "Crepis rubra": {
+    "matureHeight": "12–24 in",
+    "matureWidth": "6–10 in",
+    "heightMinIn": 12,
+    "heightMaxIn": 24,
+    "widthMinIn": 6,
+    "widthMaxIn": 10
+  },
+  "Datura meteloides": {
+    "matureHeight": "2–4 ft",
+    "matureWidth": "3–5 ft",
+    "heightMinIn": 24,
+    "heightMaxIn": 48,
+    "widthMinIn": 36,
+    "widthMaxIn": 60
+  },
+  "Dianthus chinensis": {
+    "matureHeight": "6–12 in",
+    "matureWidth": "8–12 in",
+    "heightMinIn": 6,
+    "heightMaxIn": 12,
+    "widthMinIn": 8,
+    "widthMaxIn": 12
+  },
+  "Diascia": {
+    "matureHeight": "8–14 in",
+    "matureWidth": "10–18 in",
+    "heightMinIn": 8,
+    "heightMaxIn": 14,
+    "widthMinIn": 10,
+    "widthMaxIn": 18,
+    "sizeNote": "Genus range"
+  },
+  "Dimorphotheca": {
+    "matureHeight": "10–18 in",
+    "matureWidth": "12–18 in",
+    "heightMinIn": 10,
+    "heightMaxIn": 18,
+    "widthMinIn": 12,
+    "widthMaxIn": 18,
+    "sizeNote": "Genus range"
+  },
+  "Dracocephalum nutans": {
+    "matureHeight": "12–22 in",
+    "matureWidth": "12–18 in",
+    "heightMinIn": 12,
+    "heightMaxIn": 22,
+    "widthMinIn": 12,
+    "widthMaxIn": 18
+  },
+  "Dyssodia tenuiloba": {
+    "matureHeight": "6–12 in",
+    "matureWidth": "10–15 in",
+    "heightMinIn": 6,
+    "heightMaxIn": 12,
+    "widthMinIn": 10,
+    "widthMaxIn": 15
+  },
+  "Emilia javanica": {
+    "matureHeight": "18–24 in",
+    "matureWidth": "9–12 in",
+    "heightMinIn": 18,
+    "heightMaxIn": 24,
+    "widthMinIn": 9,
+    "widthMaxIn": 12
+  },
+  "Erigeron karvinskianus": {
+    "matureHeight": "10–18 in",
+    "matureWidth": "1.5–3 ft",
+    "heightMinIn": 10,
+    "heightMaxIn": 18,
+    "widthMinIn": 18,
+    "widthMaxIn": 36
+  },
+  "Eriogonum annuum": {
+    "matureHeight": "1–3 ft",
+    "matureWidth": "10–15 in",
+    "heightMinIn": 12,
+    "heightMaxIn": 36,
+    "widthMinIn": 10,
+    "widthMaxIn": 15
+  },
+  "Eryngium giganteum": {
+    "matureHeight": "2–3 ft",
+    "matureWidth": "12–18 in",
+    "heightMinIn": 24,
+    "heightMaxIn": 36,
+    "widthMinIn": 12,
+    "widthMaxIn": 18
+  },
+  "Eschscholzia": {
+    "matureHeight": "8–18 in",
+    "matureWidth": "8–15 in",
+    "heightMinIn": 8,
+    "heightMaxIn": 18,
+    "widthMinIn": 8,
+    "widthMaxIn": 15,
+    "sizeNote": "Genus range"
+  },
+  "Gaillardia pulchella": {
+    "matureHeight": "12–24 in",
+    "matureWidth": "12–18 in",
+    "heightMinIn": 12,
+    "heightMaxIn": 24,
+    "widthMinIn": 12,
+    "widthMaxIn": 18
+  },
+  "Gazania rigens": {
+    "matureHeight": "6–12 in",
+    "matureWidth": "12–18 in",
+    "heightMinIn": 6,
+    "heightMaxIn": 12,
+    "widthMinIn": 12,
+    "widthMaxIn": 18
+  },
+  "Gilia/Ipomopsis": {
+    "matureHeight": "1–3.5 ft",
+    "matureWidth": "10–18 in",
+    "heightMinIn": 12,
+    "heightMaxIn": 42,
+    "widthMinIn": 10,
+    "widthMaxIn": 18,
+    "sizeNote": "Covers Gilia and Ipomopsis (e.g. I. aggregata)"
+  },
+  "Glaucium": {
+    "matureHeight": "1.5–3 ft",
+    "matureWidth": "12–24 in",
+    "heightMinIn": 18,
+    "heightMaxIn": 36,
+    "widthMinIn": 12,
+    "widthMaxIn": 24,
+    "sizeNote": "Genus range"
+  },
+  "Godetia": {
+    "matureHeight": "1–2.5 ft",
+    "matureWidth": "10–18 in",
+    "heightMinIn": 12,
+    "heightMaxIn": 30,
+    "widthMinIn": 10,
+    "widthMaxIn": 18,
+    "sizeNote": "Genus range"
+  },
+  "Gomphrena globosa": {
+    "matureHeight": "12–24 in",
+    "matureWidth": "10–18 in",
+    "heightMinIn": 12,
+    "heightMaxIn": 24,
+    "widthMinIn": 10,
+    "widthMaxIn": 18
+  },
+  "Gypsophila elegans": {
+    "matureHeight": "12–18 in",
+    "matureWidth": "10–15 in",
+    "heightMinIn": 12,
+    "heightMaxIn": 18,
+    "widthMinIn": 10,
+    "widthMaxIn": 15
+  },
+  "Helipterum": {
+    "matureHeight": "12–24 in",
+    "matureWidth": "10–15 in",
+    "heightMinIn": 12,
+    "heightMaxIn": 24,
+    "widthMinIn": 10,
+    "widthMaxIn": 15,
+    "sizeNote": "Genus range"
+  },
+  "Hunnemannia fumariifolia": {
+    "matureHeight": "1.5–2.5 ft",
+    "matureWidth": "12–18 in",
+    "heightMinIn": 18,
+    "heightMaxIn": 30,
+    "widthMinIn": 12,
+    "widthMaxIn": 18
+  },
+  "Iberis umbellata": {
+    "matureHeight": "8–14 in",
+    "matureWidth": "8–12 in",
+    "heightMinIn": 8,
+    "heightMaxIn": 14,
+    "widthMinIn": 8,
+    "widthMaxIn": 12
+  },
+  "Kallstroemia grandiflora": {
+    "matureHeight": "1–3 ft",
+    "matureWidth": "2–4 ft",
+    "heightMinIn": 12,
+    "heightMaxIn": 36,
+    "widthMinIn": 24,
+    "widthMaxIn": 48
+  },
+  "Lavatera trimestris": {
+    "matureHeight": "2–3.5 ft",
+    "matureWidth": "1.5–2.5 ft",
+    "heightMinIn": 24,
+    "heightMaxIn": 42,
+    "widthMinIn": 18,
+    "widthMaxIn": 30
+  },
+  "Layia": {
+    "matureHeight": "8–18 in",
+    "matureWidth": "8–14 in",
+    "heightMinIn": 8,
+    "heightMaxIn": 18,
+    "widthMinIn": 8,
+    "widthMaxIn": 14,
+    "sizeNote": "Genus range"
+  },
+  "Limonium sinuatum": {
+    "matureHeight": "1.5–2.5 ft",
+    "matureWidth": "12–18 in",
+    "heightMinIn": 18,
+    "heightMaxIn": 30,
+    "widthMinIn": 12,
+    "widthMaxIn": 18
+  },
+  "Linaria maroccana": {
+    "matureHeight": "10–18 in",
+    "matureWidth": "6–12 in",
+    "heightMinIn": 10,
+    "heightMaxIn": 18,
+    "widthMinIn": 6,
+    "widthMaxIn": 12
+  },
+  "Linum grandiflorum": {
+    "matureHeight": "12–24 in",
+    "matureWidth": "8–12 in",
+    "heightMinIn": 12,
+    "heightMaxIn": 24,
+    "widthMinIn": 8,
+    "widthMaxIn": 12
+  },
+  "Linum usitatissimum": {
+    "matureHeight": "1.5–3 ft",
+    "matureWidth": "6–12 in",
+    "heightMinIn": 18,
+    "heightMaxIn": 36,
+    "widthMinIn": 6,
+    "widthMaxIn": 12
+  },
+  "Lobularia maritima": {
+    "matureHeight": "4–8 in",
+    "matureWidth": "10–18 in",
+    "heightMinIn": 4,
+    "heightMaxIn": 8,
+    "widthMinIn": 10,
+    "widthMaxIn": 18
+  },
+  "Machaeranthera": {
+    "matureHeight": "1–2.5 ft",
+    "matureWidth": "10–24 in",
+    "heightMinIn": 12,
+    "heightMaxIn": 30,
+    "widthMinIn": 10,
+    "widthMaxIn": 24,
+    "sizeNote": "Genus range"
+  },
+  "Matricaria recutita": {
+    "matureHeight": "12–24 in",
+    "matureWidth": "10–18 in",
+    "heightMinIn": 12,
+    "heightMaxIn": 24,
+    "widthMinIn": 10,
+    "widthMaxIn": 18
+  },
+  "Matthiola bicornis": {
+    "matureHeight": "12–18 in",
+    "matureWidth": "10–15 in",
+    "heightMinIn": 12,
+    "heightMaxIn": 18,
+    "widthMinIn": 10,
+    "widthMaxIn": 15
+  },
+  "Mentzelia": {
+    "matureHeight": "1–4 ft",
+    "matureWidth": "1–2.5 ft",
+    "heightMinIn": 12,
+    "heightMaxIn": 48,
+    "widthMinIn": 12,
+    "widthMaxIn": 30,
+    "sizeNote": "Genus range"
+  },
+  "Michauxia": {
+    "matureHeight": "3–5 ft",
+    "matureWidth": "1.5–3 ft",
+    "heightMinIn": 36,
+    "heightMaxIn": 60,
+    "widthMinIn": 18,
+    "widthMaxIn": 36,
+    "sizeNote": "Genus range; tall biennial candelabra habit"
+  },
+  "Mirabilis jalapa": {
+    "matureHeight": "2–3 ft",
+    "matureWidth": "2–3 ft",
+    "heightMinIn": 24,
+    "heightMaxIn": 36,
+    "widthMinIn": 24,
+    "widthMaxIn": 36
+  },
+  "Nemophila": {
+    "matureHeight": "6–12 in",
+    "matureWidth": "8–15 in",
+    "heightMinIn": 6,
+    "heightMaxIn": 12,
+    "widthMinIn": 8,
+    "widthMaxIn": 15,
+    "sizeNote": "Genus range"
+  },
+  "Nigella": {
+    "matureHeight": "12–24 in",
+    "matureWidth": "8–12 in",
+    "heightMinIn": 12,
+    "heightMaxIn": 24,
+    "widthMinIn": 8,
+    "widthMaxIn": 12,
+    "sizeNote": "Genus range"
+  },
+  "Nolana paradoxa": {
+    "matureHeight": "6–10 in",
+    "matureWidth": "12–18 in",
+    "heightMinIn": 6,
+    "heightMaxIn": 10,
+    "widthMinIn": 12,
+    "widthMaxIn": 18
+  },
+  "Orthocarpus purpurascens": {
+    "matureHeight": "6–18 in",
+    "matureWidth": "6–12 in",
+    "heightMinIn": 6,
+    "heightMaxIn": 18,
+    "widthMinIn": 6,
+    "widthMaxIn": 12
+  },
+  "Pelargonium graveolens": {
+    "matureHeight": "2–3 ft",
+    "matureWidth": "2–3 ft",
+    "heightMinIn": 24,
+    "heightMaxIn": 36,
+    "widthMinIn": 24,
+    "widthMaxIn": 36
+  },
+  "Pennisetum": {
+    "matureHeight": "1.5–4 ft",
+    "matureWidth": "1.5–3 ft",
+    "heightMinIn": 18,
+    "heightMaxIn": 48,
+    "widthMinIn": 18,
+    "widthMaxIn": 36,
+    "sizeNote": "Genus range for annual ornamental fountain grasses"
+  },
+  "Phacelia campanularia": {
+    "matureHeight": "8–18 in",
+    "matureWidth": "8–12 in",
+    "heightMinIn": 8,
+    "heightMaxIn": 18,
+    "widthMinIn": 8,
+    "widthMaxIn": 12
+  },
+  "Phlox drummondii": {
+    "matureHeight": "6–15 in",
+    "matureWidth": "8–12 in",
+    "heightMinIn": 6,
+    "heightMaxIn": 15,
+    "widthMinIn": 8,
+    "widthMaxIn": 12
+  },
+  "Portulaca grandiflora": {
+    "matureHeight": "4–8 in",
+    "matureWidth": "10–18 in",
+    "heightMinIn": 4,
+    "heightMaxIn": 8,
+    "widthMinIn": 10,
+    "widthMaxIn": 18
+  },
+  "Rudbeckia hirta": {
+    "matureHeight": "1.5–3 ft",
+    "matureWidth": "12–24 in",
+    "heightMinIn": 18,
+    "heightMaxIn": 36,
+    "widthMinIn": 12,
+    "widthMaxIn": 24
+  },
+  "Rudbeckia triloba": {
+    "matureHeight": "2.5–4 ft",
+    "matureWidth": "1.5–2.5 ft",
+    "heightMinIn": 30,
+    "heightMaxIn": 48,
+    "widthMinIn": 18,
+    "widthMaxIn": 30
+  },
+  "Salvia coccinea": {
+    "matureHeight": "1.5–3 ft",
+    "matureWidth": "12–18 in",
+    "heightMinIn": 18,
+    "heightMaxIn": 36,
+    "widthMinIn": 12,
+    "widthMaxIn": 18
+  },
+  "Salvia columbariae": {
+    "matureHeight": "8–20 in",
+    "matureWidth": "10–15 in",
+    "heightMinIn": 8,
+    "heightMaxIn": 20,
+    "widthMinIn": 10,
+    "widthMaxIn": 15
+  },
+  "Salvia farinacea": {
+    "matureHeight": "1.5–3 ft",
+    "matureWidth": "12–18 in",
+    "heightMinIn": 18,
+    "heightMaxIn": 36,
+    "widthMinIn": 12,
+    "widthMaxIn": 18
+  },
+  "Sanvitalia procumbens": {
+    "matureHeight": "6–10 in",
+    "matureWidth": "12–18 in",
+    "heightMinIn": 6,
+    "heightMaxIn": 10,
+    "widthMinIn": 12,
+    "widthMaxIn": 18
+  },
+  "Senecio cineraria": {
+    "matureHeight": "8–15 in",
+    "matureWidth": "10–15 in",
+    "heightMinIn": 8,
+    "heightMaxIn": 15,
+    "widthMinIn": 10,
+    "widthMaxIn": 15
+  },
+  "Silene armeria": {
+    "matureHeight": "12–20 in",
+    "matureWidth": "8–12 in",
+    "heightMinIn": 12,
+    "heightMaxIn": 20,
+    "widthMinIn": 8,
+    "widthMaxIn": 12
+  },
+  "Talinum": {
+    "matureHeight": "10–24 in",
+    "matureWidth": "10–18 in",
+    "heightMinIn": 10,
+    "heightMaxIn": 24,
+    "widthMinIn": 10,
+    "widthMaxIn": 18,
+    "sizeNote": "Genus range"
+  },
+  "Thelesperma": {
+    "matureHeight": "1–2.5 ft",
+    "matureWidth": "12–24 in",
+    "heightMinIn": 12,
+    "heightMaxIn": 30,
+    "widthMinIn": 12,
+    "widthMaxIn": 24,
+    "sizeNote": "Genus range"
+  },
+  "Tropaeolum majus": {
+    "matureHeight": "10–18 in",
+    "matureWidth": "1.5–3 ft",
+    "heightMinIn": 10,
+    "heightMaxIn": 18,
+    "widthMinIn": 18,
+    "widthMaxIn": 36
+  },
+  "Venidium fastuosum": {
+    "matureHeight": "1.5–2.5 ft",
+    "matureWidth": "12–24 in",
+    "heightMinIn": 18,
+    "heightMaxIn": 30,
+    "widthMinIn": 12,
+    "widthMaxIn": 24
+  },
+  "Verbesina encelioides": {
+    "matureHeight": "1.5–4 ft",
+    "matureWidth": "1.5–3 ft",
+    "heightMinIn": 18,
+    "heightMaxIn": 48,
+    "widthMinIn": 18,
+    "widthMaxIn": 36
+  },
+  "Viola corsica": {
+    "matureHeight": "6–8 in",
+    "matureWidth": "6–12 in",
+    "heightMinIn": 6,
+    "heightMaxIn": 8,
+    "widthMinIn": 6,
+    "widthMaxIn": 12
+  },
+  "Xeranthemum annuum": {
+    "matureHeight": "1.5–2.5 ft",
+    "matureWidth": "10–15 in",
+    "heightMinIn": 18,
+    "heightMaxIn": 30,
+    "widthMinIn": 10,
+    "widthMaxIn": 15
+  },
+  "Zinnia angustifolia": {
+    "matureHeight": "10–16 in",
+    "matureWidth": "12–20 in",
+    "heightMinIn": 10,
+    "heightMaxIn": 16,
+    "widthMinIn": 12,
+    "widthMaxIn": 20
+  },
+  "#73": {
+    "matureHeight": "10–20 ft",
+    "matureWidth": "3–6 ft",
+    "heightMinIn": 120,
+    "heightMaxIn": 240,
+    "widthMinIn": 36,
+    "widthMaxIn": 72,
+    "sizeNote": "Genus range; twining climbers"
+  },
+  "#406": {
+    "matureHeight": "1–4 ft",
+    "matureWidth": "6–12 in",
+    "heightMinIn": 12,
+    "heightMaxIn": 48,
+    "widthMinIn": 6,
+    "widthMaxIn": 12,
+    "sizeNote": "Annual poppies (P. rhoeas, P. somniferum)"
+  },
+  "#425": {
+    "matureHeight": "0.5–4 ft",
+    "matureWidth": "1–3 ft",
+    "heightMinIn": 6,
+    "heightMaxIn": 48,
+    "widthMinIn": 12,
+    "widthMaxIn": 36,
+    "sizeNote": "Genus range; trailing bedding verbenas to tall V. bonariensis"
+  }
+}

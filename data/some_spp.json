@@ -1,0 +1,310 @@
+{
+  "38": {
+    "nativeSpp": "C. ligusticifolia (western virgin's bower)",
+    "nonNativeSpp": "C. orientalis (CO List B), C. tangutica (golden clematis)"
+  },
+  "46": {
+    "nativeSpp": "C. undulatum (wavyleaf thistle), C. ochrocentrum (yellowspine thistle), C. scopulorum (mountain thistle), C. scariosum (elk thistle)",
+    "nonNativeSpp": "C. arvense (Canada thistle, CO List B), C. vulgare (bull thistle, CO List B)"
+  },
+  "50": {
+    "nativeSpp": "H. scouleri (Scouler's St. John's wort; syn. H. formosum)",
+    "nonNativeSpp": "H. perforatum (common St. Johnswort, CO List C), H. calycinum, H. androsaemum"
+  },
+  "53": {
+    "nativeSpp": "S. reflexa (lanceleaf sage), S. azurea var. grandiflora (pitcher sage)",
+    "nonNativeSpp": "S. aethiopis (Mediterranean sage, CO List A), S. nemorosa, S. officinalis, S. greggii"
+  },
+  "56": {
+    "nativeSpp": "A. tridentata (big sagebrush), A. frigida (prairie sagewort), A. ludoviciana (white sagebrush)",
+    "nonNativeSpp": "A. absinthium (absinth wormwood, CO List B), A. vulgaris (mugwort), A. schmidtiana"
+  },
+  "59": {
+    "nativeSpp": "A. millefolium (common yarrow)",
+    "nonNativeSpp": "A. filipendulina (fern-leaf yarrow), A. ptarmica (sneezewort), A. tomentosa (woolly yarrow)"
+  },
+  "61": {
+    "nativeSpp": "C. arvense (field chickweed)",
+    "nonNativeSpp": "C. tomentosum (snow-in-summer), C. fontanum (common mouse-ear chickweed)"
+  },
+  "65": {
+    "nativeSpp": "O. caespitosa (tufted evening primrose), O. suffrutescens (scarlet gaura)",
+    "nonNativeSpp": "O. speciosa (pinkladies), O. lindheimeri (white gaura)"
+  },
+  "67": {
+    "nativeSpp": "S. lanceolatum (lanceleaf stonecrop), S. integrifolium (king's crown; now Rhodiola integrifolia)",
+    "nonNativeSpp": "S. acre (goldmoss stonecrop), S. rupestre, S. spurium"
+  },
+  "68": {
+    "nativeSpp": "S. pilosa (hairy hedgenettle; formerly S. palustris ssp. pilosa)",
+    "nonNativeSpp": "S. byzantina (lamb's ear), S. officinalis (wood betony)"
+  },
+  "71": {
+    "nativeSpp": "L. involucrata (twinberry honeysuckle)",
+    "nonNativeSpp": "L. tatarica (Tatarian honeysuckle), L. maackii (Amur honeysuckle), L. japonica"
+  },
+  "72": {
+    "nativeSpp": "R. aromatica (fragrant sumac; incl. var. trilobata), R. glabra (smooth sumac), R. trilobata (three-leaf sumac)",
+    "nonNativeSpp": "R. typhina (staghorn sumac)"
+  },
+  "75": {
+    "nativeSpp": "A. urticifolia (nettleleaf giant hyssop), A. foeniculum (anise hyssop)",
+    "nonNativeSpp": "A. rupestris (sunset hyssop), A. cana (Texas hummingbird mint), A. rugosa (Korean mint)"
+  },
+  "84": {
+    "nativeSpp": "A. parvifolia (small-leaf pussytoes), A. rosea (rosy pussytoes)",
+    "nonNativeSpp": "A. dioica (mountain everlasting)"
+  },
+  "85": {
+    "nativeSpp": "A. saximontana (Rocky Mountain alpine columbine, CO endemic)",
+    "nonNativeSpp": "A. bertolonii (European alpine), A. laramiensis (Laramie columbine, WY endemic)"
+  },
+  "86": {
+    "nativeSpp": "Boechera stricta (Drummond's rockcress, ex-A. drummondii), B. lemmonii, B. crandallii",
+    "nonNativeSpp": "A. caucasica (Caucasian rockcress)"
+  },
+  "87": {
+    "nativeSpp": "A. polyanthemos (crested prickly poppy)",
+    "nonNativeSpp": "A. mexicana (Mexican prickly poppy)"
+  },
+  "95": {
+    "nativeSpp": "A. crassicarpus (groundplum milkvetch), A. drummondii (Drummond's milkvetch), A. missouriensis (Missouri milkvetch)",
+    "nonNativeSpp": "A. cicer (cicer milkvetch, introduced forage)"
+  },
+  "106": {
+    "nativeSpp": "C. involucrata (purple poppy-mallow)",
+    "nonNativeSpp": "C. digitata (standing winecup), C. bushii, C. papaver"
+  },
+  "109": {
+    "nativeSpp": "C. miniata (scarlet paintbrush), C. integra (wholeleaf paintbrush), C. linariifolia (Wyoming paintbrush)",
+    "nonNativeSpp": "C. coccinea (eastern scarlet paintbrush), C. indivisa (Texas paintbrush)"
+  },
+  "113": {
+    "nativeSpp": "Heterotheca villosa (hairy goldenaster; formerly C. villosa)",
+    "nonNativeSpp": "C. mariana (Maryland goldenaster)"
+  },
+  "124": {
+    "nativeSpp": "D. parviflorum (American dragonhead)",
+    "nonNativeSpp": "D. moldavica (Moldavian dragonhead)"
+  },
+  "125": {
+    "nativeSpp": "E. angustifolia (narrow-leaf coneflower)",
+    "nonNativeSpp": "E. purpurea (eastern purple coneflower)"
+  },
+  "126": {
+    "nativeSpp": "E. triglochidiatus (claret cup), E. viridiflorus (nylon hedgehog cactus), E. reichenbachii (lace hedgehog)",
+    "nonNativeSpp": "E. engelmannii (desert SW), E. pectinatus (rainbow cactus)"
+  },
+  "129": {
+    "nativeSpp": "E. speciosus (showy fleabane), E. compositus (cutleaf daisy), E. formosissimus (mountain fleabane)",
+    "nonNativeSpp": "E. karvinskianus (Mexican daisy), E. glaucus (seaside daisy)"
+  },
+  "130": {
+    "nativeSpp": "E. umbellatum (sulphur-flower buckwheat), E. jamesii (James' buckwheat), E. alatum (winged buckwheat)",
+    "nonNativeSpp": "E. giganteum (St. Catherine's lace), E. fasciculatum (CA buckwheat), E. grande"
+  },
+  "133": {
+    "nativeSpp": "E. capitatum (western wallflower)",
+    "nonNativeSpp": "E. cheiri (garden wallflower)"
+  },
+  "138": {
+    "nativeSpp": "F. arizonica (Arizona fescue), F. idahoensis (Idaho fescue), F. thurberi (Thurber's fescue)",
+    "nonNativeSpp": "F. ovina (sheep fescue), F. arundinacea (tall fescue; syn. Schedonorus arundinaceus)"
+  },
+  "139": {
+    "nativeSpp": "G. aristata (common blanketflower), G. pulchella (Indian blanket)",
+    "nonNativeSpp": "G. x grandiflora (garden hybrid), G. aestivalis, G. suavis"
+  },
+  "140": {
+    "nativeSpp": "Oenothera suffrutescens (scarlet gaura; formerly G. coccinea)",
+    "nonNativeSpp": "G. lindheimeri (white gaura; now Oenothera lindheimeri)"
+  },
+  "144": {
+    "nativeSpp": "Xanthisma spinulosum (spiny goldenweed), X. coloradoense, Ericameria nauseosa (rubber rabbitbrush), Pyrrocoma lanceolata",
+    "nonNativeSpp": "H. glutinosus (Chilean ironplant; true Haplopappus is South American)"
+  },
+  "149": {
+    "nativeSpp": "Tetraneuris acaulis (perky Sue / stemless four-nerve daisy), H. hoopesii (orange sneezeweed), T. scaposa",
+    "nonNativeSpp": "H. lemmonii (Lemmon's rubberweed; Great Basin)"
+  },
+  "167": {
+    "nativeSpp": "Physaria montana (mountain bladderpod), P. fendleri (Fendler's bladderpod), P. bellii (Bell's twinpod)",
+    "nonNativeSpp": "P. gordonii (SW desert), P. gracilis (TX/OK)"
+  },
+  "170": {
+    "nativeSpp": "L. lewisii (Lewis blue flax)",
+    "nonNativeSpp": "L. perenne (Eurasian perennial flax), L. usitatissimum (common flax)"
+  },
+  "171": {
+    "nativeSpp": "L. incisum (fringed puccoon), L. carolinianum (Carolina puccoon; NE CO)",
+    "nonNativeSpp": "L. canescens (hoary puccoon; Midwest/Eastern)"
+  },
+  "182": {
+    "nativeSpp": "O. polyacantha (plains pricklypear), O. phaeacantha (tulip pricklypear), Cylindropuntia imbricata (tree cholla)",
+    "nonNativeSpp": "O. humifusa (eastern pricklypear), O. ficus-indica (Indian fig)"
+  },
+  "184": {
+    "nativeSpp": "O. lambertii (purple locoweed), O. sericea, O. splendens",
+    "nonNativeSpp": "O. riparia (Ruby Valley pointvetch, introduced from Asia)"
+  },
+  "186": {
+    "nativeSpp": "P. kluanense / P. radicatum (alpine poppy)",
+    "nonNativeSpp": "P. orientale, P. nudicaule, P. somniferum, P. rhoeas"
+  },
+  "189": {
+    "nativeSpp": "P. strictus (Rocky Mtn.), P. barbatus, P. unilateralis, P. eatonii",
+    "nonNativeSpp": "P. digitalis ('Husker Red'), P. hartwegii, P. × mexicali hybrids"
+  },
+  "204": {
+    "nativeSpp": "P. acutifolia, P. bellii (Front Range endemic), P. montana, P. vitulifera",
+    "nonNativeSpp": "P. gordonii (SW desert), P. engelmannii (TX/OK), P. pallida"
+  },
+  "205": {
+    "nativeSpp": "P. bakeri (Baker's paperflower), P. tagetina",
+    "nonNativeSpp": "P. cooperi (SW desert), P. gnaphalodes (TX/Mexico)"
+  },
+  "208": {
+    "nativeSpp": "P. patens ssp. multifida (American pasqueflower)",
+    "nonNativeSpp": "P. vulgaris (European pasqueflower), P. vernalis, P. alpina"
+  },
+  "209": {
+    "nativeSpp": "R. columnifera (prairie coneflower), R. tagetes",
+    "nonNativeSpp": "R. pinnata (yellow coneflower, eastern/Midwest US)"
+  },
+  "210": {
+    "nativeSpp": "R. hirta (black-eyed Susan), R. laciniata, R. occidentalis",
+    "nonNativeSpp": "R. fulgida ('Goldsturm'), R. triloba, R. maxima"
+  },
+  "219": {
+    "nativeSpp": "Mimosa nuttallii (catclaw sensitive briar, SE CO)",
+    "nonNativeSpp": "M. pudica (sensitive plant), M. strigillosa, M. borealis"
+  },
+  "220": {
+    "nativeSpp": "S. brittonii (Britton's skullcap), S. galericulata, S. lateriflora",
+    "nonNativeSpp": "S. baicalensis, S. incana, S. altissima, S. suffrutescens"
+  },
+  "222": {
+    "nativeSpp": "S. neomexicana (Rocky Mtn. checkerbloom), S. candida",
+    "nonNativeSpp": "S. malviflora (CA checkerbloom), S. oregana, S. hendersonii"
+  },
+  "225": {
+    "nativeSpp": "S. spathulata (S. simplex group; mountain goldenrod)",
+    "nonNativeSpp": "S. puberula, S. rugosa, S. sempervirens (eastern spp.)"
+  },
+  "227": {
+    "nativeSpp": "S. coccinea (scarlet globemallow), S. parvifolia, S. angustifolia",
+    "nonNativeSpp": "S. ambigua (desert globemallow), S. caespitosa"
+  },
+  "230": {
+    "nativeSpp": "S. pinnata (desert prince's plume), S. albescens",
+    "nonNativeSpp": "S. elata (Inyo prince's plume), S. confertiflora"
+  },
+  "234": {
+    "nativeSpp": "T. canadense (American germander), T. laciniatum",
+    "nonNativeSpp": "T. chamaedrys (wall germander), T. fruticans, T. scorodonia"
+  },
+  "237": {
+    "nativeSpp": "T. exscapa (Easter daisy), T. hookeri, T. incana, T. grandiflora",
+    "nonNativeSpp": "T. florifera (OR/WA), T. condensata (CA/MT/WY), T. scapigera"
+  },
+  "240": {
+    "nativeSpp": "Glandularia bipinnatifida, V. hastata, V. stricta, V. macdougalii",
+    "nonNativeSpp": "V. bonariensis, V. rigida, V. officinalis, G. canadensis"
+  },
+  "245": {
+    "nativeSpp": "A. cernuum (nodding onion), A. textile, A. geyeri",
+    "nonNativeSpp": "A. giganteum, A. aflatunense, A. moly, A. cepa"
+  },
+  "248": {
+    "nativeSpp": "C. gunnisonii (Gunnison's mariposa), C. nuttallii, C. flexuosus",
+    "nonNativeSpp": "C. venustus, C. luteus, C. superbus (CA species)"
+  },
+  "263": {
+    "nativeSpp": "L. punctata (dotted gayfeather)",
+    "nonNativeSpp": "L. aspera, L. spicata"
+  },
+  "297": {
+    "nativeSpp": "A. canescens (leadplant), A. fruticosa, A. nana",
+    "nonNativeSpp": "A. californica, A. herbacea, A. paniculata"
+  },
+  "298": {
+    "nativeSpp": "A. uva-ursi (kinnikinnick), A. patula, A. × coloradoensis",
+    "nonNativeSpp": "A. densiflora, A. manzanita, A. edmundsii (CA manzanitas)"
+  },
+  "299": {
+    "nativeSpp": "A. canescens (fourwing saltbush), A. confertifolia, A. gardneri",
+    "nonNativeSpp": "A. halimus, A. semibaccata, A. hortensis, A. rosea"
+  },
+  "303": {
+    "nativeSpp": "C. montanus (alderleaf mtn. mahogany), C. ledifolius, C. intricatus",
+    "nonNativeSpp": "C. betuloides (CA birchleaf), C. traskiae"
+  },
+  "306": {
+    "nativeSpp": "C. viscidiflorus, Ericameria nauseosa (rubber rabbitbrush), C. depressus",
+    "nonNativeSpp": "C. humilis (CA/NV/OR), C. eremobius (NV)"
+  },
+  "309": {
+    "nativeSpp": "E. viridis (Mormon tea), E. torreyana, E. cutleri",
+    "nonNativeSpp": "E. sinica, E. distachya, E. nevadensis"
+  },
+  "319": {
+    "nativeSpp": "J. communis, J. scopulorum, J. osteosperma, J. horizontalis",
+    "nonNativeSpp": "J. chinensis, J. sabina, J. squamata, J. virginiana"
+  },
+  "328": {
+    "nativeSpp": "P. microphyllus (littleleaf mock orange)",
+    "nonNativeSpp": "P. coronarius, P. lewisii, P. × virginalis"
+  },
+  "347": {
+    "nativeSpp": "Y. glauca (soapweed yucca), Y. baccata, Y. harrimaniae",
+    "nonNativeSpp": "Y. filamentosa, Y. gloriosa, Y. elata, Y. aloifolia"
+  },
+  "349": {
+    "nativeSpp": "Tripterocalyx micranthus (formerly A. micrantha; annual); A. fragrans (perennial)",
+    "nonNativeSpp": "A. umbellata (pink sand verbena, coastal CA), A. villosa, A. maritima"
+  },
+  "361": {
+    "nativeSpp": "Peritoma serrulata (Rocky Mtn. bee plant), P. lutea, P. multicaulis",
+    "nonNativeSpp": "Tarenaya hassleriana (garden spider flower), C. spinosa, C. viscosa"
+  },
+  "379": {
+    "nativeSpp": "Ipomopsis aggregata (scarlet gilia), I. longiflora, Gilia sinuata",
+    "nonNativeSpp": "Ipomopsis rubra (standing cypress), Gilia tricolor, G. capitata"
+  },
+  "398": {
+    "nativeSpp": "M. nuda, M. decapetala, M. albicaulis, M. multiflora",
+    "nonNativeSpp": "M. lindleyi (CA blazing star, garden annual)"
+  },
+  "404": {
+    "nativeSpp": "O. albicaulis (prairie evening primrose), O. villosa, O. harringtonii",
+    "nonNativeSpp": "O. glazioviana, O. stricta, O. laciniata"
+  },
+  "421": {
+    "nativeSpp": "Phemeranthus parviflorus (sunbright), P. calycinus",
+    "nonNativeSpp": "Talinum paniculatum (jewels of Opar), T. fruticosum"
+  },
+  "422": {
+    "nativeSpp": "T. filifolium (stiff greenthread), T. megapotamicum, T. subnudum",
+    "nonNativeSpp": "T. burridgeanum (garden cosmidium, TX native)"
+  },
+  "425": {
+    "nativeSpp": "V. bracteata (prostrate vervain, annual/biennial)",
+    "nonNativeSpp": "Glandularia × hybrida (garden verbena), V. bonariensis"
+  },
+  "414": {
+    "nativeSpp": "S. reflexa (lanceleaf sage)",
+    "nonNativeSpp": "S. coccinea, S. farinacea, S. splendens and other tender species grown as annuals"
+  },
+  "241": {
+    "nativeSpp": "V. americana (American speedwell), V. wormskjoldii (alpine speedwell), V. peregrina (purslane speedwell)",
+    "nonNativeSpp": "Mat-forming garden species (V. liwanensis, V. pectinata, V. prostrata)"
+  },
+  "148": {
+    "nativeSpp": "H. helianthoides (oxeye sunflower)",
+    "nonNativeSpp": null
+  },
+  "395": {
+    "nativeSpp": "M. tanacetifolia (Tahoka daisy)",
+    "nonNativeSpp": null
+  }
+}

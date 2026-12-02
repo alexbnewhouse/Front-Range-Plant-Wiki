@@ -1,0 +1,18 @@
+# Media assets (managed via scripts/sync_images.py + GitHub Releases)
+images/
+
+# macOS
+.DS_Store
+**/.DS_Store
+._*
+
+# Python
+__pycache__/
+**/__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Editor / misc
+*.swp
+*.swo
