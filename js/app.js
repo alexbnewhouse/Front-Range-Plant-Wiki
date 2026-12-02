@@ -2,14 +2,18 @@ import {
   escapeHtml,
   formatBotanicalHtml,
   getInvasiveSeverity,
+  getReferenceSearchTerm,
   plantsToCsv,
+  plantsToPlainText,
 } from './format.js';
 import {
   computeFacetCounts,
   createDefaultState,
   getRelatedInGenus,
   matchesPlant,
+  queryStringToState,
   sortPlants,
+  stateToQueryString,
 } from './filter.js';
 
 const STORAGE_KEY = 'undaunted-saved-plants';
@@ -80,6 +84,26 @@ let lastFocusedBeforeSpecies = null;
 let lastFocusedBeforeModal = null;
 let activeModalEl = null;
 let searchDebounceTimer = null;
+let isHydrated = false;
+
+const PRESETS = {
+  'co-native-safe': {
+    coNative: ['Yes', 'Some spp.'],
+    hideNoxious: true,
+  },
+  'very-dry-gc': {
+    traits: ['D', 'GC'],
+    hideNoxious: true,
+  },
+  'winter-interest': {
+    winter: ['Evergreen', 'Semi-evergreen', 'Some evergreen', 'Winter interest'],
+    hideNoxious: true,
+  },
+  'listed-weeds': {
+    invasive: ['CO List A', 'CO List B', 'CO List C', 'CO Watch List', 'Federal noxious weed'],
+    hideNoxious: false,
+  },
+};
 
 const SITE_TITLE = 'Front Range Plant Wiki';
 
@@ -272,6 +296,7 @@ function initFacetGroups() {
 
   buildFacetGroup('category-filters', 'categories', categoryOpts);
   buildFacetGroup('size-filters', 'sizes', SIZE_OPTIONS);
+  buildFacetGroup('width-filters', 'widths', SIZE_OPTIONS);
   buildFacetGroup('native-filters', 'coNative', nativeOpts);
   buildFacetGroup('trait-filters', 'traits', TRAIT_OPTIONS);
   buildFacetGroup('winter-filters', 'winter', winterOpts);
@@ -407,7 +432,10 @@ function renderActiveChips() {
     chips.push({ type: 'categories', value: val, label: `Category: ${val}` });
   }
   for (const val of state.sizes) {
-    chips.push({ type: 'sizes', value: val, label: `Size: ${sizeLabelMap[val] || val}` });
+    chips.push({ type: 'sizes', value: val, label: `Height: ${sizeLabelMap[val] || val}` });
+  }
+  for (const val of state.widths) {
+    chips.push({ type: 'widths', value: val, label: `Width: ${sizeLabelMap[val] || val}` });
   }
   for (const val of state.coNative) {
     chips.push({ type: 'coNative', value: val, label: `CO Native: ${val}` });
@@ -680,6 +708,94 @@ function renderResults() {
 }
 
 /**
+ * Checks if two Sets contain the exact same items.
+ * @param {Set<string>} set
+ * @param {Array<string>} arr
+ * @returns {boolean}
+ */
+function setsEqual(set, arr) {
+  if (!(set instanceof Set) || set.size !== arr.length) {
+    return false;
+  }
+  return arr.every((v) => set.has(v));
+}
+
+/**
+ * Checks whether the current filter state matches a named preset.
+ * @param {object} preset
+ * @returns {boolean}
+ */
+function isPresetActive(preset) {
+  const facetKeys = [
+    ['categories', preset.categories || []],
+    ['sizes', preset.sizes || []],
+    ['widths', preset.widths || []],
+    ['coNative', preset.coNative || []],
+    ['traits', preset.traits || []],
+    ['winter', preset.winter || []],
+    ['invasive', preset.invasive || []],
+    ['pages', preset.pages || []],
+  ];
+  return (
+    !state.search.trim() &&
+    !state.savedOnly &&
+    state.hideNoxious === Boolean(preset.hideNoxious) &&
+    facetKeys.every(([key, vals]) => setsEqual(state[key], vals))
+  );
+}
+
+/**
+ * Updates `aria-pressed` on preset bar buttons.
+ */
+function updatePresetButtons() {
+  for (const btn of document.querySelectorAll('#preset-bar [data-preset]')) {
+    const preset = PRESETS[btn.dataset.preset];
+    btn.setAttribute('aria-pressed', String(Boolean(preset && isPresetActive(preset))));
+  }
+}
+
+/**
+ * Applies (or toggles off) a named preset while preserving sort & view.
+ * @param {string} presetId
+ */
+function applyPreset(presetId) {
+  const preset = PRESETS[presetId];
+  if (!preset) {
+    return;
+  }
+  if (isPresetActive(preset)) {
+    resetFilters();
+    return;
+  }
+  const { view, sort } = state;
+  state = createDefaultState();
+  state.view = view;
+  state.sort = sort;
+  state.hideNoxious = Boolean(preset.hideNoxious);
+  for (const [key, val] of Object.entries(preset)) {
+    if (key !== 'hideNoxious' && state[key] instanceof Set && Array.isArray(val)) {
+      state[key] = new Set(val);
+    }
+  }
+  renderAll();
+}
+
+/**
+ * Synchronizes current filter/sort/view state into URL query parameters.
+ */
+function syncUrlState() {
+  if (!isHydrated) {
+    return;
+  }
+  const qs = stateToQueryString(state);
+  const nextUrl = `${window.location.pathname}${qs ? `?${qs}` : ''}${window.location.hash}`;
+  const currentUrl = `${window.location.pathname}${window.location.search}${window.location.hash}`;
+  if (nextUrl !== currentUrl) {
+    history.replaceState(null, '', nextUrl);
+  }
+}
+
+/**
  * Recomputes filtered/sorted plants, facet counts, and re-renders the UI.
  */
 function renderAll() {
@@ -689,8 +805,10 @@ function renderAll() {
 
   updateFacetControls(counts);
   updateToolbarAndHeader();
+  updatePresetButtons();
   renderActiveChips();
   renderResults();
+  syncUrlState();
 }
 
 /**
@@ -1272,8 +1390,58 @@ function renderSpeciesPage(plant) {
             </section>`
           : ''
       }
+
+      ${renderExternalReferencesSection(plant)}
     </div>
   `;
+}
+
+/**
+ * Renders external botanical/regional reference links for a plant on the Species Page.
+ * @param {object} plant
+ * @returns {string}
+ */
+function renderExternalReferencesSection(plant) {
+  const term = getReferenceSearchTerm(plant.botanical);
+  if (!term) {
+    return '';
+  }
+  const encoded = encodeURIComponent(term);
+  const links = [
+    {
+      label: 'iNaturalist (Colorado)',
+      url: `https://www.inaturalist.org/observations?place_id=34&taxon_name=${encoded}`,
+    },
+    {
+      label: 'Plant Select',
+      url: `https://plantselect.org/?s=${encoded}`,
+    },
+    {
+      label: 'CSU Extension',
+      url: `https://extension.colostate.edu/?s=${encoded}`,
+    },
+    {
+      label: 'Wikipedia',
+      url: `https://en.wikipedia.org/w/index.php?search=${encoded}`,
+    },
+  ];
+  return `
+    <section class="species-section species-section-full">
+      <h3>External References (${escapeHtml(term)})</h3>
+      <div class="reference-links">
+        ${links
+          .map(
+            (item) => `
+            <a
+              class="reference-link"
+              href="${escapeHtml(item.url)}"
+              target="_blank"
+              rel="noopener noreferrer"
+            >${escapeHtml(item.label)} ↗</a>`
+          )
+          .join('')}
+      </div>
+    </section>`;
 }
 
 /**
@@ -1448,6 +1616,48 @@ function exportCurrentCsv() {
 }
 
 /**
+ * Copies the currently filtered/sorted plants to the clipboard as a plain-text nursery list.
+ */
+async function copyCurrentList() {
+  const btn = $('copy-list-btn');
+  const text = plantsToPlainText(currentFiltered);
+  if (!text) {
+    return;
+  }
+  let copied = false;
+  try {
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      await navigator.clipboard.writeText(text);
+      copied = true;
+    }
+  } catch {
+    copied = false;
+  }
+  if (!copied) {
+    const ta = document.createElement('textarea');
+    ta.value = text;
+    ta.setAttribute('readonly', '');
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try {
+      copied = document.execCommand('copy');
+    } catch {
+      copied = false;
+    }
+    document.body.removeChild(ta);
+  }
+  if (btn && copied) {
+    const original = btn.textContent;
+    btn.textContent = 'Copied!';
+    setTimeout(() => {
+      btn.textContent = original;
+    }, 1800);
+  }
+}
+
+/**
  * Handles click delegation on `#plant-tbody` and `#plant-cards`.
  * @param {MouseEvent} e
  */
@@ -1573,9 +1783,24 @@ function bindEvents() {
     });
   }
 
+  const copyListBtn = $('copy-list-btn');
+  if (copyListBtn) {
+    copyListBtn.addEventListener('click', copyCurrentList);
+  }
+
   const exportBtn = $('export-csv-btn');
   if (exportBtn) {
     exportBtn.addEventListener('click', exportCurrentCsv);
+  }
+
+  const presetBar = $('preset-bar');
+  if (presetBar) {
+    presetBar.addEventListener('click', (e) => {
+      const btn = e.target.closest('[data-preset]');
+      if (btn) {
+        applyPreset(btn.dataset.preset);
+      }
+    });
   }
 
   const filterForm = $('filter-form');
@@ -1861,6 +2086,8 @@ async function init() {
     }
     plantById = new Map(allPlants.map((p) => [String(p.id), p]));
     savedIds = loadSavedIds();
+    state = queryStringToState(window.location.search);
+    isHydrated = true;
 
     initFacetGroups();
     renderKeyModal();

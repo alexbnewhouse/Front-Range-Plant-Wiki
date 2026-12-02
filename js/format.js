@@ -202,3 +202,50 @@ export function plantsToCsv(plants) {
   );
   return [headerRow, ...dataRows].join('\r\n');
 }
+
+/**
+ * Formats an array of plants into a readable plain-text nursery shopping / garden list.
+ * @param {Array<object>} plants
+ * @returns {string}
+ */
+export function plantsToPlainText(plants) {
+  return plants
+    .map((p) => {
+      const common = p.common ? ` (${p.common})` : '';
+      const size =
+        p.matureHeight || p.matureWidth
+          ? `${p.matureHeight || '?'} × ${p.matureWidth || '?'}`
+          : '';
+      const parts = [
+        `${p.botanical}${common}`,
+        size,
+        p.category,
+        p.coNative ? `CO Native: ${p.coNative}` : '',
+        p.invasive ? `Status: ${p.invasive}` : '',
+      ].filter(Boolean);
+      return parts.join(' | ');
+    })
+    .join('\n');
+}
+
+/**
+ * Extracts a clean botanical search term for external reference links (strips `(aka ...)`,
+ * takes the first entry in comma/slash lists, and removes cultivar quotes).
+ * @param {string|null|undefined} botanical
+ * @returns {string}
+ */
+export function getReferenceSearchTerm(botanical) {
+  if (!botanical) {
+    return '';
+  }
+  let term = String(botanical)
+    .replace(/\([^)]*\)/g, '')
+    .split(',')[0]
+    .split('/')[0]
+    .replace(/'[^']*'/g, '')
+    .replace(/\s+×\s+/g, ' ')
+    .replace(/\s+x\s+/gi, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
+  return term;
+}

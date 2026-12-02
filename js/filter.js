@@ -36,17 +36,25 @@ const TRAIT_MATCHERS = {
   genusOnly: (p) => p.isGenusOnly === true,
 };
 
-// Buckets are half-open ranges [lo, hi) in inches; a plant matches if its height range overlaps.
-const sizeBucket = (lo, hi) => (p) =>
-  p.heightMinIn != null && p.heightMaxIn != null && p.heightMinIn < hi && p.heightMaxIn > lo;
+// Buckets are half-open ranges [lo, hi) in inches; a plant matches if its size range overlaps.
+const rangeBucket = (minKey, maxKey, lo, hi) => (p) =>
+  p[minKey] != null && p[maxKey] != null && p[minKey] < hi && p[maxKey] > lo;
 
-const SIZE_MATCHERS = {
-  'under-1ft': sizeBucket(0, 12),
-  '1-3ft': sizeBucket(12, 36),
-  '3-6ft': sizeBucket(36, 72),
-  '6-15ft': sizeBucket(72, 180),
-  '15ft-plus': sizeBucket(180, Infinity),
-};
+const BUCKET_BOUNDS = [
+  ['under-1ft', 0, 12],
+  ['1-3ft', 12, 36],
+  ['3-6ft', 36, 72],
+  ['6-15ft', 72, 180],
+  ['15ft-plus', 180, Infinity],
+];
+
+const SIZE_MATCHERS = Object.fromEntries(
+  BUCKET_BOUNDS.map(([key, lo, hi]) => [key, rangeBucket('heightMinIn', 'heightMaxIn', lo, hi)])
+);
+
+const WIDTH_MATCHERS = Object.fromEntries(
+  BUCKET_BOUNDS.map(([key, lo, hi]) => [key, rangeBucket('widthMinIn', 'widthMaxIn', lo, hi)])
+);
 
 /**
  * Creates a fresh default filter/view state object.
@@ -59,6 +67,7 @@ export function createDefaultState() {
     coNative: new Set(),
     traits: new Set(),
     sizes: new Set(),
+    widths: new Set(),
     winter: new Set(),
     invasive: new Set(),
     pages: new Set(),
@@ -150,6 +159,10 @@ export function matchesPlant(plant, state, savedIds) {
   }
 
   if (!matchesMultiFacet(plant, state.sizes, SIZE_MATCHERS)) {
+    return false;
+  }
+
+  if (!matchesMultiFacet(plant, state.widths, WIDTH_MATCHERS)) {
     return false;
   }
 
@@ -283,6 +296,30 @@ export function sortPlants(plants, sortKey) {
         return minB !== minA ? minB - minA : compareBotanical(a, b);
       });
 
+    case 'width-asc':
+      return copy.sort((a, b) => {
+        const minA = a.widthMinIn != null ? Number(a.widthMinIn) : Infinity;
+        const minB = b.widthMinIn != null ? Number(b.widthMinIn) : Infinity;
+        if (minA !== minB) {
+          return minA - minB;
+        }
+        const maxA = a.widthMaxIn != null ? Number(a.widthMaxIn) : Infinity;
+        const maxB = b.widthMaxIn != null ? Number(b.widthMaxIn) : Infinity;
+        return maxA !== maxB ? maxA - maxB : compareBotanical(a, b);
+      });
+
+    case 'width-desc':
+      return copy.sort((a, b) => {
+        const maxA = a.widthMaxIn != null ? Number(a.widthMaxIn) : -Infinity;
+        const maxB = b.widthMaxIn != null ? Number(b.widthMaxIn) : -Infinity;
+        if (maxA !== maxB) {
+          return maxB - maxA;
+        }
+        const minA = a.widthMinIn != null ? Number(a.widthMinIn) : -Infinity;
+        const minB = b.widthMinIn != null ? Number(b.widthMinIn) : -Infinity;
+        return minB !== minA ? minB - minA : compareBotanical(a, b);
+      });
+
     case 'spreadsheet':
       return copy.sort((a, b) => (a.row ?? 0) - (b.row ?? 0));
 
@@ -385,10 +422,95 @@ export function computeFacetCounts(allPlants, state, savedIds) {
     coNative: countSingleValueFacet(allPlants, state, savedIds, 'coNative', (p) => p.coNative),
     traits: countAndFacet(allPlants, state, savedIds, TRAIT_MATCHERS),
     sizes: countMultiMatcherFacet(allPlants, state, savedIds, 'sizes', SIZE_MATCHERS),
+    widths: countMultiMatcherFacet(allPlants, state, savedIds, 'widths', WIDTH_MATCHERS),
     winter: countSingleValueFacet(allPlants, state, savedIds, 'winter', (p) => p.winterInterest),
     invasive: countSingleValueFacet(allPlants, state, savedIds, 'invasive', (p) => p.invasive),
     pages: countSingleValueFacet(allPlants, state, savedIds, 'pages', (p) => p.bookPage),
   };
+}
+
+const QUERY_SET_KEYS = [
+  ['cat', 'categories'],
+  ['size', 'sizes'],
+  ['width', 'widths'],
+  ['native', 'coNative'],
+  ['trait', 'traits'],
+  ['winter', 'winter'],
+  ['invasive', 'invasive'],
+  ['page', 'pages'],
+];
+
+/**
+ * Serializes non-default filter, sort, and view fields into a URL query string (without leading `?`).
+ * @param {object} state
+ * @returns {string}
+ */
+export function stateToQueryString(state) {
+  const params = new URLSearchParams();
+  if (state.search && state.search.trim()) {
+    params.set('q', state.search.trim());
+  }
+  for (const [paramKey, stateKey] of QUERY_SET_KEYS) {
+    if (state[stateKey] instanceof Set && state[stateKey].size > 0) {
+      params.set(paramKey, [...state[stateKey]].join(','));
+    }
+  }
+  if (state.hideNoxious) {
+    params.set('hideNoxious', '1');
+  }
+  if (state.savedOnly) {
+    params.set('saved', '1');
+  }
+  if (state.sort && state.sort !== 'botanical-asc') {
+    params.set('sort', state.sort);
+  }
+  if (state.view && state.view !== 'table') {
+    params.set('view', state.view);
+  }
+  return params.toString();
+}
+
+/**
+ * Hydrates a fresh state object from a URL search string (`?q=...` or `q=...`).
+ * @param {string} searchStr
+ * @returns {object}
+ */
+export function queryStringToState(searchStr) {
+  const state = createDefaultState();
+  if (!searchStr) {
+    return state;
+  }
+  const params = new URLSearchParams(searchStr.startsWith('?') ? searchStr.slice(1) : searchStr);
+  const q = params.get('q');
+  if (q) {
+    state.search = q;
+  }
+  for (const [paramKey, stateKey] of QUERY_SET_KEYS) {
+    const raw = params.get(paramKey);
+    if (raw) {
+      for (const item of raw.split(',')) {
+        const trimmed = item.trim();
+        if (trimmed) {
+          state[stateKey].add(trimmed);
+        }
+      }
+    }
+  }
+  if (params.get('hideNoxious') === '1') {
+    state.hideNoxious = true;
+  }
+  if (params.get('saved') === '1') {
+    state.savedOnly = true;
+  }
+  const sort = params.get('sort');
+  if (sort) {
+    state.sort = sort;
+  }
+  const view = params.get('view');
+  if (view === 'cards' || view === 'table') {
+    state.view = view;
+  }
+  return state;
 }
 
 /**

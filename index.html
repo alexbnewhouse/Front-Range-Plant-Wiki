@@ -18,6 +18,7 @@
         <button id="saved-only-toggle" class="btn btn-secondary" type="button" aria-pressed="false">
           Saved (<span id="saved-count">0</span>)
         </button>
+        <button id="copy-list-btn" class="btn btn-secondary" type="button">Copy List</button>
         <button id="export-csv-btn" class="btn btn-secondary" type="button">Export CSV</button>
         <button id="open-key-btn" class="btn btn-secondary" type="button">Key &amp; Notes</button>
       </div>
@@ -47,6 +48,11 @@
         <fieldset class="filter-group">
           <legend>Mature Height</legend>
           <div id="size-filters" class="filter-options"></div>
+        </fieldset>
+
+        <fieldset class="filter-group">
+          <legend>Mature Width</legend>
+          <div id="width-filters" class="filter-options"></div>
         </fieldset>
 
         <fieldset class="filter-group">
@@ -102,6 +108,8 @@
             <option value="category">Category</option>
             <option value="height-asc">Height (Low → High)</option>
             <option value="height-desc">Height (High → Low)</option>
+            <option value="width-asc">Width (Narrow → Wide)</option>
+            <option value="width-desc">Width (Wide → Narrow)</option>
             <option value="co-native">CO native first</option>
             <option value="invasive">Invasive / status</option>
             <option value="page">Book page</option>
@@ -112,6 +120,14 @@
             <button id="view-cards-btn" class="btn btn-secondary" type="button" aria-pressed="false">Cards</button>
           </div>
         </div>
+      </div>
+
+      <div id="preset-bar" class="preset-bar" role="group" aria-label="Quick Front Range presets">
+        <span class="preset-bar-label">Presets:</span>
+        <button type="button" class="preset-pill" data-preset="co-native-safe" aria-pressed="false">CO Native &amp; Safe</button>
+        <button type="button" class="preset-pill" data-preset="very-dry-gc" aria-pressed="false">Very Dry Ground Covers</button>
+        <button type="button" class="preset-pill" data-preset="winter-interest" aria-pressed="false">Winter Interest</button>
+        <button type="button" class="preset-pill" data-preset="listed-weeds" aria-pressed="false">CO Listed Weeds</button>
       </div>
 
       <div id="active-chips" class="active-chips" hidden></div>
