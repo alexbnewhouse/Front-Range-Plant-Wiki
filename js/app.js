@@ -72,11 +72,29 @@ let metaData = { source: '', total: 0, key: [] };
 let state = createDefaultState();
 let savedIds = new Set();
 let currentFiltered = [];
-let activeDrawerPlantId = null;
 let activeSpeciesPlantId = null;
 let activeGalleryIndex = 0;
 let activeGalleryMode = 'stage';
 let savedIndexScrollY = 0;
+let lastFocusedBeforeSpecies = null;
+let lastFocusedBeforeModal = null;
+let activeModalEl = null;
+let searchDebounceTimer = null;
+
+const SITE_TITLE = 'Front Range Plant Wiki';
+
+const TABLE_SORT_COLUMN_MAP = {
+  'botanical-asc': { col: 'botanical', dir: 'ascending' },
+  'botanical-desc': { col: 'botanical', dir: 'descending' },
+  'common-asc': { col: 'common', dir: 'ascending' },
+  'common-desc': { col: 'common', dir: 'descending' },
+  category: { col: 'category', dir: 'ascending' },
+  'height-asc': { col: 'height', dir: 'ascending' },
+  'height-desc': { col: 'height', dir: 'descending' },
+  'co-native': { col: 'co-native', dir: 'ascending' },
+  invasive: { col: 'invasive', dir: 'ascending' },
+  page: { col: 'page', dir: 'ascending' },
+};
 
 /**
  * Queries a DOM element by ID.
@@ -145,6 +163,43 @@ function persistSavedIds() {
 }
 
 /**
+ * Updates save buttons and row/card `.is-saved` classes in place without rebuilding the DOM.
+ * @param {string|number} plantId
+ */
+function updateSaveButtonsInPlace(plantId) {
+  const idStr = String(plantId);
+  const isSaved = savedIds.has(plantId);
+
+  const savedCountEl = $('saved-count');
+  if (savedCountEl) {
+    savedCountEl.textContent = String(savedIds.size);
+  }
+
+  for (const btn of document.querySelectorAll('[data-action="toggle-save"]')) {
+    if (btn.dataset.plantId !== idStr) {
+      continue;
+    }
+    btn.setAttribute('aria-pressed', String(isSaved));
+    btn.classList.toggle('is-saved', isSaved);
+    if (btn.closest('#species-page-content')) {
+      btn.classList.toggle('btn-primary', isSaved);
+      btn.classList.toggle('btn-secondary', !isSaved);
+      btn.textContent = isSaved ? '★ Saved to Garden List' : '☆ Save to Garden List';
+    } else {
+      btn.setAttribute('aria-label', isSaved ? 'Remove from saved plants' : 'Save plant');
+      btn.setAttribute('title', isSaved ? 'Saved' : 'Save plant');
+      btn.textContent = isSaved ? '★' : '☆';
+    }
+  }
+
+  for (const el of document.querySelectorAll('#plant-tbody [data-plant-id], #plant-cards [data-plant-id]')) {
+    if (el.dataset.plantId === idStr) {
+      el.classList.toggle('is-saved', isSaved);
+    }
+  }
+}
+
+/**
  * Toggles saved state for a plant ID and updates UI.
  * @param {string|number} rawId
  */
@@ -159,12 +214,12 @@ function toggleSaved(rawId) {
     savedIds.add(plant.id);
   }
   persistSavedIds();
-  renderAll();
-  if (activeDrawerPlantId !== null && String(activeDrawerPlantId) === String(plant.id)) {
-    renderDrawerContent(plant);
-  }
-  if (activeSpeciesPlantId !== null && String(activeSpeciesPlantId) === String(plant.id)) {
-    renderSpeciesPage(plant);
+
+  if (state.savedOnly) {
+    renderAll();
+    updateSaveButtonsInPlace(plant.id);
+  } else {
+    updateSaveButtonsInPlace(plant.id);
   }
 }
 
@@ -292,6 +347,8 @@ function updateToolbarAndHeader() {
   if (sortSelect && sortSelect.value !== state.sort) {
     sortSelect.value = state.sort;
   }
+
+  updateTableSortHeaders();
 
   const resultCount = $('result-count');
   if (resultCount) {
@@ -731,6 +788,86 @@ function updateLightboxDisplay(plant) {
 }
 
 /**
+ * Synchronizes `aria-sort` attributes on sortable table column headers with `state.sort`.
+ */
+function updateTableSortHeaders() {
+  const active = TABLE_SORT_COLUMN_MAP[state.sort] || null;
+  for (const btn of document.querySelectorAll('#plant-table thead .th-sort-btn')) {
+    const th = btn.closest('th');
+    if (!th) {
+      continue;
+    }
+    if (active && btn.dataset.sortCol === active.col) {
+      th.setAttribute('aria-sort', active.dir);
+    } else {
+      th.setAttribute('aria-sort', 'none');
+    }
+  }
+}
+
+/**
+ * Returns focusable elements within `container` that are currently visible and enabled.
+ * @param {HTMLElement} container
+ * @returns {Array<HTMLElement>}
+ */
+function getFocusableElements(container) {
+  const selector =
+    'a[href], button:not([disabled]), input:not([disabled]), select:not([disabled]), textarea:not([disabled]), [tabindex]:not([tabindex="-1"])';
+  return [...container.querySelectorAll(selector)].filter(
+    (el) => !el.hidden && el.offsetParent !== null
+  );
+}
+
+/**
+ * Opens a modal/dialog with focus tracking and body scroll lock.
+ * @param {HTMLElement} modalEl
+ * @param {HTMLElement|null} initialFocusEl
+ */
+function openAccessibleModal(modalEl, initialFocusEl) {
+  if (!modalEl) {
+    return;
+  }
+  if (!activeModalEl) {
+    lastFocusedBeforeModal = document.activeElement instanceof HTMLElement ? document.activeElement : null;
+  }
+  activeModalEl = modalEl;
+  modalEl.hidden = false;
+  modalEl.classList.add('open', 'is-open');
+  modalEl.setAttribute('aria-hidden', 'false');
+  document.body.classList.add('modal-open');
+
+  if (initialFocusEl && !initialFocusEl.disabled) {
+    initialFocusEl.focus();
+  } else {
+    const focusables = getFocusableElements(modalEl);
+    if (focusables.length > 0) {
+      focusables[0].focus();
+    }
+  }
+}
+
+/**
+ * Closes an accessible modal/dialog and restores focus to the opener.
+ * @param {HTMLElement} modalEl
+ */
+function closeAccessibleModal(modalEl) {
+  if (!modalEl || modalEl.hidden) {
+    return;
+  }
+  modalEl.hidden = true;
+  modalEl.classList.remove('open', 'is-open');
+  modalEl.setAttribute('aria-hidden', 'true');
+  if (activeModalEl === modalEl) {
+    activeModalEl = null;
+  }
+  document.body.classList.remove('modal-open');
+  if (lastFocusedBeforeModal && lastFocusedBeforeModal.isConnected) {
+    lastFocusedBeforeModal.focus();
+  }
+  lastFocusedBeforeModal = null;
+}
+
+/**
  * Opens the fullscreen gallery lightbox for the active species plant.
  * @param {number} [index]
  */
@@ -756,22 +893,14 @@ function openLightbox(index) {
     return;
   }
   updateLightboxDisplay(plant);
-  lightbox.hidden = false;
-
-  const closeBtn = $('lightbox-close');
-  if (closeBtn) {
-    closeBtn.focus();
-  }
+  openAccessibleModal(lightbox, $('lightbox-close'));
 }
 
 /**
  * Closes the fullscreen gallery lightbox.
  */
 function closeLightbox() {
-  const lightbox = $('gallery-lightbox');
-  if (lightbox) {
-    lightbox.hidden = true;
-  }
+  closeAccessibleModal($('gallery-lightbox'));
 }
 
 /**
@@ -882,12 +1011,19 @@ function renderSpeciesGallery(plant) {
                   )
                   .join('')}
               </div>`
-            : `<div class="gallery-stage" data-action="open-lightbox" role="button" tabindex="0" aria-label="Open photo in fullscreen lightbox">
-                ${
-                  activeItem.path
-                    ? `<img src="${escapeHtml(mediaUrl(activeItem.path))}" alt="${escapeHtml(plant.botanical)} — photo ${activeGalleryIndex + 1} of ${gallery.length}">`
-                    : ''
-                }
+            : `<div class="gallery-stage">
+                <button
+                  type="button"
+                  class="gallery-stage-trigger"
+                  data-action="open-lightbox"
+                  aria-label="Open photo in fullscreen lightbox"
+                >
+                  ${
+                    activeItem.path
+                      ? `<img src="${escapeHtml(mediaUrl(activeItem.path))}" alt="${escapeHtml(plant.botanical)} — photo ${activeGalleryIndex + 1} of ${gallery.length}">`
+                      : ''
+                  }
+                </button>
                 <button
                   type="button"
                   class="gallery-nav gallery-prev"
@@ -1016,7 +1152,7 @@ function renderSpeciesPage(plant) {
       ${renderSpeciesGallery(plant)}
 
       <div class="species-summary">
-        <h2 id="species-page-title" class="species-botanical">${formatBotanicalHtml(plant.botanical)}</h2>
+        <h2 id="species-page-title" class="species-botanical" tabindex="-1">${formatBotanicalHtml(plant.botanical)}</h2>
         <p class="species-common">${escapeHtml(plant.common || 'No common name listed')}</p>
         <div class="species-badges">
           <span class="badge category-badge">${escapeHtml(plant.category || 'Uncategorized')}</span>
@@ -1038,7 +1174,7 @@ function renderSpeciesPage(plant) {
 
         ${
           plant.invasive
-            ? `<div class="drawer-warning species-warning ${severity ? `badge-${severity}` : ''}" role="note">
+            ? `<div class="species-warning ${severity ? `badge-${severity}` : ''}" role="note">
                 <strong>Invasive / Aggressive Status:</strong> ${escapeHtml(plant.invasive)}
               </div>`
             : ''
@@ -1154,12 +1290,13 @@ function openSpeciesPage(rawId, updateHash = true) {
   const speciesPage = $('species-page');
   const appLayout = document.querySelector('.app-layout');
   if (!speciesPage) {
-    openDetailDrawer(plant.id);
     return;
   }
 
   if (activeSpeciesPlantId === null) {
     savedIndexScrollY = window.scrollY;
+    lastFocusedBeforeSpecies =
+      document.activeElement instanceof HTMLElement ? document.activeElement : null;
   }
 
   activeSpeciesPlantId = plant.id;
@@ -1170,15 +1307,20 @@ function openSpeciesPage(rawId, updateHash = true) {
   }
   speciesPage.hidden = false;
   renderSpeciesPage(plant);
+  document.title = `${plant.botanical} — ${SITE_TITLE}`;
 
   if (updateHash) {
-    const targetHash = `#/plant/${plant.id}`;
+    const targetHash = `#/plant/${encodeURIComponent(String(plant.id))}`;
     if (window.location.hash !== targetHash) {
       window.location.hash = targetHash;
     }
   }
 
   window.scrollTo(0, 0);
+  const titleEl = $('species-page-title');
+  if (titleEl) {
+    titleEl.focus({ preventScroll: true });
+  }
 }
 
 /**
@@ -1197,12 +1339,17 @@ function closeSpeciesPage(updateHash = true) {
   if (appLayout) {
     appLayout.hidden = false;
   }
+  document.title = SITE_TITLE;
 
   if (updateHash && window.location.hash.startsWith('#/plant/')) {
-    window.location.hash = '#';
+    history.replaceState(null, '', `${window.location.pathname}${window.location.search}`);
   }
 
   window.scrollTo(0, savedIndexScrollY);
+  if (lastFocusedBeforeSpecies && lastFocusedBeforeSpecies.isConnected) {
+    lastFocusedBeforeSpecies.focus({ preventScroll: true });
+  }
+  lastFocusedBeforeSpecies = null;
 }
 
 /**
@@ -1227,166 +1374,6 @@ function handleHashChange() {
   }
   if (activeSpeciesPlantId !== null) {
     closeSpeciesPage(false);
-  }
-}
-
-/**
- * Renders the detail drawer content for a given plant.
- * @param {object} plant
- */
-function renderDrawerContent(plant) {
-  const content = $('detail-content');
-  if (!content) {
-    return;
-  }
-
-  const severity = getInvasiveSeverity(plant.invasive);
-  const related = getRelatedInGenus(allPlants, plant);
-  const bookTraits = getBookTraitsList(plant);
-
-  content.innerHTML = `
-    <div class="drawer-header-block">
-      <div class="drawer-title-row">
-        <div>
-          <h2 class="drawer-botanical">${formatBotanicalHtml(plant.botanical)}</h2>
-          <p class="drawer-common">${escapeHtml(plant.common || 'No common name listed')}</p>
-        </div>
-        ${renderSaveButton(plant)}
-      </div>
-      <div class="drawer-subtitle-meta">
-        <span class="badge category-badge">${escapeHtml(plant.category || 'Uncategorized')}</span>
-        ${plant.bookPage != null ? `<span class="badge page-badge">Book page ${escapeHtml(plant.bookPage)}</span>` : ''}
-      </div>
-    </div>
-
-    ${
-      plant.invasive
-        ? `<div class="drawer-warning ${severity ? `badge-${severity}` : ''}" role="note">
-            <strong>Invasive / Aggressive Status:</strong> ${escapeHtml(plant.invasive)}
-          </div>`
-        : ''
-    }
-
-    <section class="drawer-section">
-      <h3>Book Traits</h3>
-      <dl class="detail-grid">
-        ${bookTraits
-          .map(
-            (item) => `
-            <div class="detail-item">
-              <dt>${escapeHtml(item.label)}</dt>
-              <dd>${escapeHtml(item.value)}</dd>
-            </div>`
-          )
-          .join('')}
-      </dl>
-    </section>
-
-    <section class="drawer-section">
-      <h3>Ecological &amp; Winter Traits</h3>
-      <dl class="detail-grid">
-        <div class="detail-item">
-          <dt>CO native</dt>
-          <dd>${escapeHtml(plant.coNative || '—')}</dd>
-        </div>
-        <div class="detail-item">
-          <dt>Evergreen / winter interest</dt>
-          <dd>${escapeHtml(plant.winterInterest || 'None listed')}</dd>
-        </div>
-      </dl>
-    </section>
-
-    ${
-      plant.statusNotes || plant.bookNotes
-        ? `<section class="drawer-section">
-            <h3>Notes</h3>
-            ${
-              plant.statusNotes
-                ? `<div class="detail-note"><strong>Status notes:</strong> ${escapeHtml(plant.statusNotes)}</div>`
-                : ''
-            }
-            ${
-              plant.bookNotes
-                ? `<div class="detail-note"><strong>Book notes:</strong> ${escapeHtml(plant.bookNotes)}</div>`
-                : ''
-            }
-          </section>`
-        : ''
-    }
-
-    ${
-      related.length > 0
-        ? `<section class="drawer-section">
-            <h3>Other Entries in <i>${escapeHtml(plant.genus)}</i> (${related.length})</h3>
-            <ul class="related-list">
-              ${related
-                .map(
-                  (rel) => `
-                  <li>
-                    <button
-                      type="button"
-                      class="related-plant-btn"
-                      data-related-id="${escapeHtml(rel.id)}"
-                    >
-                      <span class="related-botanical">${formatBotanicalHtml(rel.botanical)}</span>
-                      ${rel.common ? `<span class="related-common"> — ${escapeHtml(rel.common)}</span>` : ''}
-                    </button>
-                  </li>`
-                )
-                .join('')}
-            </ul>
-          </section>`
-        : ''
-    }
-  `;
-}
-
-/**
- * Opens the detail drawer for the plant matching `rawId`.
- * @param {string|number} rawId
- */
-function openDetailDrawer(rawId) {
-  const plant = plantById.get(String(rawId));
-  const drawer = $('detail-drawer');
-  const backdrop = $('drawer-backdrop');
-  if (!plant || !drawer) {
-    return;
-  }
-
-  activeDrawerPlantId = plant.id;
-  renderDrawerContent(plant);
-
-  drawer.hidden = false;
-  drawer.classList.add('open', 'is-open');
-  drawer.setAttribute('aria-hidden', 'false');
-  if (backdrop) {
-    backdrop.hidden = false;
-    backdrop.classList.add('open', 'is-open');
-  }
-
-  const closeBtn = $('close-detail');
-  if (closeBtn) {
-    closeBtn.focus();
-  }
-}
-
-/**
- * Closes the detail drawer if open.
- */
-function closeDetailDrawer() {
-  const drawer = $('detail-drawer');
-  const backdrop = $('drawer-backdrop');
-  if (!drawer) {
-    return;
-  }
-
-  activeDrawerPlantId = null;
-  drawer.hidden = true;
-  drawer.classList.remove('open', 'is-open');
-  drawer.setAttribute('aria-hidden', 'true');
-  if (backdrop) {
-    backdrop.hidden = true;
-    backdrop.classList.remove('open', 'is-open');
   }
 }
 
@@ -1420,30 +1407,14 @@ function renderKeyModal() {
  * Opens the Key / Legend modal.
  */
 function openKeyModal() {
-  const modal = $('key-modal');
-  if (!modal) {
-    return;
-  }
-  modal.hidden = false;
-  modal.classList.add('open', 'is-open');
-  modal.setAttribute('aria-hidden', 'false');
-  const closeBtn = $('close-key');
-  if (closeBtn) {
-    closeBtn.focus();
-  }
+  openAccessibleModal($('key-modal'), $('close-key'));
 }
 
 /**
  * Closes the Key / Legend modal.
  */
 function closeKeyModal() {
-  const modal = $('key-modal');
-  if (!modal) {
-    return;
-  }
-  modal.hidden = true;
-  modal.classList.remove('open', 'is-open');
-  modal.setAttribute('aria-hidden', 'true');
+  closeAccessibleModal($('key-modal'));
 }
 
 /**
@@ -1517,16 +1488,23 @@ function handleResultsKeydown(e) {
  */
 function bindEvents() {
   const searchInput = $('search-input');
+  const clearSearch = $('clear-search');
   if (searchInput) {
     searchInput.addEventListener('input', () => {
-      state.search = searchInput.value;
-      renderAll();
+      if (clearSearch) {
+        clearSearch.hidden = !searchInput.value;
+      }
+      clearTimeout(searchDebounceTimer);
+      searchDebounceTimer = setTimeout(() => {
+        state.search = searchInput.value;
+        renderAll();
+      }, 120);
     });
   }
 
-  const clearSearch = $('clear-search');
   if (clearSearch) {
     clearSearch.addEventListener('click', () => {
+      clearTimeout(searchDebounceTimer);
       state.search = '';
       if (searchInput) {
         searchInput.value = '';
@@ -1540,6 +1518,27 @@ function bindEvents() {
   if (sortSelect) {
     sortSelect.addEventListener('change', () => {
       state.sort = sortSelect.value;
+      renderAll();
+    });
+  }
+
+  const plantTableHead = document.querySelector('#plant-table thead');
+  if (plantTableHead) {
+    plantTableHead.addEventListener('click', (e) => {
+      const btn = e.target.closest('.th-sort-btn');
+      if (!btn) {
+        return;
+      }
+      const col = btn.dataset.sortCol;
+      if (col === 'botanical') {
+        state.sort = state.sort === 'botanical-asc' ? 'botanical-desc' : 'botanical-asc';
+      } else if (col === 'common') {
+        state.sort = state.sort === 'common-asc' ? 'common-desc' : 'common-asc';
+      } else if (col === 'height') {
+        state.sort = state.sort === 'height-asc' ? 'height-desc' : 'height-asc';
+      } else if (col) {
+        state.sort = col;
+      }
       renderAll();
     });
   }
@@ -1721,13 +1720,6 @@ function bindEvents() {
         openSpeciesPage(relatedBtn.dataset.relatedId);
       }
     });
-
-    speciesPageContent.addEventListener('keydown', (e) => {
-      if ((e.key === 'Enter' || e.key === ' ') && e.target.classList.contains('gallery-stage')) {
-        e.preventDefault();
-        openLightbox();
-      }
-    });
   }
 
   const lightbox = $('gallery-lightbox');
@@ -1756,31 +1748,6 @@ function bindEvents() {
 
   window.addEventListener('hashchange', handleHashChange);
 
-  const detailContent = $('detail-content');
-  if (detailContent) {
-    detailContent.addEventListener('click', (e) => {
-      const saveBtn = e.target.closest('[data-action="toggle-save"]');
-      if (saveBtn) {
-        toggleSaved(saveBtn.dataset.plantId);
-        return;
-      }
-      const relatedBtn = e.target.closest('[data-related-id]');
-      if (relatedBtn) {
-        openDetailDrawer(relatedBtn.dataset.relatedId);
-      }
-    });
-  }
-
-  const closeDetailBtn = $('close-detail');
-  if (closeDetailBtn) {
-    closeDetailBtn.addEventListener('click', closeDetailDrawer);
-  }
-
-  const drawerBackdrop = $('drawer-backdrop');
-  if (drawerBackdrop) {
-    drawerBackdrop.addEventListener('click', closeDetailDrawer);
-  }
-
   const openKeyBtn = $('open-key-btn');
   if (openKeyBtn) {
     openKeyBtn.addEventListener('click', openKeyModal);
@@ -1804,14 +1771,25 @@ function bindEvents() {
     const modal = $('key-modal');
     const modalOpen = Boolean(modal && !modal.hidden);
 
+    if (e.key === 'Tab' && activeModalEl && !activeModalEl.hidden) {
+      const focusables = getFocusableElements(activeModalEl);
+      if (focusables.length > 0) {
+        const first = focusables[0];
+        const last = focusables[focusables.length - 1];
+        if (e.shiftKey && document.activeElement === first) {
+          e.preventDefault();
+          last.focus();
+        } else if (!e.shiftKey && document.activeElement === last) {
+          e.preventDefault();
+          first.focus();
+        }
+      }
+      return;
+    }
+
     if (e.key === 'Escape') {
       if (isLightboxOpen()) {
         closeLightbox();
-        return;
-      }
-      const drawer = $('detail-drawer');
-      if (drawer && !drawer.hidden) {
-        closeDetailDrawer();
         return;
       }
       if (modalOpen) {
@@ -1832,7 +1810,10 @@ function bindEvents() {
         active.tagName === 'SELECT' ||
         active.isContentEditable);
 
-    if ((e.key === 'ArrowLeft' || e.key === 'ArrowRight') && (isLightboxOpen() || activeSpeciesPlantId !== null)) {
+    if (
+      (e.key === 'ArrowLeft' || e.key === 'ArrowRight') &&
+      (isLightboxOpen() || (activeSpeciesPlantId !== null && activeGalleryMode === 'stage'))
+    ) {
       if (!modalOpen && !isTyping && !e.ctrlKey && !e.metaKey && !e.altKey) {
         e.preventDefault();
         stepGallery(e.key === 'ArrowLeft' ? -1 : 1);
@@ -1863,6 +1844,21 @@ async function init() {
     const data = await response.json();
     metaData = data.meta || { source: '', total: 0, key: [] };
     allPlants = Array.isArray(data.plants) ? data.plants : [];
+    for (const p of allPlants) {
+      p._searchText = [
+        p.botanical,
+        p.common,
+        p.statusNotes,
+        p.bookNotes,
+        p.category,
+        p.genus,
+        p.nativeSpp,
+        p.nonNativeSpp,
+      ]
+        .filter(Boolean)
+        .join(' ')
+        .toLowerCase();
+    }
     plantById = new Map(allPlants.map((p) => [String(p.id), p]));
     savedIds = loadSavedIds();
 

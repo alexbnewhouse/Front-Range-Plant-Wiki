@@ -97,6 +97,8 @@
           <select id="sort-select" aria-label="Sort by">
             <option value="botanical-asc">Botanical name (A–Z)</option>
             <option value="botanical-desc">Botanical name (Z–A)</option>
+            <option value="common-asc">Common name (A–Z)</option>
+            <option value="common-desc">Common name (Z–A)</option>
             <option value="category">Category</option>
             <option value="height-asc">Height (Low → High)</option>
             <option value="height-desc">Height (High → Low)</option>
@@ -118,16 +120,16 @@
         <table id="plant-table">
           <thead>
             <tr>
-              <th>Botanical name</th>
-              <th>Common name</th>
-              <th>Category</th>
-              <th>Size (H × W)</th>
-              <th>CO native</th>
-              <th>Traits</th>
-              <th>Winter</th>
-              <th>Status</th>
-              <th>Pg</th>
-              <th class="col-save">Save</th>
+              <th scope="col" aria-sort="none"><button type="button" class="th-sort-btn" data-sort-col="botanical">Botanical name</button></th>
+              <th scope="col" aria-sort="none"><button type="button" class="th-sort-btn" data-sort-col="common">Common name</button></th>
+              <th scope="col" aria-sort="none"><button type="button" class="th-sort-btn" data-sort-col="category">Category</button></th>
+              <th scope="col" aria-sort="none"><button type="button" class="th-sort-btn" data-sort-col="height">Size (H × W)</button></th>
+              <th scope="col" aria-sort="none"><button type="button" class="th-sort-btn" data-sort-col="co-native">CO native</button></th>
+              <th scope="col">Traits</th>
+              <th scope="col">Winter</th>
+              <th scope="col" aria-sort="none"><button type="button" class="th-sort-btn" data-sort-col="invasive">Status</button></th>
+              <th scope="col" aria-sort="none"><button type="button" class="th-sort-btn" data-sort-col="page">Pg</button></th>
+              <th scope="col" class="col-save">Save</th>
             </tr>
           </thead>
           <tbody id="plant-tbody"></tbody>
@@ -146,15 +148,6 @@
   <section id="species-page" class="species-page" hidden aria-labelledby="species-page-title">
     <div id="species-page-content" class="species-page-content"></div>
   </section>
-
-  <div id="drawer-backdrop" class="backdrop" hidden></div>
-  <aside id="detail-drawer" class="detail-drawer" hidden aria-hidden="true" aria-labelledby="detail-title">
-    <div class="detail-drawer-header">
-      <span class="detail-drawer-kicker">Plant Record</span>
-      <button id="close-detail" class="btn-icon" type="button" aria-label="Close details">×</button>
-    </div>
-    <div id="detail-content" class="detail-content"></div>
-  </aside>
 
   <div id="key-modal" class="modal" hidden role="dialog" aria-modal="true" aria-labelledby="key-modal-title">
     <div class="modal-card">

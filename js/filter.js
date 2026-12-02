@@ -155,19 +155,21 @@ export function matchesPlant(plant, state, savedIds) {
 
   const query = state.search ? state.search.trim().toLowerCase() : '';
   if (query) {
-    const haystack = [
-      plant.botanical,
-      plant.common,
-      plant.statusNotes,
-      plant.bookNotes,
-      plant.category,
-      plant.genus,
-      plant.nativeSpp,
-      plant.nonNativeSpp,
-    ]
-      .filter(Boolean)
-      .join(' ')
-      .toLowerCase();
+    const haystack =
+      plant._searchText ??
+      [
+        plant.botanical,
+        plant.common,
+        plant.statusNotes,
+        plant.bookNotes,
+        plant.category,
+        plant.genus,
+        plant.nativeSpp,
+        plant.nonNativeSpp,
+      ]
+        .filter(Boolean)
+        .join(' ')
+        .toLowerCase();
 
     if (!haystack.includes(query)) {
       return false;
@@ -201,6 +203,28 @@ export function sortPlants(plants, sortKey) {
   switch (sortKey) {
     case 'botanical-desc':
       return copy.sort((a, b) => compareBotanical(b, a));
+
+    case 'common-asc':
+      return copy.sort((a, b) => {
+        const ca = a.common || '';
+        const cb = b.common || '';
+        if (!ca && !cb) return compareBotanical(a, b);
+        if (!ca) return 1;
+        if (!cb) return -1;
+        const cmp = ca.localeCompare(cb, undefined, { sensitivity: 'base' });
+        return cmp !== 0 ? cmp : compareBotanical(a, b);
+      });
+
+    case 'common-desc':
+      return copy.sort((a, b) => {
+        const ca = a.common || '';
+        const cb = b.common || '';
+        if (!ca && !cb) return compareBotanical(a, b);
+        if (!ca) return 1;
+        if (!cb) return -1;
+        const cmp = cb.localeCompare(ca, undefined, { sensitivity: 'base' });
+        return cmp !== 0 ? cmp : compareBotanical(a, b);
+      });
 
     case 'category':
       return copy.sort((a, b) => {
